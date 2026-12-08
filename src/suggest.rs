@@ -6,6 +6,7 @@ use datavzrd::spec::{
 };
 use datavzrd::utils::column_type::{ColumnType, IsNa};
 use log::warn;
+use serde_json::json;
 use std::collections::{HashMap, HashSet};
 use std::path::{Path, PathBuf};
 
@@ -260,6 +261,7 @@ fn build_contexts(
 struct ColumnStats {
     values: HashSet<String>,
     long_text: bool,
+    range: Option<(f64, f64)>,
 }
 
 fn refine_columns(
@@ -276,6 +278,11 @@ fn refine_columns(
             if !value.is_na() && stats.values.len() <= MAX_CATEGORIES {
                 stats.values.insert(value.to_string());
             }
+            if let Some(number) = value.parse::<f64>().ok().filter(|n| n.is_finite()) {
+                let (min, max) = stats.range.get_or_insert((number, number));
+                *min = min.min(number);
+                *max = max.max(number);
+            }
         }
     }
     for (name, spec) in columns.iter_mut() {
@@ -290,6 +297,17 @@ fn refine_columns(
             };
         } else if stats.values.len() == 1 || (!numeric && stats.values.len() > MAX_CATEGORIES) {
             *spec = RenderColumnSpec::default();
+        } else if let Some((min, max)) = stats
+            .range
+            .filter(|(min, max)| numeric && *min < 0.0 && *max > 0.0)
+        {
+            let bound = max.max(-min);
+            *spec = serde_json::from_value(json!({"plot": {"heatmap": {
+                "scale": "linear",
+                "domain": [(-bound).to_string(), bound.to_string()],
+                "domain-mid": 0,
+                "range": ["blue", "white", "red"],
+            }}}))?;
         }
     }
     Ok(())
