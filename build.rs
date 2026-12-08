@@ -24,19 +24,21 @@ fn main() {
 
     let work_dir = PathBuf::from(std::env::var("OUT_DIR").unwrap()).join("web");
 
-    std::process::Command::new("pnpm")
+    let status = std::process::Command::new("pnpm")
         .arg("install")
         .current_dir(work_dir.to_str().expect("failed to get work dir"))
         .status()
         .expect("failed to install packages");
+    assert!(status.success(), "failed to install packages: {status}");
 
-    std::process::Command::new("pnpm")
+    let status = std::process::Command::new("pnpm")
         .arg("exec")
         .arg("rspack")
         .arg("build")
         .current_dir(work_dir.to_str().expect("failed to get work dir"))
         .status()
         .expect("failed to execute pnpm exec rspack build");
+    assert!(status.success(), "failed to build the web bundle: {status}");
 }
 
 fn fetch_configuration_reference() -> String {
