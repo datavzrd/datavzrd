@@ -164430,14 +164430,7 @@ function highlightRow(row) {
       if (!config.detail_mode && header_config.headers.length > 0) {
         jquery__WEBPACK_IMPORTED_MODULE_0___default()(this).children().first().removeClass("active-row");
       }
-      var value = row;
-      if (config.is_single_page) {
-        value = row % page_size;
-      }
-      jquery__WEBPACK_IMPORTED_MODULE_0___default()("#table").bootstrapTable("scrollTo", {
-        unit: "rows",
-        value: value,
-      });
+      this.scrollIntoView({ block: "center" });
     }
   });
 }
