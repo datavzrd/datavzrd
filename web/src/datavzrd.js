@@ -1453,14 +1453,7 @@ function highlightRow(row) {
       if (!config.detail_mode && header_config.headers.length > 0) {
         $(this).children().first().removeClass("active-row");
       }
-      var value = row;
-      if (config.is_single_page) {
-        value = row % page_size;
-      }
-      $("#table").bootstrapTable("scrollTo", {
-        unit: "rows",
-        value: value,
-      });
+      this.scrollIntoView({ block: "center" });
     }
   });
 }
