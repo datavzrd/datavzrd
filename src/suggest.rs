@@ -6,11 +6,16 @@ use datavzrd::spec::{
 };
 use datavzrd::utils::column_type::{ColumnType, IsNa};
 use log::warn;
-use std::collections::HashMap;
+use serde_json::json;
+use std::collections::{HashMap, HashSet};
 use std::path::{Path, PathBuf};
 
 const MAX_EXAMPLES: usize = 2;
 const EXAMPLE_MAX_CHARS: usize = 25;
+const LONG_TEXT_CHARS: u32 = 50;
+const MAX_CATEGORIES: usize = 20;
+const SEPARATORS: [char; 3] = [';', '|', ','];
+const MIN_LIST_PERCENT: usize = 20;
 
 pub(crate) fn suggest(
     files: Vec<PathBuf>,
@@ -59,6 +64,7 @@ pub(crate) fn suggest(
             .iter()
             .map(|(name, column_type)| (name.to_string(), baseline_column(column_type)))
             .collect();
+        refine_columns(&dataset, &column_types, &mut columns)?;
         if let Some(llm) = &llm {
             let contexts = build_contexts(&dataset, &column_types)?;
             // Retry once
@@ -253,6 +259,88 @@ fn build_contexts(
         .collect())
 }
 
+#[derive(Default)]
+struct ColumnStats {
+    values: HashSet<String>,
+    long_text: bool,
+    non_na: usize,
+    urls: usize,
+    separators: [usize; SEPARATORS.len()],
+    range: Option<(f64, f64)>,
+}
+
+fn refine_columns(
+    dataset: &DatasetSpecs,
+    column_types: &HashMap<String, ColumnType>,
+    columns: &mut HashMap<String, RenderColumnSpec>,
+) -> Result<()> {
+    let headers = dataset.reader()?.headers()?.clone();
+    let mut stats: HashMap<&str, ColumnStats> = HashMap::new();
+    for record in dataset.records()? {
+        for (header, value) in headers.iter().zip(record.iter()) {
+            let stats = stats.entry(header).or_default();
+            stats.long_text |= value.chars().count() > LONG_TEXT_CHARS as usize;
+            if value.is_na() {
+                continue;
+            }
+            stats.non_na += 1;
+            stats.urls +=
+                usize::from(value.starts_with("http://") || value.starts_with("https://"));
+            for (count, separator) in stats.separators.iter_mut().zip(SEPARATORS) {
+                *count += usize::from(value.contains(separator));
+            }
+            if stats.values.len() <= MAX_CATEGORIES {
+                stats.values.insert(value.to_string());
+            }
+            if let Some(number) = value.parse::<f64>().ok().filter(|n| n.is_finite()) {
+                let (min, max) = stats.range.get_or_insert((number, number));
+                *min = min.min(number);
+                *max = max.max(number);
+            }
+        }
+    }
+    for (name, spec) in columns.iter_mut() {
+        let Some(stats) = stats.get(name.as_str()) else {
+            continue;
+        };
+        let numeric = matches!(column_types[name], ColumnType::Integer | ColumnType::Float);
+        if stats.urls > 0 && stats.urls == stats.non_na {
+            *spec = serde_json::from_value(
+                json!({"link-to-url": {"link": {"url": "{value}", "url-encode": false}}}),
+            )?;
+        } else if stats.long_text {
+            *spec = RenderColumnSpec {
+                ellipsis: Some(LONG_TEXT_CHARS),
+                ..RenderColumnSpec::default()
+            };
+        } else if let Some((separator, _)) = SEPARATORS
+            .iter()
+            .zip(stats.separators)
+            .max_by_key(|&(_, count)| count)
+            .filter(|&(_, count)| count > 0 && count * 100 >= stats.non_na * MIN_LIST_PERCENT)
+        {
+            *spec = serde_json::from_value(json!({"plot": {"pills": {
+                "separator": separator.to_string(),
+                "color-scheme": "category20",
+            }}}))?;
+        } else if stats.values.len() == 1 || (!numeric && stats.values.len() > MAX_CATEGORIES) {
+            *spec = RenderColumnSpec::default();
+        } else if let Some((min, max)) = stats
+            .range
+            .filter(|(min, max)| numeric && *min < 0.0 && *max > 0.0)
+        {
+            let bound = max.max(-min);
+            *spec = serde_json::from_value(json!({"plot": {"heatmap": {
+                "scale": "linear",
+                "domain": [(-bound).to_string(), bound.to_string()],
+                "domain-mid": 0,
+                "range": ["blue", "white", "red"],
+            }}}))?;
+        }
+    }
+    Ok(())
+}
+
 fn baseline_column(column_type: &ColumnType) -> RenderColumnSpec {
     let plot = match column_type {
         ColumnType::None => None,
@@ -332,7 +420,8 @@ mod tests {
             PathBuf::from("tests/data/uniform_datatypes.json"),
         ];
         let result = suggest(files, Vec::new(), "Test Report".to_string(), None)?;
-        assert!(!result.contains("separator"));
+        let (datasets, _) = result.split_once("views:").unwrap();
+        assert!(!datasets.contains("separator"));
         let tmp = tempfile::NamedTempFile::new()?;
         tmp.as_file().write_all(result.as_bytes())?;
         let config = ItemsSpec::from_file(tmp.path())?;
