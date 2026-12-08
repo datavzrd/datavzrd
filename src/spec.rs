@@ -1127,6 +1127,7 @@ impl RenderColumnSpec {
     }
 }
 
+#[skip_serializing_none]
 #[derive(JsonSchema, Deserialize, Serialize, Debug, Clone, PartialEq)]
 #[serde(rename_all = "kebab-case")]
 pub struct LinkToUrlSpec {
