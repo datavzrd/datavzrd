@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.80.2](https://github.com/datavzrd/datavzrd/compare/v2.80.1...v2.80.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* Download complete and properly quoted CSV files ([#1386](https://github.com/datavzrd/datavzrd/issues/1386)) ([1e4ed60](https://github.com/datavzrd/datavzrd/commit/1e4ed6068da49bfdde069ea45845fdd27abc5c35))
+* Escape apostrophes in ellipsis and pill tooltips ([#1383](https://github.com/datavzrd/datavzrd/issues/1383)) ([ac4e6a6](https://github.com/datavzrd/datavzrd/commit/ac4e6a679172f5666045bd0d3d603d653a58292c))
+* Escape column names in table headers ([#1385](https://github.com/datavzrd/datavzrd/issues/1385)) ([f90960b](https://github.com/datavzrd/datavzrd/commit/f90960bbf998db46e8b7ee2bc2891f0d5ba52d96))
+* Fail the build when the web bundle cannot be built ([#1399](https://github.com/datavzrd/datavzrd/issues/1399)) ([40c66fd](https://github.com/datavzrd/datavzrd/commit/40c66fd2dc3c60e6cc67bb9f5e888827dd5b6542))
+* Improve error messages for unreadable files and YAML errors ([#1391](https://github.com/datavzrd/datavzrd/issues/1391)) ([2bd0f3a](https://github.com/datavzrd/datavzrd/commit/2bd0f3aaa9ed22326eb3669e397a8af515f44743))
+* Improve the rule-based column suggestions ([#1398](https://github.com/datavzrd/datavzrd/issues/1398)) ([b9f18cc](https://github.com/datavzrd/datavzrd/commit/b9f18ccd688e39ab5a671f3c3d8222995d0e51a6))
+* Keep the active sort when filtering ([#1387](https://github.com/datavzrd/datavzrd/issues/1387)) ([0ae0e2d](https://github.com/datavzrd/datavzrd/commit/0ae0e2d83f9801a651c2947924b95560b3300c99))
+* Omit empty custom-content from link-to-url in suggested configs ([#1397](https://github.com/datavzrd/datavzrd/issues/1397)) ([67a0a80](https://github.com/datavzrd/datavzrd/commit/67a0a80bfe8c9d663c5a5f21089a5d400433cb12))
+* Restore hidden cells after SVG export ([#1389](https://github.com/datavzrd/datavzrd/issues/1389)) ([0ed9802](https://github.com/datavzrd/datavzrd/commit/0ed98021ecac144f88d91adebec05b5718119bf4))
+* Scroll the highlighted row into view ([#1396](https://github.com/datavzrd/datavzrd/issues/1396)) ([7e9a579](https://github.com/datavzrd/datavzrd/commit/7e9a579f84aa1b78dbc52d3add2e035374fd3a77))
+* Skip full-width rows when toggling line numbers ([#1388](https://github.com/datavzrd/datavzrd/issues/1388)) ([eecdf19](https://github.com/datavzrd/datavzrd/commit/eecdf19a3b68e5b5c1c9a1a5f2b19fa416aab764))
+* Validate that linked views exist ([#1390](https://github.com/datavzrd/datavzrd/issues/1390)) ([0d2f2d4](https://github.com/datavzrd/datavzrd/commit/0d2f2d47746498f756cb4477060334694188ad19))
+
 ## [2.80.1](https://github.com/datavzrd/datavzrd/compare/v2.80.0...v2.80.1) (2026-11-25)
 
 
