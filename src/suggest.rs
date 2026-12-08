@@ -6,11 +6,13 @@ use datavzrd::spec::{
 };
 use datavzrd::utils::column_type::{ColumnType, IsNa};
 use log::warn;
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 use std::path::{Path, PathBuf};
 
 const MAX_EXAMPLES: usize = 2;
 const EXAMPLE_MAX_CHARS: usize = 25;
+const LONG_TEXT_CHARS: u32 = 50;
+const MAX_CATEGORIES: usize = 20;
 
 pub(crate) fn suggest(
     files: Vec<PathBuf>,
@@ -59,6 +61,7 @@ pub(crate) fn suggest(
             .iter()
             .map(|(name, column_type)| (name.to_string(), baseline_column(column_type)))
             .collect();
+        adjust_text_columns(&dataset, &column_types, &mut columns)?;
         if let Some(llm) = &llm {
             let contexts = build_contexts(&dataset, &column_types)?;
             // Retry once
@@ -251,6 +254,42 @@ fn build_contexts(
             }
         })
         .collect())
+}
+
+fn adjust_text_columns(
+    dataset: &DatasetSpecs,
+    column_types: &HashMap<String, ColumnType>,
+    columns: &mut HashMap<String, RenderColumnSpec>,
+) -> Result<()> {
+    let headers = dataset.reader()?.headers()?.clone();
+    let mut values: HashMap<&str, HashSet<String>> = HashMap::new();
+    let mut long_text: HashSet<&str> = HashSet::new();
+    for record in dataset.records()? {
+        for (header, value) in headers.iter().zip(record.iter()) {
+            if value.chars().count() > LONG_TEXT_CHARS as usize {
+                long_text.insert(header);
+            }
+            let seen = values.entry(header).or_default();
+            if seen.len() <= MAX_CATEGORIES && !value.is_na() {
+                seen.insert(value.to_string());
+            }
+        }
+    }
+    for (name, spec) in columns.iter_mut() {
+        if long_text.contains(name.as_str()) {
+            *spec = RenderColumnSpec {
+                ellipsis: Some(LONG_TEXT_CHARS),
+                ..RenderColumnSpec::default()
+            };
+        } else if column_types[name] == ColumnType::String
+            && values
+                .get(name.as_str())
+                .is_some_and(|seen| seen.len() > MAX_CATEGORIES)
+        {
+            *spec = RenderColumnSpec::default();
+        }
+    }
+    Ok(())
 }
 
 fn baseline_column(column_type: &ColumnType) -> RenderColumnSpec {
