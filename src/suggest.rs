@@ -14,6 +14,8 @@ const MAX_EXAMPLES: usize = 2;
 const EXAMPLE_MAX_CHARS: usize = 25;
 const LONG_TEXT_CHARS: u32 = 50;
 const MAX_CATEGORIES: usize = 20;
+const SEPARATORS: [char; 3] = [';', '|', ','];
+const MIN_LIST_PERCENT: usize = 20;
 
 pub(crate) fn suggest(
     files: Vec<PathBuf>,
@@ -263,6 +265,7 @@ struct ColumnStats {
     long_text: bool,
     non_na: usize,
     urls: usize,
+    separators: [usize; SEPARATORS.len()],
     range: Option<(f64, f64)>,
 }
 
@@ -283,6 +286,9 @@ fn refine_columns(
             stats.non_na += 1;
             stats.urls +=
                 usize::from(value.starts_with("http://") || value.starts_with("https://"));
+            for (count, separator) in stats.separators.iter_mut().zip(SEPARATORS) {
+                *count += usize::from(value.contains(separator));
+            }
             if stats.values.len() <= MAX_CATEGORIES {
                 stats.values.insert(value.to_string());
             }
@@ -307,6 +313,16 @@ fn refine_columns(
                 ellipsis: Some(LONG_TEXT_CHARS),
                 ..RenderColumnSpec::default()
             };
+        } else if let Some((separator, _)) = SEPARATORS
+            .iter()
+            .zip(stats.separators)
+            .max_by_key(|&(_, count)| count)
+            .filter(|&(_, count)| count > 0 && count * 100 >= stats.non_na * MIN_LIST_PERCENT)
+        {
+            *spec = serde_json::from_value(json!({"plot": {"pills": {
+                "separator": separator.to_string(),
+                "color-scheme": "category20",
+            }}}))?;
         } else if stats.values.len() == 1 || (!numeric && stats.values.len() > MAX_CATEGORIES) {
             *spec = RenderColumnSpec::default();
         } else if let Some((min, max)) = stats
@@ -404,7 +420,8 @@ mod tests {
             PathBuf::from("tests/data/uniform_datatypes.json"),
         ];
         let result = suggest(files, Vec::new(), "Test Report".to_string(), None)?;
-        assert!(!result.contains("separator"));
+        let (datasets, _) = result.split_once("views:").unwrap();
+        assert!(!datasets.contains("separator"));
         let tmp = tempfile::NamedTempFile::new()?;
         tmp.as_file().write_all(result.as_bytes())?;
         let config = ItemsSpec::from_file(tmp.path())?;
