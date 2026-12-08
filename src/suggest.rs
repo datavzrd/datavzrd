@@ -261,6 +261,8 @@ fn build_contexts(
 struct ColumnStats {
     values: HashSet<String>,
     long_text: bool,
+    non_na: usize,
+    urls: usize,
     range: Option<(f64, f64)>,
 }
 
@@ -275,7 +277,13 @@ fn refine_columns(
         for (header, value) in headers.iter().zip(record.iter()) {
             let stats = stats.entry(header).or_default();
             stats.long_text |= value.chars().count() > LONG_TEXT_CHARS as usize;
-            if !value.is_na() && stats.values.len() <= MAX_CATEGORIES {
+            if value.is_na() {
+                continue;
+            }
+            stats.non_na += 1;
+            stats.urls +=
+                usize::from(value.starts_with("http://") || value.starts_with("https://"));
+            if stats.values.len() <= MAX_CATEGORIES {
                 stats.values.insert(value.to_string());
             }
             if let Some(number) = value.parse::<f64>().ok().filter(|n| n.is_finite()) {
@@ -290,7 +298,11 @@ fn refine_columns(
             continue;
         };
         let numeric = matches!(column_types[name], ColumnType::Integer | ColumnType::Float);
-        if stats.long_text {
+        if stats.urls > 0 && stats.urls == stats.non_na {
+            *spec = serde_json::from_value(
+                json!({"link-to-url": {"link": {"url": "{value}", "url-encode": false}}}),
+            )?;
+        } else if stats.long_text {
             *spec = RenderColumnSpec {
                 ellipsis: Some(LONG_TEXT_CHARS),
                 ..RenderColumnSpec::default()
