@@ -61,7 +61,7 @@ pub(crate) fn suggest(
             .iter()
             .map(|(name, column_type)| (name.to_string(), baseline_column(column_type)))
             .collect();
-        adjust_text_columns(&dataset, &column_types, &mut columns)?;
+        refine_columns(&dataset, &column_types, &mut columns)?;
         if let Some(llm) = &llm {
             let contexts = build_contexts(&dataset, &column_types)?;
             // Retry once
@@ -256,36 +256,39 @@ fn build_contexts(
         .collect())
 }
 
-fn adjust_text_columns(
+#[derive(Default)]
+struct ColumnStats {
+    values: HashSet<String>,
+    long_text: bool,
+}
+
+fn refine_columns(
     dataset: &DatasetSpecs,
     column_types: &HashMap<String, ColumnType>,
     columns: &mut HashMap<String, RenderColumnSpec>,
 ) -> Result<()> {
     let headers = dataset.reader()?.headers()?.clone();
-    let mut values: HashMap<&str, HashSet<String>> = HashMap::new();
-    let mut long_text: HashSet<&str> = HashSet::new();
+    let mut stats: HashMap<&str, ColumnStats> = HashMap::new();
     for record in dataset.records()? {
         for (header, value) in headers.iter().zip(record.iter()) {
-            if value.chars().count() > LONG_TEXT_CHARS as usize {
-                long_text.insert(header);
-            }
-            let seen = values.entry(header).or_default();
-            if seen.len() <= MAX_CATEGORIES && !value.is_na() {
-                seen.insert(value.to_string());
+            let stats = stats.entry(header).or_default();
+            stats.long_text |= value.chars().count() > LONG_TEXT_CHARS as usize;
+            if !value.is_na() && stats.values.len() <= MAX_CATEGORIES {
+                stats.values.insert(value.to_string());
             }
         }
     }
     for (name, spec) in columns.iter_mut() {
-        if long_text.contains(name.as_str()) {
+        let Some(stats) = stats.get(name.as_str()) else {
+            continue;
+        };
+        let numeric = matches!(column_types[name], ColumnType::Integer | ColumnType::Float);
+        if stats.long_text {
             *spec = RenderColumnSpec {
                 ellipsis: Some(LONG_TEXT_CHARS),
                 ..RenderColumnSpec::default()
             };
-        } else if column_types[name] == ColumnType::String
-            && values
-                .get(name.as_str())
-                .is_some_and(|seen| seen.len() > MAX_CATEGORIES)
-        {
+        } else if stats.values.len() == 1 || (!numeric && stats.values.len() > MAX_CATEGORIES) {
             *spec = RenderColumnSpec::default();
         }
     }
