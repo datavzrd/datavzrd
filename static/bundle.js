@@ -7612,17 +7612,17 @@ var __webpack_modules__ = ({
 
 
 }),
-"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-select.min.css": (function (module, __webpack_exports__, __webpack_require__) {
+"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-select.min.css": (function (module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/sourceMaps.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/api.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
 // Imports
 
 
-var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
+var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
 // Module
 ___CSS_LOADER_EXPORT___.push([module.id, `/*!
  * Bootstrap-select v1.13.18 (https://developer.snapappointments.com/bootstrap-select)
@@ -7635,17 +7635,17 @@ ___CSS_LOADER_EXPORT___.push([module.id, `/*!
 
 
 }),
-"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-table-fixed-columns.min.css": (function (module, __webpack_exports__, __webpack_require__) {
+"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-table-fixed-columns.min.css": (function (module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/sourceMaps.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/api.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
 // Imports
 
 
-var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
+var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
 // Module
 ___CSS_LOADER_EXPORT___.push([module.id, `/**
   * bootstrap-table - An extended table to integration with some of the most widely used CSS frameworks. (Supports Bootstrap, Semantic UI, Bulma, Material Design, Foundation)
@@ -7662,15 +7662,15 @@ ___CSS_LOADER_EXPORT___.push([module.id, `/**
 
 
 }),
-"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-table.min.css": (function (module, __webpack_exports__, __webpack_require__) {
+"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-table.min.css": (function (module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/sourceMaps.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/api.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/getUrl.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/getUrl.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__);
 // Imports
 
 
@@ -7678,10 +7678,10 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_URL_IMPORT_0___ = new URL(/* asset import */__webpack_require__(/*! data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAATCAQAAADYWf5HAAAAkElEQVQoz7X QMQ5AQBCF4dWQSJxC5wwax1Cq1e7BAdxD5SL+Tq/QCM1oNiJidwox0355mXnG/DrEtIQ6azioNZQxI0ykPhTQIwhCR+BmBYtlK7kLJYwWCcJA9M4qdrZrd8pPjZWPtOqdRQy320YSV17OatFC4euts6z39GYMKRPCTKY9UnPQ6P+GtMRfGtPnBCiqhAeJPmkqAAAAAElFTkSuQmCC */ "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAATCAQAAADYWf5HAAAAkElEQVQoz7X QMQ5AQBCF4dWQSJxC5wwax1Cq1e7BAdxD5SL+Tq/QCM1oNiJidwox0355mXnG/DrEtIQ6azioNZQxI0ykPhTQIwhCR+BmBYtlK7kLJYwWCcJA9M4qdrZrd8pPjZWPtOqdRQy320YSV17OatFC4euts6z39GYMKRPCTKY9UnPQ6P+GtMRfGtPnBCiqhAeJPmkqAAAAAElFTkSuQmCC"), __webpack_require__.b);
 var ___CSS_LOADER_URL_IMPORT_1___ = new URL(/* asset import */__webpack_require__(/*! data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAATCAYAAAByUDbMAAAAZ0lEQVQ4y2NgGLKgquEuFxBPAGI2ahhWCsS/gDibUoO0gPgxEP8H4ttArEyuQYxAPBdqEAxPBImTY5gjEL9DM+wTENuQahAvEO9DMwiGdwAxOymGJQLxTyD+jgWDxCMZRsEoGAVoAADeemwtPcZI2wAAAABJRU5ErkJggg== */ "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAATCAYAAAByUDbMAAAAZ0lEQVQ4y2NgGLKgquEuFxBPAGI2ahhWCsS/gDibUoO0gPgxEP8H4ttArEyuQYxAPBdqEAxPBImTY5gjEL9DM+wTENuQahAvEO9DMwiGdwAxOymGJQLxTyD+jgWDxCMZRsEoGAVoAADeemwtPcZI2wAAAABJRU5ErkJggg=="), __webpack_require__.b);
 var ___CSS_LOADER_URL_IMPORT_2___ = new URL(/* asset import */__webpack_require__(/*! data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAATCAYAAAByUDbMAAAAZUlEQVQ4y2NgGAWjYBSggaqGu5FA/BOIv2PBIPFEUgxjB+IdQPwfC94HxLykus4GiD+hGfQOiB3J8SojEE9EM2wuSJzcsFMG4ttQgx4DsRalkZENxL+AuJQaMcsGxBOAmGvopk8AVz1sLZgg0bsAAAAASUVORK5CYII= */ "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAATCAYAAAByUDbMAAAAZUlEQVQ4y2NgGAWjYBSggaqGu5FA/BOIv2PBIPFEUgxjB+IdQPwfC94HxLykus4GiD+hGfQOiB3J8SojEE9EM2wuSJzcsFMG4ttQgx4DsRalkZENxL+AuJQaMcsGxBOAmGvopk8AVz1sLZgg0bsAAAAASUVORK5CYII="), __webpack_require__.b);
-var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
-var ___CSS_LOADER_URL_REPLACEMENT_0___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_0___);
-var ___CSS_LOADER_URL_REPLACEMENT_1___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_1___);
-var ___CSS_LOADER_URL_REPLACEMENT_2___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_2___);
+var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
+var ___CSS_LOADER_URL_REPLACEMENT_0___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_0___);
+var ___CSS_LOADER_URL_REPLACEMENT_1___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_1___);
+var ___CSS_LOADER_URL_REPLACEMENT_2___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_2___);
 // Module
 ___CSS_LOADER_EXPORT___.push([module.id, `/**
   * bootstrap-table - An extended table to integration with some of the most widely used CSS frameworks. (Supports Bootstrap, Semantic UI, Bulma, Material Design, Foundation)
@@ -7698,15 +7698,15 @@ ___CSS_LOADER_EXPORT___.push([module.id, `/**
 
 
 }),
-"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/cjs.js!./style/bootstrap.min.css": (function (module, __webpack_exports__, __webpack_require__) {
+"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap.min.css": (function (module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/sourceMaps.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/api.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/getUrl.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/getUrl.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__);
 // Imports
 
 
@@ -7721,17 +7721,17 @@ var ___CSS_LOADER_URL_IMPORT_6___ = new URL(/* asset import */__webpack_require_
 var ___CSS_LOADER_URL_IMPORT_7___ = new URL(/* asset import */__webpack_require__(/*! data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2730%27 height=%2730%27 viewBox=%270 0 30 30%27%3e%3cpath stroke=%27rgba%28255, 255, 255, 0.5%29%27 stroke-linecap=%27round%27 stroke-miterlimit=%2710%27 stroke-width=%272%27 d=%27M4 7h22M4 15h22M4 23h22%27/%3e%3c/svg%3e */ "data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2730%27 height=%2730%27 viewBox=%270 0 30 30%27%3e%3cpath stroke=%27rgba%28255, 255, 255, 0.5%29%27 stroke-linecap=%27round%27 stroke-miterlimit=%2710%27 stroke-width=%272%27 d=%27M4 7h22M4 15h22M4 23h22%27/%3e%3c/svg%3e"), __webpack_require__.b);
 var ___CSS_LOADER_URL_IMPORT_8___ = new URL(/* asset import */__webpack_require__(/*! data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 fill=%27%23fff%27 width=%278%27 height=%278%27 viewBox=%270 0 8 8%27%3e%3cpath d=%27M5.25 0l-4 4 4 4 1.5-1.5L4.25 4l2.5-2.5L5.25 0z%27/%3e%3c/svg%3e */ "data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 fill=%27%23fff%27 width=%278%27 height=%278%27 viewBox=%270 0 8 8%27%3e%3cpath d=%27M5.25 0l-4 4 4 4 1.5-1.5L4.25 4l2.5-2.5L5.25 0z%27/%3e%3c/svg%3e"), __webpack_require__.b);
 var ___CSS_LOADER_URL_IMPORT_9___ = new URL(/* asset import */__webpack_require__(/*! data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 fill=%27%23fff%27 width=%278%27 height=%278%27 viewBox=%270 0 8 8%27%3e%3cpath d=%27M2.75 0l-1.5 1.5L3.75 4l-2.5 2.5L2.75 8l4-4-4-4z%27/%3e%3c/svg%3e */ "data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 fill=%27%23fff%27 width=%278%27 height=%278%27 viewBox=%270 0 8 8%27%3e%3cpath d=%27M2.75 0l-1.5 1.5L3.75 4l-2.5 2.5L2.75 8l4-4-4-4z%27/%3e%3c/svg%3e"), __webpack_require__.b);
-var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
-var ___CSS_LOADER_URL_REPLACEMENT_0___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_0___);
-var ___CSS_LOADER_URL_REPLACEMENT_1___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_1___);
-var ___CSS_LOADER_URL_REPLACEMENT_2___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_2___);
-var ___CSS_LOADER_URL_REPLACEMENT_3___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_3___);
-var ___CSS_LOADER_URL_REPLACEMENT_4___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_4___);
-var ___CSS_LOADER_URL_REPLACEMENT_5___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_5___);
-var ___CSS_LOADER_URL_REPLACEMENT_6___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_6___);
-var ___CSS_LOADER_URL_REPLACEMENT_7___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_7___);
-var ___CSS_LOADER_URL_REPLACEMENT_8___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_8___);
-var ___CSS_LOADER_URL_REPLACEMENT_9___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_9___);
+var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
+var ___CSS_LOADER_URL_REPLACEMENT_0___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_0___);
+var ___CSS_LOADER_URL_REPLACEMENT_1___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_1___);
+var ___CSS_LOADER_URL_REPLACEMENT_2___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_2___);
+var ___CSS_LOADER_URL_REPLACEMENT_3___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_3___);
+var ___CSS_LOADER_URL_REPLACEMENT_4___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_4___);
+var ___CSS_LOADER_URL_REPLACEMENT_5___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_5___);
+var ___CSS_LOADER_URL_REPLACEMENT_6___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_6___);
+var ___CSS_LOADER_URL_REPLACEMENT_7___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_7___);
+var ___CSS_LOADER_URL_REPLACEMENT_8___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_8___);
+var ___CSS_LOADER_URL_REPLACEMENT_9___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_9___);
 // Module
 ___CSS_LOADER_EXPORT___.push([module.id, `/*!
  * Bootstrap v4.5.2 (https://getbootstrap.com/)
@@ -7745,24 +7745,24 @@ ___CSS_LOADER_EXPORT___.push([module.id, `/*!
 
 
 }),
-"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/cjs.js!./style/datavzrd.css": (function (module, __webpack_exports__, __webpack_require__) {
+"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/datavzrd.css": (function (module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/sourceMaps.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/api.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/getUrl.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/getUrl.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__);
 // Imports
 
 
 
 var ___CSS_LOADER_URL_IMPORT_0___ = new URL(/* asset import */__webpack_require__(/*! data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M4 8a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7A.5.5 0 0 1 4 8z"/></svg> */ "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"currentColor\" viewBox=\"0 0 16 16\"><path d=\"M4 8a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7A.5.5 0 0 1 4 8z\"/></svg>"), __webpack_require__.b);
 var ___CSS_LOADER_URL_IMPORT_1___ = new URL(/* asset import */__webpack_require__(/*! data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z"/></svg> */ "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"currentColor\" viewBox=\"0 0 16 16\"><path d=\"M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z\"/></svg>"), __webpack_require__.b);
-var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
-var ___CSS_LOADER_URL_REPLACEMENT_0___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_0___);
-var ___CSS_LOADER_URL_REPLACEMENT_1___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_1___);
+var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
+var ___CSS_LOADER_URL_REPLACEMENT_0___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_0___);
+var ___CSS_LOADER_URL_REPLACEMENT_1___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_1___);
 // Module
 ___CSS_LOADER_EXPORT___.push([module.id, `* {
     color-adjust: exact!important;
@@ -8399,7 +8399,7 @@ th.col-drag-over {
 
 
 }),
-"./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/api.js": (function (module) {
+"./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js": (function (module) {
 "use strict";
 
 
@@ -8488,7 +8488,7 @@ module.exports = function (cssWithMappingToString) {
 };
 
 }),
-"./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/getUrl.js": (function (module) {
+"./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js": (function (module) {
 "use strict";
 
 
@@ -8518,7 +8518,7 @@ module.exports = function (url, options) {
 };
 
 }),
-"./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/runtime/sourceMaps.js": (function (module) {
+"./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js": (function (module) {
 "use strict";
 
 
@@ -69260,19 +69260,19 @@ if (typeof define === 'function' && define.amd) {
 "./style/bootstrap-select.min.css": (function (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertBySelector.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/cjs.js!./bootstrap-select.min.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-select.min.css");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./bootstrap-select.min.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-select.min.css");
 
       
       
@@ -69286,39 +69286,39 @@ __webpack_require__.r(__webpack_exports__);
 
 var options = {};
 
-options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
-options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
+options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
+options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
 
-      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
+      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
     
-options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
-options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
+options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
+options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
 
-var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
-
-
+var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
 
 
-       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
+
+
+       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
 
 
 }),
 "./style/bootstrap-table-fixed-columns.min.css": (function (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertBySelector.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/cjs.js!./bootstrap-table-fixed-columns.min.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-table-fixed-columns.min.css");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./bootstrap-table-fixed-columns.min.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-table-fixed-columns.min.css");
 
       
       
@@ -69332,39 +69332,39 @@ __webpack_require__.r(__webpack_exports__);
 
 var options = {};
 
-options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
-options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
+options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
+options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
 
-      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
+      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
     
-options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
-options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
+options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
+options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
 
-var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
-
-
+var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
 
 
-       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
+
+
+       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
 
 
 }),
 "./style/bootstrap-table.min.css": (function (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertBySelector.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/cjs.js!./bootstrap-table.min.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-table.min.css");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./bootstrap-table.min.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-table.min.css");
 
       
       
@@ -69378,39 +69378,39 @@ __webpack_require__.r(__webpack_exports__);
 
 var options = {};
 
-options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
-options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
+options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
+options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
 
-      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
+      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
     
-options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
-options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
+options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
+options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
 
-var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
-
-
+var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
 
 
-       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
+
+
+       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
 
 
 }),
 "./style/bootstrap.min.css": (function (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertBySelector.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/cjs.js!./bootstrap.min.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/cjs.js!./style/bootstrap.min.css");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./bootstrap.min.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap.min.css");
 
       
       
@@ -69424,39 +69424,39 @@ __webpack_require__.r(__webpack_exports__);
 
 var options = {};
 
-options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
-options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
+options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
+options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
 
-      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
+      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
     
-options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
-options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
+options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
+options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
 
-var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
-
-
+var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
 
 
-       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
+
+
+       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
 
 
 }),
 "./style/datavzrd.css": (function (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertBySelector.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/cjs.js!./datavzrd.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.34_/node_modules/css-loader/dist/cjs.js!./style/datavzrd.css");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./datavzrd.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.113.0_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/datavzrd.css");
 
       
       
@@ -69470,24 +69470,24 @@ __webpack_require__.r(__webpack_exports__);
 
 var options = {};
 
-options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
-options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
+options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
+options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
 
-      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
+      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
     
-options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
-options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
+options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
+options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
 
-var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_34_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
-
-
+var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_113_0_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
 
 
-       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_34_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
+
+
+       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_113_0_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
 
 
 }),
-"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js": (function (module) {
+"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js": (function (module) {
 "use strict";
 
 
@@ -69575,7 +69575,7 @@ module.exports = function (list, options) {
 };
 
 }),
-"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertBySelector.js": (function (module) {
+"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js": (function (module) {
 "use strict";
 
 
@@ -69613,7 +69613,7 @@ function insertBySelector(insert, style) {
 module.exports = insertBySelector;
 
 }),
-"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/insertStyleElement.js": (function (module) {
+"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js": (function (module) {
 "use strict";
 
 
@@ -69627,7 +69627,7 @@ function insertStyleElement(options) {
 module.exports = insertStyleElement;
 
 }),
-"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js": (function (module, __unused_webpack_exports, __webpack_require__) {
+"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js": (function (module, __unused_webpack_exports, __webpack_require__) {
 "use strict";
 
 
@@ -69641,7 +69641,7 @@ function setAttributesWithoutAttributes(styleElement) {
 module.exports = setAttributesWithoutAttributes;
 
 }),
-"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleDomAPI.js": (function (module) {
+"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js": (function (module) {
 "use strict";
 
 
@@ -69706,7 +69706,7 @@ function domAPI(options) {
 module.exports = domAPI;
 
 }),
-"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.34_/node_modules/style-loader/dist/runtime/styleTagTransform.js": (function (module) {
+"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.113.0_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js": (function (module) {
 "use strict";
 
 
@@ -70391,7 +70391,7 @@ __webpack_require__.d(__webpack_exports__, {
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(jquery__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */var _plot_heatmap__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./plot/heatmap */ "./src/plot/heatmap.js");
 /* harmony import */var _plot_pills__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./plot/pills */ "./src/plot/pills.js");
-/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.4.0_vega-lite@6.5.0_vega@6.4.0__vega@6.4.0/node_modules/vega-embed/build/embed.js");
+/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.2__vega@6.4.2/node_modules/vega-embed/build/embed.js");
 
 
 
@@ -70983,7 +70983,7 @@ __webpack_require__.d(__webpack_exports__, {
 });
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! jquery */ "./node_modules/.pnpm/jquery@3.8.0/node_modules/jquery/dist/jquery.js");
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(jquery__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.4.0_vega-lite@6.5.0_vega@6.4.0__vega@6.4.0/node_modules/vega-embed/build/embed.js");
+/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.2__vega@6.4.2/node_modules/vega-embed/build/embed.js");
 /* harmony import */var _utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../utils */ "./src/utils.js");
 
 
@@ -71419,7 +71419,7 @@ __webpack_require__.d(__webpack_exports__, {
 });
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! jquery */ "./node_modules/.pnpm/jquery@3.8.0/node_modules/jquery/dist/jquery.js");
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(jquery__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.4.0_vega-lite@6.5.0_vega@6.4.0__vega@6.4.0/node_modules/vega-embed/build/embed.js");
+/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.2__vega@6.4.2/node_modules/vega-embed/build/embed.js");
 /* harmony import */var _error__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../error */ "./src/error.js");
 
 
@@ -71557,7 +71557,7 @@ __webpack_require__.d(__webpack_exports__, {
 });
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! jquery */ "./node_modules/.pnpm/jquery@3.8.0/node_modules/jquery/dist/jquery.js");
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(jquery__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var vega__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega */ "./node_modules/.pnpm/vega@6.4.0/node_modules/vega/build/vega.module.js");
+/* harmony import */var vega__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega */ "./node_modules/.pnpm/vega@6.4.2/node_modules/vega/build/vega.module.js");
 /* harmony import */var d3__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! d3 */ "./node_modules/.pnpm/d3-color@3.1.1/node_modules/d3-color/dist/d3-color.mjs");
 /* harmony import */var d3__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! d3 */ "./node_modules/.pnpm/d3@7.9.2/node_modules/d3/dist/d3.mjs");
 /* harmony import */var _utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../utils */ "./src/utils.js");
@@ -72070,7 +72070,7 @@ __webpack_require__.d(__webpack_exports__, {
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! jquery */ "./node_modules/.pnpm/jquery@3.8.0/node_modules/jquery/dist/jquery.js");
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(jquery__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */var _utils__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../utils */ "./src/utils.js");
-/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.4.0_vega-lite@6.5.0_vega@6.4.0__vega@6.4.0/node_modules/vega-embed/build/embed.js");
+/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.2__vega@6.4.2/node_modules/vega-embed/build/embed.js");
 
 
 
@@ -105307,7 +105307,7 @@ const domImage = () => typeof Image !== 'undefined' ? Image : null;
 
 
 }),
-"./node_modules/.pnpm/vega-crossfilter@5.1.3/node_modules/vega-crossfilter/build/vega-crossfilter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-crossfilter@5.1.4/node_modules/vega-crossfilter/build/vega-crossfilter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -105315,8 +105315,8 @@ __webpack_require__.d(__webpack_exports__, {
   resolvefilter: function() { return ResolveFilter; }
 });
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.3/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.4/node_modules/vega-dataflow/build/vega-dataflow.js");
 
 
 
@@ -105431,6 +105431,8 @@ function Dimension (index, i, query) {
   };
 }
 
+const bisectLeft = (0,d3_array__WEBPACK_IMPORTED_MODULE_2__.bisector)(vega_util__WEBPACK_IMPORTED_MODULE_0__.ascending).left;
+
 /**
  * Maintains a list of values, sorted by key.
  */
@@ -105502,7 +105504,7 @@ function SortedIndex() {
       array = value;
       n = size;
     }
-    return [(0,d3_array__WEBPACK_IMPORTED_MODULE_2__.bisectLeft)(array, range[0], 0, n), (0,d3_array__WEBPACK_IMPORTED_MODULE_2__.bisectLeft)(array, range[1], 0, n)];
+    return [bisectLeft(array, range[0], 0, n), bisectLeft(array, range[1], 0, n)];
   }
   return {
     insert: insert,
@@ -105514,11 +105516,7 @@ function SortedIndex() {
   };
 }
 function sort(values, index) {
-  values.sort.call(index, (a, b) => {
-    const x = values[a],
-      y = values[b];
-    return x < y ? -1 : x > y ? 1 : 0;
-  });
+  values.sort.call(index, (a, b) => (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.ascending)(values[a], values[b]));
   return (0,d3_array__WEBPACK_IMPORTED_MODULE_2__.permute)(values, index);
 }
 function merge(base, value0, index0, n0, value1, index1, n1, value, index) {
@@ -105526,7 +105524,7 @@ function merge(base, value0, index0, n0, value1, index1, n1, value, index) {
     i1 = 0,
     i;
   for (i = 0; i0 < n0 && i1 < n1; ++i) {
-    if (value0[i0] < value1[i1]) {
+    if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.ascending)(value0[i0], value1[i1]) < 0) {
       value[i] = value0[i0];
       index[i] = index0[i0++];
     } else {
@@ -105552,7 +105550,7 @@ function merge(base, value0, index0, n0, value1, index1, n1, value, index) {
  * @param {Array} params.query - An array of per-dimension range queries.
  */
 function CrossFilter(params) {
-  vega_dataflow__WEBPACK_IMPORTED_MODULE_0__.Transform.call(this, Bitmaps(), params);
+  vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.Transform.call(this, Bitmaps(), params);
   this._indices = null;
   this._dims = null;
 }
@@ -105576,7 +105574,7 @@ CrossFilter.Definition = {
     }
   }]
 };
-(0,vega_util__WEBPACK_IMPORTED_MODULE_1__.inherits)(CrossFilter, vega_dataflow__WEBPACK_IMPORTED_MODULE_0__.Transform, {
+(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.inherits)(CrossFilter, vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.Transform, {
   transform(_, pulse) {
     if (!this._dims) {
       return this.init(_, pulse);
@@ -105926,7 +105924,7 @@ CrossFilter.Definition = {
  *   parameter value is a reference to a {@link CrossFilter} transform.
  */
 function ResolveFilter(params) {
-  vega_dataflow__WEBPACK_IMPORTED_MODULE_0__.Transform.call(this, null, params);
+  vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.Transform.call(this, null, params);
 }
 ResolveFilter.Definition = {
   'type': 'ResolveFilter',
@@ -105943,7 +105941,7 @@ ResolveFilter.Definition = {
     'description': 'Per-tuple filter bitmaps from a CrossFilter transform.'
   }]
 };
-(0,vega_util__WEBPACK_IMPORTED_MODULE_1__.inherits)(ResolveFilter, vega_dataflow__WEBPACK_IMPORTED_MODULE_0__.Transform, {
+(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.inherits)(ResolveFilter, vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.Transform, {
   transform(_, pulse) {
     const ignore = ~(_.ignore || 0),
       // bit mask where zeros -> dims to ignore
@@ -105993,7 +105991,7 @@ ResolveFilter.Definition = {
 
 
 }),
-"./node_modules/.pnpm/vega-dataflow@6.1.3/node_modules/vega-dataflow/build/vega-dataflow.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-dataflow@6.1.4/node_modules/vega-dataflow/build/vega-dataflow.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -106019,7 +106017,7 @@ __webpack_require__.d(__webpack_exports__, {
   transforms: function() { return transforms; },
   tupleid: function() { return tupleid; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 /* harmony import */var vega_loader__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-loader */ "./node_modules/.pnpm/vega-loader@5.1.3/node_modules/vega-loader/build/vega-loader.browser.js");
 /* harmony import */var vega_format__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-format */ "./node_modules/.pnpm/vega-format@2.1.3/node_modules/vega-format/build/vega-format.js");
 
@@ -106108,7 +106106,7 @@ function setid(t, id) {
  * @return {object} The ingested data tuple.
  */
 function ingest$1(datum) {
-  const t = datum === Object(datum) ? datum : {
+  const t = datum === Object(datum) && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isDate)(datum) ? datum : {
     data: datum
   };
   return tupleid(t) ? t : setid(t, TUPLE_ID++);
@@ -108106,7 +108104,7 @@ function transform(type) {
 
 
 }),
-"./node_modules/.pnpm/vega-embed@7.4.0_vega-lite@6.5.0_vega@6.4.0__vega@6.4.0/node_modules/vega-embed/build/embed.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.2__vega@6.4.2/node_modules/vega-embed/build/embed.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -108119,12 +108117,12 @@ __webpack_require__.d(__webpack_exports__, {
   version: function() { return version; }
 });
 /* harmony import */var json_stringify_pretty_compact__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! json-stringify-pretty-compact */ "./node_modules/.pnpm/json-stringify-pretty-compact@4.0.0/node_modules/json-stringify-pretty-compact/index.js");
-/* harmony import */var vega__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega */ "./node_modules/.pnpm/vega@6.4.0/node_modules/vega/build/vega.module.js");
+/* harmony import */var vega__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega */ "./node_modules/.pnpm/vega@6.4.2/node_modules/vega/build/vega.module.js");
 /* harmony import */var vega_interpreter__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-interpreter */ "./node_modules/.pnpm/vega-interpreter@2.3.2/node_modules/vega-interpreter/build/vega-interpreter.js");
-/* harmony import */var vega_lite__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-lite */ "./node_modules/.pnpm/vega-lite@6.5.0_vega@6.4.0/node_modules/vega-lite/build/index.js");
+/* harmony import */var vega_lite__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-lite */ "./node_modules/.pnpm/vega-lite@6.5.0_vega@6.4.2/node_modules/vega-lite/build/index.js");
 /* harmony import */var vega_schema_url_parser__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-schema-url-parser */ "./node_modules/.pnpm/vega-schema-url-parser@3.0.2/node_modules/vega-schema-url-parser/dist/parser.modern.js");
-/* harmony import */var vega_themes__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! vega-themes */ "./node_modules/.pnpm/vega-themes@3.0.0_vega-lite@6.5.0_vega@6.4.0__vega@6.4.0/node_modules/vega-themes/build/index.js");
-/* harmony import */var vega_tooltip__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! vega-tooltip */ "./node_modules/.pnpm/vega-tooltip@1.1.0/node_modules/vega-tooltip/build/index.js");
+/* harmony import */var vega_themes__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! vega-themes */ "./node_modules/.pnpm/vega-themes@3.0.0_vega-lite@6.5.0_vega@6.4.2__vega@6.4.2/node_modules/vega-themes/build/index.js");
+/* harmony import */var vega_tooltip__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! vega-tooltip */ "./node_modules/.pnpm/vega-tooltip@1.1.1/node_modules/vega-tooltip/build/index.js");
 
 
 
@@ -110679,6 +110677,25 @@ var embedStyle = `.vega-embed {
   opacity: 1 !important;
   transition: opacity 0.2s ease;
 }
+.vega-embed .vega-actions a,
+.vega-embed .vega-actions .vega-fullscreen,
+.vega-embed > .vega-fullscreen-close {
+  padding: 8px 16px;
+  font-family: sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  color: #434a56;
+  text-decoration: none;
+}
+.vega-embed .vega-actions a:hover, .vega-embed .vega-actions a:focus,
+.vega-embed .vega-actions .vega-fullscreen:hover,
+.vega-embed .vega-actions .vega-fullscreen:focus,
+.vega-embed > .vega-fullscreen-close:hover,
+.vega-embed > .vega-fullscreen-close:focus {
+  background-color: #f7f7f9;
+  color: black;
+}
 .vega-embed .vega-actions {
   position: absolute;
   z-index: 1001;
@@ -110697,18 +110714,14 @@ var embedStyle = `.vega-embed {
   animation-timing-function: cubic-bezier(0.2, 0, 0.13, 1.5);
   text-align: left;
 }
-.vega-embed .vega-actions a {
-  padding: 8px 16px;
-  font-family: sans-serif;
-  font-size: 14px;
-  font-weight: 600;
-  white-space: nowrap;
-  color: #434a56;
-  text-decoration: none;
+.vega-embed .vega-actions[hidden] {
+  display: none;
 }
-.vega-embed .vega-actions a:hover, .vega-embed .vega-actions a:focus {
-  background-color: #f7f7f9;
-  color: black;
+.vega-embed .vega-actions .vega-fullscreen {
+  background-color: transparent;
+  border: 0;
+  cursor: pointer;
+  text-align: inherit;
 }
 .vega-embed .vega-actions::before, .vega-embed .vega-actions::after {
   content: "";
@@ -110735,6 +110748,22 @@ var embedStyle = `.vega-embed {
 .vega-embed .chart-wrapper.fit-y {
   height: 100%;
 }
+.vega-embed:fullscreen {
+  display: grid;
+  place-items: safe center;
+  overflow: auto;
+  padding-right: 0;
+}
+.vega-embed > .vega-fullscreen-close {
+  position: fixed;
+  top: 8px;
+  right: 8px;
+  z-index: 1000;
+  background-color: white;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  cursor: pointer;
+}
 
 .vega-embed-wrapper {
   max-width: 100%;
@@ -110753,6 +110782,243 @@ var embedStyle = `.vega-embed {
   }
 }
 `;
+
+/**
+ * Extract permitted options from a spec's `usermeta.embedOptions` without
+ * mutating the input spec or overriding host-configured options.
+ */
+function embedOptionsFromUsermeta(parsedSpec, hostOpts, logger) {
+    if (!isRecord(parsedSpec.usermeta)) {
+        return {};
+    }
+    const raw = parsedSpec.usermeta.embedOptions;
+    if (!isRecord(raw)) {
+        return {};
+    }
+    const out = {};
+    for (const [key, value] of Object.entries(raw)) {
+        if (value === undefined)
+            continue;
+        if (!isEmbedOptionKey(key)) {
+            logger.warn(`Ignoring ${key} in usermeta.embedOptions.`);
+            continue;
+        }
+        applyPolicy(out, key, value, hostOpts, logger);
+    }
+    return out;
+}
+// Classify every EmbedOptions key for usermeta.embedOptions
+// - chart(...)      chart-level option; a valid usermeta value replaces the host's
+// - hostOption(...) host-level or page-global option; only applied when unset by the host
+// - constrain(...)  usermeta may only narrow host restrictions, never widen them
+// - 'deny'          host-only; never read from usermeta
+const USERMETA_POLICY = {
+    downloadFileName: chart(guard(vega__WEBPACK_IMPORTED_MODULE_1__.isString)),
+    forceActionsMenu: chart(guard(vega__WEBPACK_IMPORTED_MODULE_1__.isBoolean)),
+    height: chart(guard(vega__WEBPACK_IMPORTED_MODULE_1__.isNumber)),
+    hover: chart(guard((v) => (0,vega__WEBPACK_IMPORTED_MODULE_1__.isBoolean)(v) || isRecord(v))),
+    mode: chart(guard(isMode)),
+    padding: chart(guard(isNumberOrRecord)),
+    renderer: chart(guard(vega__WEBPACK_IMPORTED_MODULE_1__.isString)),
+    scaleFactor: chart(guard(isNumberOrRecord)),
+    theme: chart(guard(isTheme)),
+    width: chart(guard(vega__WEBPACK_IMPORTED_MODULE_1__.isNumber)),
+    config: chart(guard(isRecord)),
+    patch: chart(guard(Array.isArray)),
+    tooltip: chart(pickTooltip),
+    formatLocale: hostOption(guard(isRecord)),
+    timeFormatLocale: hostOption(guard(isRecord)),
+    logLevel: hostOption(guard(vega__WEBPACK_IMPORTED_MODULE_1__.isNumber)),
+    defaultStyle: hostOption(guard(vega__WEBPACK_IMPORTED_MODULE_1__.isBoolean)),
+    loader: hostOption(pickLoader),
+    actions: constrain(restrictActions),
+    ast: constrain(guardAst),
+    bind: 'deny',
+    editorUrl: 'deny',
+    expr: 'deny',
+    expressionFunctions: 'deny',
+    i18n: 'deny',
+    logger: 'deny',
+    sourceFooter: 'deny',
+    sourceHeader: 'deny',
+    viewClass: 'deny',
+};
+function isEmbedOptionKey(key) {
+    return Object.hasOwn(USERMETA_POLICY, key);
+}
+function applyPolicy(out, key, value, hostOpts, logger) {
+    const policy = USERMETA_POLICY[key];
+    if (policy === 'deny') {
+        logger.warn(`Ignoring ${key} in usermeta.embedOptions.`);
+        return;
+    }
+    if (policy.precedence === 'host' && hostOpts[key] !== undefined) {
+        logger.warn(`Ignoring ${key} in usermeta.embedOptions.`);
+        return;
+    }
+    const sanitized = policy.sanitize(value, hostOpts, logger, key);
+    if (sanitized !== undefined) {
+        out[key] = sanitized;
+    }
+}
+// --- Policy combinators & option sanitizers ---
+function chart(sanitize) {
+    return { precedence: 'chart', sanitize };
+}
+function hostOption(sanitize) {
+    return { precedence: 'host', sanitize };
+}
+function constrain(sanitize) {
+    return { precedence: 'constrain', sanitize };
+}
+function guard(check) {
+    return (value, _hostOpts, logger, key) => {
+        if (check(value))
+            return value;
+        logger.warn(`Ignoring ${key} in usermeta.embedOptions.`);
+        return undefined;
+    };
+}
+function guardAst(value, hostOpts, logger, key) {
+    // Host-set `ast: true` must not be disabled by the spec.
+    if (!(0,vega__WEBPACK_IMPORTED_MODULE_1__.isBoolean)(value) || (hostOpts.ast === true && value === false)) {
+        logger.warn(`Ignoring ${key} in usermeta.embedOptions.`);
+        return undefined;
+    }
+    return value;
+}
+const LOADER_FIELDS = {
+    target: vega__WEBPACK_IMPORTED_MODULE_1__.isString,
+    rel: vega__WEBPACK_IMPORTED_MODULE_1__.isString,
+};
+const TOOLTIP_FIELDS = {
+    theme: vega__WEBPACK_IMPORTED_MODULE_1__.isString,
+    offsetX: vega__WEBPACK_IMPORTED_MODULE_1__.isNumber,
+    offsetY: vega__WEBPACK_IMPORTED_MODULE_1__.isNumber,
+    maxDepth: vega__WEBPACK_IMPORTED_MODULE_1__.isNumber,
+    disableDefaultStyle: vega__WEBPACK_IMPORTED_MODULE_1__.isBoolean,
+    anchor: vega__WEBPACK_IMPORTED_MODULE_1__.isString,
+    position: (v) => (0,vega__WEBPACK_IMPORTED_MODULE_1__.isString)(v) || (Array.isArray(v) && v.every(vega__WEBPACK_IMPORTED_MODULE_1__.isString)),
+};
+function pickAllowed(value, fields, path, logger) {
+    if (!isRecord(value)) {
+        logger.warn(`Ignoring ${path} in usermeta.embedOptions.`);
+        return undefined;
+    }
+    const out = {};
+    for (const [key, val] of Object.entries(value)) {
+        if (val === undefined)
+            continue;
+        // Object.hasOwn rejects prototype keys such as `constructor`.
+        if (Object.hasOwn(fields, key) && fields[key](val)) {
+            out[key] = val;
+        }
+        else {
+            logger.warn(`Ignoring ${path}.${key} in usermeta.embedOptions.`);
+        }
+    }
+    return Object.keys(out).length > 0 ? out : undefined;
+}
+function pickLoader(value, _hostOpts, logger, key) {
+    return pickAllowed(value, LOADER_FIELDS, key, logger);
+}
+function pickTooltip(value, _hostOpts, logger, key) {
+    if ((0,vega__WEBPACK_IMPORTED_MODULE_1__.isBoolean)(value))
+        return value;
+    return pickAllowed(value, TOOLTIP_FIELDS, key, logger);
+}
+function restrictActions(value, hostOpts, logger, key) {
+    if (!(0,vega__WEBPACK_IMPORTED_MODULE_1__.isBoolean)(value) && !isActionsObject(value)) {
+        logger.warn(`Ignoring ${key} in usermeta.embedOptions.`);
+        return undefined;
+    }
+    const host = hostOpts.actions;
+    if (isWideningHost(host, value)) {
+        if (value !== false)
+            logger.warn(`Ignoring ${key} in usermeta.embedOptions.`);
+        return undefined;
+    }
+    if (isActionsObject(host) && isActionsObject(value)) {
+        const out = { ...value };
+        dropHostDisabledKeys(host, out, ['source', 'compiled', 'fullscreen', 'editor'], key, logger);
+        if ('export' in out) {
+            const restricted = restrictExportFlags(host.export, out.export, logger);
+            if (restricted === undefined) {
+                delete out.export;
+            }
+            else {
+                out.export = restricted;
+            }
+        }
+        return out;
+    }
+    return value;
+}
+function restrictExportFlags(host, candidate, logger) {
+    if (candidate === undefined)
+        return undefined;
+    if (isWideningHost(host, candidate)) {
+        if (candidate !== false)
+            logger.warn('Ignoring actions.export in usermeta.embedOptions.');
+        return undefined;
+    }
+    if (isExportFlags(host) && isExportFlags(candidate)) {
+        const out = { ...candidate };
+        dropHostDisabledKeys(host, out, ['svg', 'png'], 'actions.export', logger);
+        return out;
+    }
+    return candidate;
+}
+function hasDisabledFlag(v) {
+    return v === false || (isRecord(v) && Object.values(v).some(hasDisabledFlag));
+}
+function isWideningHost(host, candidate) {
+    return host === false || (candidate === true && hasDisabledFlag(host));
+}
+function dropHostDisabledKeys(host, out, keys, prefix, logger) {
+    for (const key of keys) {
+        if (host[key] === false && out[key] !== undefined) {
+            if (out[key] !== false)
+                logger.warn(`Ignoring ${prefix}.${key} in usermeta.embedOptions.`);
+            delete out[key];
+        }
+    }
+}
+const BOOLEAN_ACTIONS = {
+    source: true,
+    compiled: true,
+    fullscreen: true,
+    editor: true,
+};
+function isRecord(v) {
+    return (0,vega__WEBPACK_IMPORTED_MODULE_1__.isObject)(v) && !Array.isArray(v);
+}
+function isNumberOrRecord(v) {
+    return (0,vega__WEBPACK_IMPORTED_MODULE_1__.isNumber)(v) || isRecord(v);
+}
+function isMode(v) {
+    return v === 'vega' || v === 'vega-lite';
+}
+function isTheme(v) {
+    return (0,vega__WEBPACK_IMPORTED_MODULE_1__.isString)(v) && v !== 'version' && Object.hasOwn(vega_themes__WEBPACK_IMPORTED_MODULE_5__, v);
+}
+function isExportFlags(v) {
+    return (isRecord(v) &&
+        Object.entries(v).every(([k, val]) => (k === 'svg' || k === 'png') && (val === undefined || (0,vega__WEBPACK_IMPORTED_MODULE_1__.isBoolean)(val))));
+}
+function isActionsObject(v) {
+    if (!isRecord(v))
+        return false;
+    return Object.entries(v).every(([k, val]) => {
+        if (val === undefined)
+            return true;
+        if (k === 'export')
+            return (0,vega__WEBPACK_IMPORTED_MODULE_1__.isBoolean)(val) || isExportFlags(val);
+        if (Object.hasOwn(BOOLEAN_ACTIONS, k))
+            return (0,vega__WEBPACK_IMPORTED_MODULE_1__.isBoolean)(val);
+        return false;
+    });
+}
 
 /**
  * Return true if the string is a valid URL using a supported protocol (absolute paths using HTTP or HTTPS only).
@@ -110779,7 +111045,7 @@ function deepMerge_(dest, src) {
     }
 }
 
-var version$1 = "7.4.0";
+var version$1 = "7.5.0";
 var pkg = {
 	version: version$1};
 
@@ -110791,11 +111057,19 @@ const w = (typeof window !== 'undefined' ? window : undefined);
 if (vegaLite === undefined && w?.vl?.compile) {
     vegaLite = w.vl;
 }
-const DEFAULT_ACTIONS = { export: { svg: true, png: true }, source: true, compiled: true, editor: true };
+const DEFAULT_ACTIONS = {
+    export: { svg: true, png: true },
+    source: true,
+    compiled: true,
+    fullscreen: true,
+    editor: true,
+};
 const I18N = {
     CLICK_TO_VIEW_ACTIONS: 'Click to view actions',
     COMPILED_ACTION: 'View Compiled Vega',
     EDITOR_ACTION: 'Open in Vega Editor',
+    EXIT_FULLSCREEN_ACTION: 'Close',
+    FULLSCREEN_ACTION: 'View Fullscreen',
     PNG_ACTION: 'Save as PNG',
     SOURCE_ACTION: 'View Source',
     SVG_ACTION: 'Save as SVG',
@@ -110823,11 +111097,28 @@ function isTooltipHandler(h) {
     return typeof h === 'function';
 }
 function viewSource(source, sourceHeader, sourceFooter, mode) {
-    const header = `<html><head>${sourceHeader}</head><body><pre><code class="json">`;
-    const footer = `</code></pre>${sourceFooter}</body></html>`;
     const win = window.open('');
-    win.document.write(header + source + footer);
-    win.document.title = `${NAMES[mode]} JSON Source`;
+    if (!win) {
+        return;
+    }
+    // Trust boundary: only host HTML (sourceHeader/sourceFooter) is parsed as
+    // markup; the untrusted spec (`source`) is inserted as text.
+    win.opener = null;
+    const doc = win.document;
+    doc.open();
+    doc.write(`<html><head>${sourceHeader}</head><body><pre><code class="json"></code></pre></body></html>`);
+    doc.close();
+    const code = doc.querySelector('pre > code.json');
+    if (code) {
+        code.textContent = source;
+    }
+    else if (doc.body) {
+        doc.body.textContent = source;
+    }
+    if (sourceFooter && doc.body) {
+        doc.body.appendChild(doc.createRange().createContextualFragment(sourceFooter));
+    }
+    doc.title = `${NAMES[mode]} JSON Source`;
 }
 /**
  * Try to guess the type of spec.
@@ -110870,14 +111161,6 @@ function isLoader(o) {
 function createLoader(opts) {
     return isLoader(opts) ? opts : vega.loader(opts);
 }
-function embedOptionsFromUsermeta(parsedSpec) {
-    const opts = parsedSpec.usermeta?.embedOptions ?? {};
-    if ((0,vega__WEBPACK_IMPORTED_MODULE_1__.isString)(opts.defaultStyle)) {
-        // we don't allow styles set via usermeta since it would allow injection of logic (we set the style via innerHTML)
-        opts.defaultStyle = false;
-    }
-    return opts;
-}
 /**
  * Embed a Vega visualization component in a web page. This function returns a promise.
  *
@@ -110896,7 +111179,10 @@ async function embed(el, spec, opts = {}) {
     else {
         parsedSpec = spec;
     }
-    const loadedEmbedOptions = embedOptionsFromUsermeta(parsedSpec);
+    const logger$1 = opts.logger ?? (0,vega__WEBPACK_IMPORTED_MODULE_1__.logger)(vega.Warn);
+    if (opts.logLevel !== undefined)
+        logger$1.level(opts.logLevel);
+    const loadedEmbedOptions = embedOptionsFromUsermeta(parsedSpec, opts, logger$1);
     const usermetaLoader = loadedEmbedOptions.loader;
     // either create the loader for the first time or create a new loader if the spec has new loader options
     if (!loader || usermetaLoader) {
@@ -110908,7 +111194,7 @@ async function embed(el, spec, opts = {}) {
         ...mergeDeep(parsedOpts, usermetaOpts),
         config: (0,vega__WEBPACK_IMPORTED_MODULE_1__.mergeConfig)(parsedOpts.config ?? {}, usermetaOpts.config ?? {}),
     };
-    return await _embed(el, parsedSpec, mergedOpts, loader);
+    return await _embed(el, parsedSpec, mergedOpts, loader, logger$1);
 }
 async function loadOpts(opt, loader) {
     const config = (0,vega__WEBPACK_IMPORTED_MODULE_1__.isString)(opt.config) ? JSON.parse(await loader.load(opt.config)) : (opt.config ?? {});
@@ -110925,14 +111211,13 @@ function getRoot(el) {
         ? { root: possibleRoot, rootContainer: possibleRoot }
         : { root: document, rootContainer: document.head ?? document.body };
 }
-async function _embed(el, spec, opts = {}, loader) {
+async function _embed(el, spec, opts, loader, logger) {
     const config = opts.theme ? (0,vega__WEBPACK_IMPORTED_MODULE_1__.mergeConfig)(vega_themes__WEBPACK_IMPORTED_MODULE_5__[opts.theme], opts.config ?? {}) : opts.config;
     const actions = (0,vega__WEBPACK_IMPORTED_MODULE_1__.isBoolean)(opts.actions) ? opts.actions : mergeDeep({}, DEFAULT_ACTIONS, opts.actions ?? {});
     const i18n = { ...I18N, ...opts.i18n };
     const renderer = opts.renderer ?? 'svg';
-    const logger$1 = opts.logger ?? (0,vega__WEBPACK_IMPORTED_MODULE_1__.logger)(vega.Warn);
     if (opts.logLevel !== undefined)
-        logger$1.level(opts.logLevel);
+        logger.level(opts.logLevel);
     const downloadFileName = opts.downloadFileName ?? 'visualization';
     const element = typeof el === 'string' ? document.querySelector(el) : el;
     if (!element) {
@@ -110951,13 +111236,13 @@ async function _embed(el, spec, opts = {}, loader) {
             rootContainer.appendChild(style);
         }
     }
-    const mode = guessMode(spec, logger$1, opts.mode);
-    let vgSpec = PREPROCESSOR[mode](spec, logger$1, config);
+    const mode = guessMode(spec, logger, opts.mode);
+    let vgSpec = PREPROCESSOR[mode](spec, logger, config);
     if (mode === 'vega-lite') {
         if (vgSpec.$schema) {
             const parsed = (0,vega_schema_url_parser__WEBPACK_IMPORTED_MODULE_4__["default"])(vgSpec.$schema);
             if (!satisfies(VERSION.vega, `^${parsed.version.slice(1)}`)) {
-                logger$1.warn(`The compiled spec uses Vega ${parsed.version}, but current version is v${VERSION.vega}.`);
+                logger.warn(`The compiled spec uses Vega ${parsed.version}, but current version is v${VERSION.vega}.`);
             }
         }
     }
@@ -111002,7 +111287,7 @@ async function _embed(el, spec, opts = {}, loader) {
     const runtime = vega.parse(vgSpec, mode === 'vega-lite' ? {} : config, { ast });
     const view = new (opts.viewClass || vega.View)(runtime, {
         loader,
-        logger: logger$1,
+        logger,
         renderer,
         ...(ast ? { expr: vega.expressionInterpreter ?? opts.expr ?? vega_interpreter__WEBPACK_IMPORTED_MODULE_2__.expressionInterpreter } : {}),
     });
@@ -111047,25 +111332,26 @@ async function _embed(el, spec, opts = {}, loader) {
     }
     await view.initialize(container, opts.bind).runAsync();
     let documentClickHandler;
+    let cleanupFullscreenAction;
     if (actions !== false) {
-        let wrapper = element;
-        if (opts.defaultStyle !== false || opts.forceActionsMenu) {
-            const details = document.createElement('details');
+        const details = opts.defaultStyle !== false || opts.forceActionsMenu ? document.createElement('details') : undefined;
+        let summary;
+        if (details) {
             details.title = i18n.CLICK_TO_VIEW_ACTIONS;
             element.append(details);
-            wrapper = details;
-            const summary = document.createElement('summary');
+            summary = document.createElement('summary');
             summary.innerHTML = SVG_CIRCLES;
+            summary.setAttribute('aria-label', i18n.CLICK_TO_VIEW_ACTIONS);
             details.append(summary);
             documentClickHandler = (ev) => {
-                if (!details.contains(ev.target)) {
+                if (!ev.composedPath().includes(details)) {
                     details.removeAttribute('open');
                 }
             };
             document.addEventListener('click', documentClickHandler);
         }
         const ctrl = document.createElement('div');
-        wrapper.append(ctrl);
+        (details ?? element).append(ctrl);
         ctrl.classList.add('vega-actions');
         // add 'Export' action
         if (actions === true || actions.export !== false) {
@@ -111110,11 +111396,72 @@ async function _embed(el, spec, opts = {}, loader) {
             });
             ctrl.append(compileLink);
         }
+        const ownerDocument = element.ownerDocument;
+        if ((actions === true || actions.fullscreen !== false) &&
+            ownerDocument.fullscreenEnabled &&
+            typeof element.requestFullscreen === 'function') {
+            const fullscreenButton = ownerDocument.createElement('button');
+            fullscreenButton.type = 'button';
+            fullscreenButton.className = 'vega-fullscreen';
+            fullscreenButton.textContent = i18n.FULLSCREEN_ACTION;
+            ctrl.append(fullscreenButton);
+            const closeButton = ownerDocument.createElement('button');
+            closeButton.type = 'button';
+            closeButton.className = 'vega-fullscreen-close';
+            closeButton.textContent = i18n.EXIT_FULLSCREEN_ACTION;
+            closeButton.hidden = true;
+            element.append(closeButton);
+            const actionMenu = details ?? ctrl;
+            const { style } = element;
+            const initialBackground = style.background;
+            const isFullscreen = () => {
+                const root = element.getRootNode();
+                return ('fullscreenElement' in root ? root.fullscreenElement : ownerDocument.fullscreenElement) === element;
+            };
+            const updateFullscreenActions = () => {
+                const fullscreen = isFullscreen();
+                if (actionMenu.hidden === fullscreen)
+                    return;
+                actionMenu.removeAttribute('open');
+                actionMenu.hidden = fullscreen;
+                closeButton.hidden = !fullscreen;
+                style.background = fullscreen ? view.background() || 'white' : initialBackground;
+                (fullscreen ? closeButton : (summary ?? fullscreenButton)).focus();
+            };
+            const changeFullscreen = async (enter) => {
+                try {
+                    if (enter) {
+                        await element.requestFullscreen();
+                    }
+                    else if (isFullscreen()) {
+                        await ownerDocument.exitFullscreen();
+                    }
+                }
+                catch (error) {
+                    logger.warn('Could not change fullscreen mode:', error);
+                }
+            };
+            const enterFullscreen = () => changeFullscreen(true);
+            const exitFullscreen = () => changeFullscreen(false);
+            fullscreenButton.addEventListener('click', enterFullscreen);
+            closeButton.addEventListener('click', exitFullscreen);
+            ownerDocument.addEventListener('fullscreenchange', updateFullscreenActions);
+            updateFullscreenActions();
+            cleanupFullscreenAction = () => {
+                fullscreenButton.removeEventListener('click', enterFullscreen);
+                closeButton.removeEventListener('click', exitFullscreen);
+                ownerDocument.removeEventListener('fullscreenchange', updateFullscreenActions);
+                actionMenu.hidden = false;
+                style.background = initialBackground;
+                closeButton.remove();
+                void exitFullscreen();
+            };
+        }
         // add 'Open in Vega Editor' action
         const editorUrl = opts.editorUrl ?? 'https://vega.github.io/editor/';
         const showEditorAction = actions === true || actions.editor !== false;
         if (showEditorAction && !isValidEditorURL(editorUrl)) {
-            logger$1.warn(`Ignoring the editor action since editorUrl is not an http or https url: ${editorUrl}`);
+            logger.warn(`Ignoring the editor action since editorUrl is not an http or https url: ${editorUrl}`);
         }
         else if (showEditorAction) {
             const editorLink = document.createElement('a');
@@ -111136,6 +111483,7 @@ async function _embed(el, spec, opts = {}, loader) {
         if (documentClickHandler) {
             document.removeEventListener('click', documentClickHandler);
         }
+        cleanupFullscreenAction?.();
         view.finalize();
     }
     return { view, spec, vgSpec, finalize, embedOptions: opts };
@@ -111213,9 +111561,9 @@ __webpack_require__.d(__webpack_exports__, {
   sortitems: function() { return SortItems; },
   stack: function() { return Stack; }
 });
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.3/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.4/node_modules/vega-dataflow/build/vega-dataflow.js");
 /* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.3/node_modules/vega-scale/build/vega-scale.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
 /* harmony import */var d3_interpolate__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! d3-interpolate */ "./node_modules/.pnpm/d3-interpolate@3.0.2/node_modules/d3-interpolate/dist/d3-interpolate.mjs");
 
@@ -112395,7 +112743,7 @@ __webpack_require__.d(__webpack_exports__, {
   functions: function() { return Functions; },
   parseExpression: function() { return parser; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 
 
 const RawCode = 'RawCode';
@@ -114003,8 +114351,8 @@ __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   force: function() { return Force; }
 });
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.3/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.4/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_force__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! d3-force */ "./node_modules/.pnpm/d3-force@3.0.1/node_modules/d3-force/dist/d3-force.mjs");
 
 
@@ -114313,8 +114661,8 @@ __webpack_require__.d(__webpack_exports__, {
 });
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
 /* harmony import */var d3_format__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! d3-format */ "./node_modules/.pnpm/d3-format@3.1.3/node_modules/d3-format/dist/d3-format.mjs");
-/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.0/node_modules/vega-time/build/vega-time.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.1/node_modules/vega-time/build/vega-time.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_time_format__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! d3-time-format */ "./node_modules/.pnpm/d3-time-format@4.1.1/node_modules/d3-time-format/dist/d3-time-format.mjs");
 
 
@@ -114505,7 +114853,7 @@ function resetDefaultLocale() {
 
 
 }),
-"./node_modules/.pnpm/vega-functions@6.2.1/node_modules/vega-functions/build/vega-functions.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-functions@6.2.2/node_modules/vega-functions/build/vega-functions.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -114575,17 +114923,17 @@ __webpack_require__.d(__webpack_exports__, {
   warn: function() { return warn; },
   windowSize: function() { return windowSize; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_ease__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! d3-ease */ "./node_modules/.pnpm/d3-ease@3.0.2/node_modules/d3-ease/dist/d3-ease.mjs");
 /* harmony import */var vega_expression__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-expression */ "./node_modules/.pnpm/vega-expression@6.2.2/node_modules/vega-expression/build/vega-expression.js");
 /* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.3/node_modules/vega-scale/build/vega-scale.js");
 /* harmony import */var d3_geo__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! d3-geo */ "./node_modules/.pnpm/d3-geo@3.1.2/node_modules/d3-geo/dist/d3-geo.mjs");
 /* harmony import */var d3_color__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! d3-color */ "./node_modules/.pnpm/d3-color@3.1.1/node_modules/d3-color/dist/d3-color.mjs");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.3/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.0/node_modules/vega-scenegraph/build/vega-scenegraph.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.4/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.1/node_modules/vega-scenegraph/build/vega-scenegraph.js");
 /* harmony import */var vega_selections__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! vega-selections */ "./node_modules/.pnpm/vega-selections@6.1.5/node_modules/vega-selections/build/vega-selection.js");
-/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.0/node_modules/vega-statistics/build/vega-statistics.js");
-/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.0/node_modules/vega-time/build/vega-time.js");
+/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.1/node_modules/vega-statistics/build/vega-statistics.js");
+/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.1/node_modules/vega-time/build/vega-time.js");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
 
 
@@ -114921,6 +115269,15 @@ function removePredicate(props) {
   return _ => equalObject(props, _);
 }
 
+// remove() calls a function argument with each tuple, and a function inserted
+// as data can be passed to a later remove(). Functions nested inside data
+// are not called, so checking the argument values is enough.
+function checkData(value, arg) {
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(value) || (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(value) && value.some(vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('modify ' + arg + ' argument must be data, not a function');
+  }
+}
+
 /**
  * Modify data in a dataset.
  * @param {string} name - Dataset name
@@ -114935,6 +115292,9 @@ function modify (name, insert, remove, toggle, modify, values) {
     data = this.context.data[name],
     input = data.input,
     stamp = df.stamp();
+  checkData(insert, 'insert');
+  checkData(remove, 'remove');
+  checkData(toggle, 'toggle');
   let changes = data.changes,
     predicate,
     key;
@@ -115484,10 +115844,10 @@ __webpack_require__.d(__webpack_exports__, {
   kde2d: function() { return KDE2D; },
   projection: function() { return Projection; }
 });
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.3/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.4/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
-/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.0/node_modules/vega-statistics/build/vega-statistics.js");
+/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.1/node_modules/vega-statistics/build/vega-statistics.js");
 /* harmony import */var vega_projection__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-projection */ "./node_modules/.pnpm/vega-projection@2.1.3/node_modules/vega-projection/build/vega-projection.js");
 /* harmony import */var d3_geo__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! d3-geo */ "./node_modules/.pnpm/d3-geo@3.1.2/node_modules/d3-geo/dist/d3-geo.mjs");
 /* harmony import */var d3_color__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! d3-color */ "./node_modules/.pnpm/d3-color@3.1.1/node_modules/d3-color/dist/d3-color.mjs");
@@ -116827,8 +117187,8 @@ __webpack_require__.d(__webpack_exports__, {
   treelinks: function() { return TreeLinks; },
   treemap: function() { return Treemap; }
 });
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.3/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.4/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_hierarchy__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! d3-hierarchy */ "./node_modules/.pnpm/d3-hierarchy@3.1.3/node_modules/d3-hierarchy/dist/d3-hierarchy.mjs");
 
 
@@ -117400,7 +117760,7 @@ __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   expressionInterpreter: function() { return expression; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 
 
 function adjustSpatial (item, encode, swap) {
@@ -117718,16 +118078,16 @@ var expression = {
 
 
 }),
-"./node_modules/.pnpm/vega-label@2.1.3/node_modules/vega-label/build/vega-label.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-label@2.1.4/node_modules/vega-label/build/vega-label.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   label: function() { return Label; }
 });
-/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.0/node_modules/vega-scenegraph/build/vega-scenegraph.js");
+/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.1/node_modules/vega-scenegraph/build/vega-scenegraph.js");
 /* harmony import */var vega_canvas__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-canvas */ "./node_modules/.pnpm/vega-canvas@2.0.0/node_modules/vega-canvas/build/vega-canvas.browser.js");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.3/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.4/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 
 
 
@@ -118336,6 +118696,8 @@ function placeMarkLabel ($, bitmaps, anchors, offsets) {
         d.align = Aligns[dx * insideFactor + 1];
         d.baseline = Baselines[dy * insideFactor + 1];
         bm0.setRange(_x1, _y1, _x2, _y2);
+        // inside anchors test bm1, so placed labels must be marked there too
+        if (bm1) bm1.setRange(_x1, _y1, _x2, _y2);
         return true;
       }
     }
@@ -118393,14 +118755,21 @@ function labelLayout (texts, size, compare, offset, anchor, avoidMarks, avoidBas
     const textWidth = infPadding ? vega_scenegraph__WEBPACK_IMPORTED_MODULE_0__.textMetrics.width(d, d.text) : undefined;
     maxTextWidth = Math.max(maxTextWidth, textWidth);
     maxTextHeight = Math.max(maxTextHeight, d.fontSize);
+
+    // boundary is [x1, xc, x2, y1, yc, y2]: the base mark's bounds and center,
+    // or the data point for line/area marks
+    const b = boundary(d),
+      [, xc,,, yc] = b;
     return {
       datum: d,
       opacity: 0,
-      x: undefined,
-      y: undefined,
-      align: undefined,
-      baseline: undefined,
-      boundary: boundary(d),
+      // fallback anchor for labels that cannot be placed; overwritten on
+      // success so hidden items do not add layout bounds at the group origin
+      x: xc,
+      y: yc,
+      align: 'center',
+      baseline: 'middle',
+      boundary: b,
       textWidth
     };
   });
@@ -118606,7 +118975,7 @@ Label.Definition = {
 
 
 }),
-"./node_modules/.pnpm/vega-lite@6.5.0_vega@6.4.0/node_modules/vega-lite/build/index.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-lite@6.5.0_vega@6.4.2/node_modules/vega-lite/build/index.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -118660,8 +119029,8 @@ __webpack_require__.d(__webpack_exports__, {
   version: function() { return version; },
   writeConfig: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.writeConfig; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
-/* harmony import */var vega__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega */ "./node_modules/.pnpm/vega@6.4.0/node_modules/vega/build/vega.module.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega */ "./node_modules/.pnpm/vega@6.4.2/node_modules/vega/build/vega.module.js");
 /* harmony import */var vega_event_selector__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-event-selector */ "./node_modules/.pnpm/vega-event-selector@4.0.0/node_modules/vega-event-selector/build/vega-event-selector.js");
 /* harmony import */var vega_expression__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-expression */ "./node_modules/.pnpm/vega-expression@6.2.2/node_modules/vega-expression/build/vega-expression.js");
 
@@ -139448,7 +139817,7 @@ __webpack_require__.d(__webpack_exports__, {
   responseType: function() { return responseType; },
   typeParsers: function() { return typeParsers; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_dsv__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! d3-dsv */ "./node_modules/.pnpm/d3-dsv@3.0.2/node_modules/d3-dsv/dist/d3-dsv.mjs");
 /* harmony import */var topojson_client__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! topojson-client */ "./node_modules/.pnpm/topojson-client@3.1.0/node_modules/topojson-client/src/index.js");
 /* harmony import */var vega_format__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-format */ "./node_modules/.pnpm/vega-format@2.1.3/node_modules/vega-format/build/vega-format.js");
@@ -139814,11 +140183,11 @@ __webpack_require__.d(__webpack_exports__, {
   signalUpdates: function() { return parseSignalUpdates; },
   stream: function() { return parseStream; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
-/* harmony import */var vega_functions__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-functions */ "./node_modules/.pnpm/vega-functions@6.2.1/node_modules/vega-functions/build/vega-functions.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_functions__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-functions */ "./node_modules/.pnpm/vega-functions@6.2.2/node_modules/vega-functions/build/vega-functions.js");
 /* harmony import */var vega_event_selector__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-event-selector */ "./node_modules/.pnpm/vega-event-selector@4.0.0/node_modules/vega-event-selector/build/vega-event-selector.js");
 /* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.3/node_modules/vega-scale/build/vega-scale.js");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.3/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.4/node_modules/vega-dataflow/build/vega-dataflow.js");
 
 
 
@@ -143698,16 +144067,16 @@ for (const key in projections) {
 
 
 }),
-"./node_modules/.pnpm/vega-regression@2.1.3/node_modules/vega-regression/build/vega-regression.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-regression@2.1.4/node_modules/vega-regression/build/vega-regression.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   loess: function() { return Loess; },
   regression: function() { return Regression; }
 });
-/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.0/node_modules/vega-statistics/build/vega-statistics.js");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.3/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.1/node_modules/vega-statistics/build/vega-statistics.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.4/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 
 
 
@@ -143804,8 +144173,9 @@ Loess.Definition = {
         });
       });
       if (this.value) out.rem = this.value;
-      this.value = out.add = out.source = values;
+      this.value = out.add = values;
     }
+    out.source = this.value;
     return out;
   }
 });
@@ -143934,8 +144304,9 @@ Regression.Definition = {
         }
       });
       if (this.value) out.rem = this.value;
-      this.value = out.add = out.source = values;
+      this.value = out.add = values;
     }
+    out.source = this.value;
     return out;
   }
 });
@@ -143951,8 +144322,8 @@ __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   context: function() { return context; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.3/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.4/node_modules/vega-dataflow/build/vega-dataflow.js");
 
 
 
@@ -144596,12 +144967,12 @@ __webpack_require__.d(__webpack_exports__, {
   tickValues: function() { return tickValues; },
   validTicks: function() { return validTicks; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
 /* harmony import */var d3_scale__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! d3-scale */ "./node_modules/.pnpm/d3-scale@4.0.3/node_modules/d3-scale/dist/d3-scale.mjs");
 /* harmony import */var d3_interpolate__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! d3-interpolate */ "./node_modules/.pnpm/d3-interpolate@3.0.2/node_modules/d3-interpolate/dist/d3-interpolate.mjs");
 /* harmony import */var d3_scale_chromatic__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! d3-scale-chromatic */ "./node_modules/.pnpm/d3-scale-chromatic@3.1.1/node_modules/d3-scale-chromatic/dist/d3-scale-chromatic.mjs");
-/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.0/node_modules/vega-time/build/vega-time.js");
+/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.1/node_modules/vega-time/build/vega-time.js");
 
 
 
@@ -145395,7 +145766,7 @@ function domainCaption(locale, scale, opt) {
 
 
 }),
-"./node_modules/.pnpm/vega-scenegraph@5.3.0/node_modules/vega-scenegraph/build/vega-scenegraph.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-scenegraph@5.3.1/node_modules/vega-scenegraph/build/vega-scenegraph.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -145457,7 +145828,7 @@ __webpack_require__.d(__webpack_exports__, {
   setHybridRendererOptions: function() { return setHybridRendererOptions; },
   textMetrics: function() { return textMetrics; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_shape__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! d3-shape */ "./node_modules/.pnpm/d3-shape@3.2.1/node_modules/d3-shape/dist/d3-shape.mjs");
 /* harmony import */var d3_path__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! d3-path */ "./node_modules/.pnpm/d3-path@3.1.1/node_modules/d3-path/dist/d3-path.mjs");
 /* harmony import */var vega_canvas__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-canvas */ "./node_modules/.pnpm/vega-canvas@2.0.0/node_modules/vega-canvas/build/vega-canvas.browser.js");
@@ -146022,22 +146393,15 @@ function pathRender (context, path, l, t, sX, sY) {
     previous = current;
   }
 }
-function drawArc(context, x, y, coords) {
-  const seg = segments(coords[5],
-  // end x
-  coords[6],
-  // end y
-  coords[0],
-  // radius x
-  coords[1],
-  // radius y
-  coords[3],
-  // large flag
-  coords[4],
-  // sweep flag
-  coords[2],
-  // rotation
-  x, y);
+function drawArc(context, x, y, [radiusX, radiusY, rotation, largeArcFlag, sweepFlag, endX, endY]) {
+  // https://www.w3.org/TR/SVG2/paths.html#ArcOutOfRangeParameters
+  // SVG omits arcs with coincident endpoints, even when a radius is zero.
+  if (x === endX && y === endY) return;
+  if (radiusX === 0 || radiusY === 0) {
+    context.lineTo(endX, endY);
+    return;
+  }
+  const seg = segments(endX, endY, radiusX, radiusY, largeArcFlag, sweepFlag, rotation, x, y);
   for (let i = 0; i < seg.length; ++i) {
     const bez = bezier(seg[i]);
     context.bezierCurveTo(bez[0], bez[1], bez[2], bez[3], bez[4], bez[5]);
@@ -146414,6 +146778,7 @@ function vg_trail () {
   return trail;
 }
 
+const DefaultSymbolSize = 64;
 function value$1(a, b) {
   return a != null ? a : b;
 }
@@ -146433,7 +146798,7 @@ const x = item => item.x || 0,
   tr = item => value$1(item.cornerRadiusTopRight, item.cornerRadius) || 0,
   br = item => value$1(item.cornerRadiusBottomRight, item.cornerRadius) || 0,
   bl = item => value$1(item.cornerRadiusBottomLeft, item.cornerRadius) || 0,
-  sz = item => value$1(item.size, 64),
+  sz = item => value$1(item.size, DefaultSymbolSize),
   ts = item => item.size || 1,
   def = item => !(item.defined === false),
   type = item => symbols(item.shape || 'circle');
@@ -147169,12 +147534,12 @@ function transformItem(item) {
   return translate(item.x || 0, item.y || 0) + (item.angle ? ' ' + rotate(item.angle) : '') + (item.scaleX || item.scaleY ? ' ' + scale(item.scaleX || 1, item.scaleY || 1) : '');
 }
 
-function markItemPath (type, shape, isect) {
+function markItemPath (type, shape, isect, bound) {
   function attr(emit, item) {
     emit('transform', rotateItem(item));
     emit('d', shape(null, item));
   }
-  function bound(bounds, item) {
+  function defaultBound(bounds, item) {
     shape(boundContext(bounds, item.angle), item);
     return boundStroke(bounds, item, true).translate(item.x || 0, item.y || 0);
   }
@@ -147194,7 +147559,7 @@ function markItemPath (type, shape, isect) {
     tag: 'path',
     nested: false,
     attr: attr,
-    bound: bound,
+    bound: bound || defaultBound,
     draw: drawAll(draw),
     pick: pickPath(draw),
     isect: isect || intersectPath(draw)
@@ -147341,7 +147706,7 @@ function content(emit, item, renderer) {
   const url = item.clip ? clip$1(renderer, item, item) : null;
   emit('clip-path', url);
 }
-function bound$5(bounds, group) {
+function bound$6(bounds, group) {
   if (!group.clip && group.items) {
     const items = group.items,
       m = items.length;
@@ -147471,7 +147836,7 @@ var group = {
   tag: 'g',
   nested: false,
   attr: attr$5,
-  bound: bound$5,
+  bound: bound$6,
   draw: draw$4,
   pick: pick,
   isect: intersectRect,
@@ -147526,7 +147891,7 @@ function attr$4(emit, item, renderer) {
   emit('height', h);
   emit('preserveAspectRatio', item.aspect === false ? 'none' : 'xMidYMid');
 }
-function bound$4(bounds, item) {
+function bound$5(bounds, item) {
   const img = item.image,
     w = imageWidth(item, img),
     h = imageHeight(item, img),
@@ -147564,7 +147929,8 @@ function draw$3(context, scene, bounds) {
         }
       }
     }
-    if (img.complete || img.toDataURL) {
+    const isValidImage = img.complete && (img.naturalWidth || img.width);
+    if (isValidImage || img.toDataURL) {
       blend(context, item);
       context.globalAlpha = (opacity = item.opacity) != null ? opacity : 1;
       context.imageSmoothingEnabled = item.smooth !== false;
@@ -147577,7 +147943,7 @@ var image = {
   tag: 'image',
   nested: false,
   attr: attr$4,
-  bound: bound$4,
+  bound: bound$5,
   draw: draw$3,
   pick: pick$1(),
   isect: vega_util__WEBPACK_IMPORTED_MODULE_0__.truthy,
@@ -147620,7 +147986,7 @@ function path$1(context, item) {
     pathRender(context, cache, x, y, sx, sy);
   }
 }
-function bound$3(bounds, item) {
+function bound$4(bounds, item) {
   return path$1(boundContext(bounds, item.angle), item) ? bounds.set(0, 0, 0, 0) : boundStroke(bounds, item, true);
 }
 var path$2 = {
@@ -147628,7 +147994,7 @@ var path$2 = {
   tag: 'path',
   nested: false,
   attr: attr$3,
-  bound: bound$3,
+  bound: bound$4,
   draw: drawAll(path$1),
   pick: pickPath(path$1),
   isect: intersectPath(path$1)
@@ -147637,7 +148003,7 @@ var path$2 = {
 function attr$2(emit, item) {
   emit('d', rectangle(null, item));
 }
-function bound$2(bounds, item) {
+function bound$3(bounds, item) {
   var x, y;
   return boundStroke(bounds.set(x = item.x || 0, y = item.y || 0, x + item.width || 0, y + item.height || 0), item);
 }
@@ -147650,7 +148016,7 @@ var rect = {
   tag: 'path',
   nested: false,
   attr: attr$2,
-  bound: bound$2,
+  bound: bound$3,
   draw: drawAll(draw$2),
   pick: pickPath(draw$2),
   isect: intersectRect
@@ -147661,7 +148027,7 @@ function attr$1(emit, item) {
   emit('x2', item.x2 != null ? item.x2 - (item.x || 0) : 0);
   emit('y2', item.y2 != null ? item.y2 - (item.y || 0) : 0);
 }
-function bound$1(bounds, item) {
+function bound$2(bounds, item) {
   var x1, y1;
   return boundStroke(bounds.set(x1 = item.x || 0, y1 = item.y || 0, item.x2 != null ? item.x2 : x1, item.y2 != null ? item.y2 : y1), item);
 }
@@ -147698,7 +148064,7 @@ var rule = {
   tag: 'line',
   nested: false,
   attr: attr$1,
-  bound: bound$1,
+  bound: bound$2,
   draw: draw$1,
   pick: pick$1(hit$1),
   isect: intersectRule
@@ -147706,7 +148072,35 @@ var rule = {
 
 var shape = markItemPath('shape', shape$1);
 
-var symbol = markItemPath('symbol', symbol$1, intersectPoint);
+const unitBounds = Object.create(null);
+function unitBox(shape) {
+  let box = unitBounds[shape];
+  if (box === undefined) {
+    const b = new Bounds();
+    symbol$1(boundContext(b, 0), {
+      shape,
+      size: 4
+    }); // sqrt(4) / 2 = 1, a unit box
+    box = unitBounds[shape] = [b.x1, b.y1, b.x2, b.y2];
+  }
+  return box;
+}
+function bound$1(bounds, item) {
+  const shape = item.shape || 'circle';
+  if (item.angle && shape !== 'circle') {
+    symbol$1(boundContext(bounds, item.angle), item);
+  } else {
+    const u = unitBox(shape);
+    const r = Math.sqrt(item.size ?? DefaultSymbolSize) / 2;
+    if (r >= 0) {
+      bounds.set(u[0] * r, u[1] * r, u[2] * r, u[3] * r);
+    } else {
+      bounds.clear();
+    }
+  }
+  return boundStroke(bounds, item, true).translate(item.x || 0, item.y || 0);
+}
+var symbol = markItemPath('symbol', symbol$1, intersectPoint, bound$1);
 
 // memoize text width measurement
 const widthCache = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.lruCache)();
@@ -150491,7 +150885,7 @@ __webpack_require__.d(__webpack_exports__, {
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.4/node_modules/d3-array/src/bisector.js");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.4/node_modules/d3-array/src/union.js");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.4/node_modules/d3-array/src/intersection.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 /* harmony import */var vega_expression__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-expression */ "./node_modules/.pnpm/vega-expression@6.2.2/node_modules/vega-expression/build/vega-expression.js");
 
 
@@ -150837,7 +151231,7 @@ function selectionVisitor(name, args, scope, params) {
 
 
 }),
-"./node_modules/.pnpm/vega-statistics@2.0.0/node_modules/vega-statistics/build/vega-statistics.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-statistics@2.0.1/node_modules/vega-statistics/build/vega-statistics.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -150981,8 +151375,10 @@ function bin (_) {
 }
 
 var random = Math.random;
+let randomVersion = 0;
 function setRandom(r) {
   random = r;
+  ++randomVersion;
 }
 
 function bootstrapCI (array, samples, alpha, f) {
@@ -151008,6 +151404,7 @@ function dotbin (array, step, smooth, f) {
   f = f || (_ => _);
   const n = array.length,
     v = new Float64Array(n);
+  if (!n) return v;
   let i = 0,
     j = 1,
     a = f(array[0]),
@@ -151070,6 +151467,10 @@ function lcg (seed) {
   };
 }
 
+const Sqrt2Pi = Math.sqrt(2 * Math.PI);
+const Sqrt2 = Math.SQRT2;
+const Epsilon = 1e-12;
+
 function integer (min, max) {
   if (max == null) {
     max = min;
@@ -151106,16 +151507,15 @@ function integer (min, max) {
       return v < a ? 0 : v >= b ? 1 : (v - a + 1) / d;
     },
     icdf(p) {
-      return p >= 0 && p <= 1 ? a - 1 + Math.floor(p * d) : NaN;
+      return p >= 0 && p <= 1 ? a - 1 + Math.ceil(p * d - Epsilon) : NaN;
     }
   };
   return dist.min(min).max(max);
 }
 
-const SQRT2PI = Math.sqrt(2 * Math.PI);
-const SQRT2 = Math.SQRT2;
-
-let nextSample = NaN;
+// The second Box-Muller sample is valid only until the next setRandom call.
+let nextSample,
+  sampleVersion = -1;
 function sampleNormal(mean, stdev) {
   mean = mean || 0;
   stdev = stdev == null ? 1 : stdev;
@@ -151123,9 +151523,9 @@ function sampleNormal(mean, stdev) {
     y = 0,
     rds,
     c;
-  if (nextSample === nextSample) {
+  if (sampleVersion === randomVersion) {
     x = nextSample;
-    nextSample = NaN;
+    sampleVersion = -1;
   } else {
     do {
       x = random() * 2 - 1;
@@ -151135,13 +151535,14 @@ function sampleNormal(mean, stdev) {
     c = Math.sqrt(-2 * Math.log(rds) / rds); // Box-Muller transform
     x *= c;
     nextSample = y * c;
+    sampleVersion = randomVersion;
   }
   return mean + x * stdev;
 }
 function densityNormal(value, mean, stdev) {
   stdev = stdev == null ? 1 : stdev;
   const z = (value - (mean || 0)) / stdev;
-  return Math.exp(-0.5 * z * z) / (stdev * SQRT2PI);
+  return Math.exp(-0.5 * z * z) / (stdev * Sqrt2Pi);
 }
 
 // Approximation from West (2009)
@@ -151188,7 +151589,7 @@ function cumulativeNormal(value, mean, stdev) {
 // Approximation of Probit function using inverse error function.
 function quantileNormal(p, mean, stdev) {
   if (p < 0 || p > 1) return NaN;
-  return (mean || 0) + (stdev == null ? 1 : stdev) * SQRT2 * erfinv(2 * p - 1);
+  return (mean || 0) + (stdev == null ? 1 : stdev) * Sqrt2 * erfinv(2 * p - 1);
 }
 
 // Approximate inverse error function. Implementation from "Approximating
@@ -151353,9 +151754,10 @@ function densityLogNormal(value, mean, stdev) {
   mean = mean || 0;
   stdev = stdev == null ? 1 : stdev;
   const z = (Math.log(value) - mean) / stdev;
-  return Math.exp(-0.5 * z * z) / (stdev * SQRT2PI * value);
+  return Math.exp(-0.5 * z * z) / (stdev * Sqrt2Pi * value);
 }
 function cumulativeLogNormal(value, mean, stdev) {
+  if (value <= 0) return 0;
   return cumulativeNormal(Math.log(value), mean, stdev);
 }
 function quantileLogNormal(p, mean, stdev) {
@@ -151854,8 +152256,7 @@ function gaussianElimination(matrix) {
   return coef;
 }
 
-const maxiters = 2,
-  epsilon = 1e-12;
+const maxiters = 2;
 
 // Adapted from science.js by Jason Davies
 // Source: https://github.com/jasondavies/science.js/blob/master/src/stats/loess.js
@@ -151904,12 +152305,12 @@ function loess (data, x, y, bandwidth) {
       break;
     }
     const medianResidual = (0,d3_array__WEBPACK_IMPORTED_MODULE_0__.median)(residuals);
-    if (Math.abs(medianResidual) < epsilon) break;
+    if (Math.abs(medianResidual) < Epsilon) break;
     for (let i = 0, arg, w; i < n; ++i) {
       arg = residuals[i] / (6 * medianResidual);
-      // default to epsilon (rather than zero) for large deviations
+      // default to Epsilon (rather than zero) for large deviations
       // keeping weights tiny but non-zero prevents singularites
-      robustWeights[i] = arg >= 1 ? epsilon : (w = 1 - arg * arg) * w;
+      robustWeights[i] = arg >= 1 ? Epsilon : (w = 1 - arg * arg) * w;
     }
   }
   return output(xv, yhat, ux, uy);
@@ -152037,7 +152438,7 @@ function angleDelta(p, q, r, sx, sy) {
 
 
 }),
-"./node_modules/.pnpm/vega-themes@3.0.0_vega-lite@6.5.0_vega@6.4.0__vega@6.4.0/node_modules/vega-themes/build/index.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-themes@3.0.0_vega-lite@6.5.0_vega@6.4.2__vega@6.4.2/node_modules/vega-themes/build/index.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -152898,7 +153299,7 @@ const version = pkg.version;
 
 
 }),
-"./node_modules/.pnpm/vega-time@3.3.0/node_modules/vega-time/build/vega-time.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-time@3.3.1/node_modules/vega-time/build/vega-time.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -152934,7 +153335,7 @@ __webpack_require__.d(__webpack_exports__, {
   utcweek: function() { return utcweek; },
   week: function() { return week; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_time__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! d3-time */ "./node_modules/.pnpm/d3-time@3.1.1/node_modules/d3-time/dist/d3-time.mjs");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
 
@@ -153017,6 +153418,20 @@ function timeUnitSpecifier(units, specifiers) {
 }
 
 const t0 = new Date();
+
+// The multi-argument Date constructor and Date.UTC both map years 0-99 to
+// 1900-1999. The Gregorian calendar repeats every 400 years, so a date built
+// CALENDAR_CYCLE years ahead has the same calendar (leap days and weekdays);
+// shifting the year back afterwards gives the intended date while keeping
+// day/month roll-over into the previous year.
+const CALENDAR_CYCLE = 400;
+
+// See CALENDAR_CYCLE: Date.UTC maps years 0-99, so set the year again after it.
+function utcYear(y) {
+  t0.setTime(Date.UTC(y, 0, 1));
+  t0.setUTCFullYear(y);
+  return t0;
+}
 function localYear(y) {
   t0.setFullYear(y);
   t0.setMonth(0);
@@ -153062,8 +153477,9 @@ function localFirst(y) {
 }
 function localDate(y, m, d, H, M, S, L) {
   if (0 <= y && y < 100) {
-    const date = new Date(-1, m, d, H, M, S, L);
-    date.setFullYear(y);
+    // See CALENDAR_CYCLE above.
+    const date = new Date(y + CALENDAR_CYCLE, m, d, H, M, S, L);
+    date.setFullYear(date.getFullYear() - CALENDAR_CYCLE);
     return date;
   }
   return new Date(y, m, d, H, M, S, L);
@@ -153078,12 +153494,10 @@ function utcisoweek(d) {
   return utcISOWeekNum(new Date(d));
 }
 function utcDayOfYear(d) {
-  const y = Date.UTC(d.getUTCFullYear(), 0, 1);
-  return d3_time__WEBPACK_IMPORTED_MODULE_1__.utcDay.count(y - 1, d);
+  return d3_time__WEBPACK_IMPORTED_MODULE_1__.utcDay.count(utcYear(d.getUTCFullYear()) - 1, d);
 }
 function utcWeekNum(d) {
-  const y = Date.UTC(d.getUTCFullYear(), 0, 1);
-  return d3_time__WEBPACK_IMPORTED_MODULE_1__.utcWeek.count(y - 1, d);
+  return d3_time__WEBPACK_IMPORTED_MODULE_1__.utcWeek.count(utcYear(d.getUTCFullYear()) - 1, d);
 }
 function utcISOWeekYear(d) {
   return d3_time__WEBPACK_IMPORTED_MODULE_1__.utcDay.offset(d3_time__WEBPACK_IMPORTED_MODULE_1__.utcMonday.floor(d), 3).getUTCFullYear();
@@ -153092,20 +153506,20 @@ function utcISOWeekNum(d) {
   return 1 + d3_time__WEBPACK_IMPORTED_MODULE_1__.utcMonday.count(utcISOWeekOne(utcISOWeekYear(d)), d);
 }
 function utcISOWeekOne(y) {
-  return d3_time__WEBPACK_IMPORTED_MODULE_1__.utcMonday.floor(d3_time__WEBPACK_IMPORTED_MODULE_1__.utcDay.offset(Date.UTC(y, 0, 1), 3));
+  return d3_time__WEBPACK_IMPORTED_MODULE_1__.utcMonday.floor(d3_time__WEBPACK_IMPORTED_MODULE_1__.utcDay.offset(utcYear(y), 3));
 }
 function utcISOWeekOneDate(y) {
   const d = utcISOWeekOne(y);
   return d.getUTCMonth() ? d.getUTCDate() - 31 : d.getUTCDate();
 }
 function utcFirst(y) {
-  t0.setTime(Date.UTC(y, 0, 1));
-  return t0.getUTCDay();
+  return utcYear(y).getUTCDay();
 }
 function utcDate(y, m, d, H, M, S, L) {
   if (0 <= y && y < 100) {
-    const date = new Date(Date.UTC(-1, m, d, H, M, S, L));
-    date.setUTCFullYear(d.y);
+    // See CALENDAR_CYCLE above.
+    const date = new Date(Date.UTC(y + CALENDAR_CYCLE, m, d, H, M, S, L));
+    date.setUTCFullYear(date.getUTCFullYear() - CALENDAR_CYCLE);
     return date;
   }
   return new Date(Date.UTC(y, m, d, H, M, S, L));
@@ -153411,7 +153825,7 @@ function detectTimeUnits(data, field, utc) {
 
 
 }),
-"./node_modules/.pnpm/vega-tooltip@1.1.0/node_modules/vega-tooltip/build/index.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-tooltip@1.1.1/node_modules/vega-tooltip/build/index.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -153431,12 +153845,28 @@ __webpack_require__.d(__webpack_exports__, {
   tooltipIsInViewport: function() { return tooltipIsInViewport; },
   version: function() { return version; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 
 
-var version$1 = "1.1.0";
+var version$1 = "1.1.1";
 var pkg = {
 	version: version$1};
+
+const HTML_ESCAPE_MAP = {
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;',
+};
+/**
+ * Escape special HTML characters.
+ *
+ * @param value A value to convert to string and HTML-escape.
+ */
+function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, (ch) => HTML_ESCAPE_MAP[ch]);
+}
 
 /**
  * Format the value to be shown in the tooltip.
@@ -153455,7 +153885,7 @@ function formatValue(value, valueToHtml, maxDepth, baseURL) {
             content += `<h2>${valueToHtml(title)}</h2>`;
         }
         if (image) {
-            content += `<img src="${new URL(valueToHtml(image), baseURL || location.href).href}">`;
+            content += `<img src="${escapeHTML(new URL(String(image), baseURL || location.href).href)}">`;
         }
         const keys = Object.keys(rest);
         if (keys.length > 0) {
@@ -153578,14 +154008,6 @@ const DEFAULT_OPTIONS = {
     anchor: 'cursor',
     position: ['top', 'bottom', 'left', 'right', 'top-left', 'top-right', 'bottom-left', 'bottom-right'],
 };
-/**
- * Escape special HTML characters.
- *
- * @param value A value to convert to string and HTML-escape.
- */
-function escapeHTML(value) {
-    return String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;');
-}
 function createDefaultStyle(id) {
     // Just in case this id comes from a user, ensure these is no security issues
     if (!/^[A-Za-z]+[-:.\w]*$/.test(id)) {
@@ -153796,7 +154218,7 @@ function index (view, opt) {
 
 
 }),
-"./node_modules/.pnpm/vega-transforms@5.2.2/node_modules/vega-transforms/build/vega-transforms.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-transforms@5.2.3/node_modules/vega-transforms/build/vega-transforms.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -153841,11 +154263,11 @@ __webpack_require__.d(__webpack_exports__, {
   values: function() { return Values; },
   window: function() { return Window; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.3/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.0/node_modules/vega-statistics/build/vega-statistics.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.4/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.1/node_modules/vega-statistics/build/vega-statistics.js");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
-/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.0/node_modules/vega-time/build/vega-time.js");
+/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.1/node_modules/vega-time/build/vega-time.js");
 
 
 
@@ -154573,7 +154995,7 @@ Aggregate.Definition = {
 });
 
 // epsilon bias to offset floating point error (#1737)
-const EPSILON$1 = 1e-14;
+const Epsilon = 1e-14;
 
 /**
  * Generates a binning function for discretizing data.
@@ -154695,7 +155117,7 @@ Bin.Definition = {
     }
     const f = function (t) {
       let v = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.toNumber)(field(t));
-      return v == null ? null : v < start ? -Infinity : v > stop ? +Infinity : (v = Math.max(start, Math.min(v, stop - step)), start + step * Math.floor(EPSILON$1 + (v - start) / step));
+      return v == null ? null : v < start ? -Infinity : v > stop ? +Infinity : (v = Math.max(start, Math.min(v, stop - step)), start + step * Math.floor(Epsilon + (v - start) / step));
     };
     f.start = start;
     f.stop = stop;
@@ -155182,8 +155604,9 @@ Density.Definition = {
           return (0,vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.ingest)(tuple);
         });
       if (this.value) out.rem = this.value;
-      this.value = out.add = out.source = values;
+      this.value = out.add = values;
     }
+    out.source = this.value;
     return out;
   }
 });
@@ -156223,8 +156646,9 @@ KDE.Definition = {
         });
       });
       if (this.value) out.rem = this.value;
-      this.value = out.add = out.source = values;
+      this.value = out.add = values;
     }
+    out.source = this.value;
     return out;
   }
 });
@@ -156736,7 +157160,6 @@ Quantile.Definition = {
     'default': ['prob', 'value']
   }]
 };
-const EPSILON = 1e-14;
 (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.inherits)(Quantile, vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.Transform, {
   transform(_, pulse) {
     const out = pulse.fork(pulse.NO_SOURCE | pulse.NO_FIELDS),
@@ -156750,7 +157173,7 @@ const EPSILON = 1e-14;
       names = (_.groupby || []).map(vega_util__WEBPACK_IMPORTED_MODULE_0__.accessorName),
       values = [],
       step = _.step || 0.01,
-      p = _.probs || (0,d3_array__WEBPACK_IMPORTED_MODULE_4__.range)(step / 2, 1 - EPSILON, step),
+      p = _.probs || (0,d3_array__WEBPACK_IMPORTED_MODULE_4__.range)(step / 2, 1 - Epsilon, step),
       n = p.length;
     groups.forEach(g => {
       const q = (0,vega_statistics__WEBPACK_IMPORTED_MODULE_2__.quantiles)(g, p);
@@ -157594,8 +158017,8 @@ function adjustRange(w, bisect) {
     c = w.compare,
     d = w.data,
     n = d.length - 1;
-  if (r0 > 0 && !c(d[r0], d[r0 - 1])) w.i0 = bisect.left(d, d[r0]);
-  if (r1 < n && !c(d[r1], d[r1 + 1])) w.i1 = bisect.right(d, d[r1]);
+  if (r0 > 0 && r0 <= n && !c(d[r0], d[r0 - 1])) w.i0 = bisect.left(d, d[r0]);
+  if (r1 >= 0 && r1 < n && !c(d[r1], d[r1 + 1])) w.i1 = bisect.right(d, d[r1]);
 }
 
 
@@ -157603,7 +158026,7 @@ function adjustRange(w, bisect) {
 
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/accessor.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/accessor.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -157626,7 +158049,7 @@ function accessorFields(fn) {
 //# sourceMappingURL=accessor.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/accessors.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/accessors.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -157637,8 +158060,8 @@ __webpack_require__.d(__webpack_exports__, {
   truthy: function() { return truthy; },
   zero: function() { return zero; }
 });
-/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/accessor.js");
-/* harmony import */var _field_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./field.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/field.js");
+/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/accessor.js");
+/* harmony import */var _field_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./field.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/field.js");
 
 
 const id = (0,_field_js__WEBPACK_IMPORTED_MODULE_1__["default"])('id');
@@ -157650,13 +158073,13 @@ const falsy = (0,_accessor_js__WEBPACK_IMPORTED_MODULE_0__["default"])(() => fal
 //# sourceMappingURL=accessors.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/array.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/array.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return /* export default binding */ __WEBPACK_DEFAULT_EXPORT__; }
 });
-/* harmony import */var _isArray_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isArray.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isArray.js");
+/* harmony import */var _isArray_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isArray.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isArray.js");
 
 /* harmony default export */ function __WEBPACK_DEFAULT_EXPORT__(_) {
     return _ != null ? ((0,_isArray_js__WEBPACK_IMPORTED_MODULE_0__.isArray)(_) ? _ : [_]) : [];
@@ -157664,7 +158087,7 @@ __webpack_require__.d(__webpack_exports__, {
 //# sourceMappingURL=array.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/clampRange.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/clampRange.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -157695,17 +158118,17 @@ function clampRange(range, min, max) {
 //# sourceMappingURL=clampRange.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/compare.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/compare.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   ascending: function() { return ascending; },
   "default": function() { return compare; }
 });
-/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/accessor.js");
-/* harmony import */var _array_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./array.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/array.js");
-/* harmony import */var _field_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./field.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/field.js");
-/* harmony import */var _isFunction_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./isFunction.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isFunction.js");
+/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/accessor.js");
+/* harmony import */var _array_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./array.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/array.js");
+/* harmony import */var _field_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./field.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/field.js");
+/* harmony import */var _isFunction_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./isFunction.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isFunction.js");
 
 
 
@@ -157756,13 +158179,13 @@ const compareN = (fields, orders, n) => {
 //# sourceMappingURL=compare.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/constant.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/constant.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return /* export default binding */ __WEBPACK_DEFAULT_EXPORT__; }
 });
-/* harmony import */var _isFunction_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isFunction.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isFunction.js");
+/* harmony import */var _isFunction_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isFunction.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isFunction.js");
 
 /* harmony default export */ function __WEBPACK_DEFAULT_EXPORT__(_) {
     return (0,_isFunction_js__WEBPACK_IMPORTED_MODULE_0__["default"])(_) ? _ : () => _;
@@ -157770,7 +158193,7 @@ __webpack_require__.d(__webpack_exports__, {
 //# sourceMappingURL=constant.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/debounce.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/debounce.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -157787,7 +158210,7 @@ function debounce(delay, handler) {
 //# sourceMappingURL=debounce.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/error.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/error.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -157799,7 +158222,7 @@ function error(message) {
 //# sourceMappingURL=error.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/extend.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/extend.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -157816,7 +158239,7 @@ function extend(_, ...args) {
 //# sourceMappingURL=extend.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/extent.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/extent.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -157850,9 +158273,11 @@ function extent(array, f) {
             }
         }
         else {
-            // find first valid value
-            for (v = f(array[i]); i < n && (v == null || v !== v); v = f(array[++i]))
+            // find first valid value, without calling f past the end of the array
+            for (v = f(array[i]); (v == null || v !== v) && ++i < n; v = f(array[i]))
                 ;
+            if (i === n)
+                return [undefined, undefined];
             min = max = v;
             // visit all other values
             for (; i < n; ++i) {
@@ -157872,7 +158297,7 @@ function extent(array, f) {
 //# sourceMappingURL=extent.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/extentIndex.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/extentIndex.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -157950,13 +158375,13 @@ function extentIndex(array, f) {
 //# sourceMappingURL=extentIndex.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/fastmap.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/fastmap.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return fastmap; }
 });
-/* harmony import */var _hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./hasOwnProperty.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/hasOwnProperty.js");
+/* harmony import */var _hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./hasOwnProperty.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/hasOwnProperty.js");
 
 const NULL = {};
 function fastmap(input) {
@@ -158027,15 +158452,15 @@ function fastmap(input) {
 //# sourceMappingURL=fastmap.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/field.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/field.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return field; }
 });
-/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/accessor.js");
-/* harmony import */var _getter_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./getter.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/getter.js");
-/* harmony import */var _splitAccessPath_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./splitAccessPath.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/splitAccessPath.js");
+/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/accessor.js");
+/* harmony import */var _getter_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./getter.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/getter.js");
+/* harmony import */var _splitAccessPath_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./splitAccessPath.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/splitAccessPath.js");
 
 
 
@@ -158047,13 +158472,13 @@ function field(field, name, opt) {
 //# sourceMappingURL=field.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/flush.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/flush.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return /* export default binding */ __WEBPACK_DEFAULT_EXPORT__; }
 });
-/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/peek.js");
+/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/peek.js");
 
 /**
  * Selects one of three values (left, right, or center) based on whether
@@ -158082,7 +158507,7 @@ __webpack_require__.d(__webpack_exports__, {
 //# sourceMappingURL=flush.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/getter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/getter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158106,7 +158531,7 @@ const getN = (path) => {
 //# sourceMappingURL=getter.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/hasOwnProperty.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/hasOwnProperty.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158118,7 +158543,7 @@ function hasOwnProperty(object, property) {
 //# sourceMappingURL=hasOwnProperty.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158193,54 +158618,54 @@ __webpack_require__.d(__webpack_exports__, {
   zoomPow: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_5__.zoomPow; },
   zoomSymlog: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_5__.zoomSymlog; }
 });
-/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/accessor.js");
-/* harmony import */var _accessors_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./accessors.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/accessors.js");
-/* harmony import */var _interpreter_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./interpreter.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/interpreter.js");
-/* harmony import */var _logger_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./logger.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/logger.js");
-/* harmony import */var _mergeConfig_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./mergeConfig.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/mergeConfig.js");
-/* harmony import */var _transform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./transform.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/transform.js");
-/* harmony import */var _quarter_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./quarter.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/quarter.js");
-/* harmony import */var _array_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./array.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/array.js");
-/* harmony import */var _clampRange_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./clampRange.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/clampRange.js");
-/* harmony import */var _compare_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./compare.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/compare.js");
-/* harmony import */var _constant_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./constant.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/constant.js");
-/* harmony import */var _debounce_js__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./debounce.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/debounce.js");
-/* harmony import */var _error_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./error.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/error.js");
-/* harmony import */var _extend_js__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./extend.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/extend.js");
-/* harmony import */var _extent_js__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./extent.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/extent.js");
-/* harmony import */var _extentIndex_js__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ./extentIndex.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/extentIndex.js");
-/* harmony import */var _fastmap_js__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ./fastmap.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/fastmap.js");
-/* harmony import */var _field_js__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ./field.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/field.js");
-/* harmony import */var _flush_js__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ./flush.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/flush.js");
-/* harmony import */var _hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ./hasOwnProperty.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/hasOwnProperty.js");
-/* harmony import */var _inherits_js__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ./inherits.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/inherits.js");
-/* harmony import */var _inrange_js__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ./inrange.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/inrange.js");
-/* harmony import */var _isArray_js__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ./isArray.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isArray.js");
-/* harmony import */var _isBoolean_js__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ./isBoolean.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isBoolean.js");
-/* harmony import */var _isDate_js__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! ./isDate.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isDate.js");
-/* harmony import */var _isFunction_js__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(/*! ./isFunction.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isFunction.js");
-/* harmony import */var _isIterable_js__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__(/*! ./isIterable.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isIterable.js");
-/* harmony import */var _isNumber_js__WEBPACK_IMPORTED_MODULE_27__ = __webpack_require__(/*! ./isNumber.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isNumber.js");
-/* harmony import */var _isObject_js__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__(/*! ./isObject.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isObject.js");
-/* harmony import */var _isRegExp_js__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__(/*! ./isRegExp.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isRegExp.js");
-/* harmony import */var _isString_js__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__(/*! ./isString.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isString.js");
-/* harmony import */var _key_js__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__(/*! ./key.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/key.js");
-/* harmony import */var _lerp_js__WEBPACK_IMPORTED_MODULE_32__ = __webpack_require__(/*! ./lerp.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/lerp.js");
-/* harmony import */var _lruCache_js__WEBPACK_IMPORTED_MODULE_33__ = __webpack_require__(/*! ./lruCache.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/lruCache.js");
-/* harmony import */var _merge_js__WEBPACK_IMPORTED_MODULE_34__ = __webpack_require__(/*! ./merge.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/merge.js");
-/* harmony import */var _pad_js__WEBPACK_IMPORTED_MODULE_35__ = __webpack_require__(/*! ./pad.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/pad.js");
-/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_36__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/peek.js");
-/* harmony import */var _repeat_js__WEBPACK_IMPORTED_MODULE_37__ = __webpack_require__(/*! ./repeat.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/repeat.js");
-/* harmony import */var _span_js__WEBPACK_IMPORTED_MODULE_38__ = __webpack_require__(/*! ./span.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/span.js");
-/* harmony import */var _splitAccessPath_js__WEBPACK_IMPORTED_MODULE_39__ = __webpack_require__(/*! ./splitAccessPath.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/splitAccessPath.js");
-/* harmony import */var _stringValue_js__WEBPACK_IMPORTED_MODULE_40__ = __webpack_require__(/*! ./stringValue.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/stringValue.js");
-/* harmony import */var _toBoolean_js__WEBPACK_IMPORTED_MODULE_41__ = __webpack_require__(/*! ./toBoolean.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/toBoolean.js");
-/* harmony import */var _toDate_js__WEBPACK_IMPORTED_MODULE_42__ = __webpack_require__(/*! ./toDate.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/toDate.js");
-/* harmony import */var _toNumber_js__WEBPACK_IMPORTED_MODULE_43__ = __webpack_require__(/*! ./toNumber.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/toNumber.js");
-/* harmony import */var _toString_js__WEBPACK_IMPORTED_MODULE_44__ = __webpack_require__(/*! ./toString.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/toString.js");
-/* harmony import */var _toSet_js__WEBPACK_IMPORTED_MODULE_45__ = __webpack_require__(/*! ./toSet.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/toSet.js");
-/* harmony import */var _truncate_js__WEBPACK_IMPORTED_MODULE_46__ = __webpack_require__(/*! ./truncate.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/truncate.js");
-/* harmony import */var _visitArray_js__WEBPACK_IMPORTED_MODULE_47__ = __webpack_require__(/*! ./visitArray.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/visitArray.js");
+/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/accessor.js");
+/* harmony import */var _accessors_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./accessors.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/accessors.js");
+/* harmony import */var _interpreter_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./interpreter.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/interpreter.js");
+/* harmony import */var _logger_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./logger.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/logger.js");
+/* harmony import */var _mergeConfig_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./mergeConfig.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/mergeConfig.js");
+/* harmony import */var _transform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./transform.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/transform.js");
+/* harmony import */var _quarter_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./quarter.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/quarter.js");
+/* harmony import */var _array_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./array.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/array.js");
+/* harmony import */var _clampRange_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./clampRange.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/clampRange.js");
+/* harmony import */var _compare_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./compare.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/compare.js");
+/* harmony import */var _constant_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./constant.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/constant.js");
+/* harmony import */var _debounce_js__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./debounce.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/debounce.js");
+/* harmony import */var _error_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./error.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/error.js");
+/* harmony import */var _extend_js__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./extend.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/extend.js");
+/* harmony import */var _extent_js__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./extent.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/extent.js");
+/* harmony import */var _extentIndex_js__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ./extentIndex.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/extentIndex.js");
+/* harmony import */var _fastmap_js__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ./fastmap.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/fastmap.js");
+/* harmony import */var _field_js__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ./field.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/field.js");
+/* harmony import */var _flush_js__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ./flush.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/flush.js");
+/* harmony import */var _hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ./hasOwnProperty.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/hasOwnProperty.js");
+/* harmony import */var _inherits_js__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ./inherits.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/inherits.js");
+/* harmony import */var _inrange_js__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ./inrange.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/inrange.js");
+/* harmony import */var _isArray_js__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ./isArray.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isArray.js");
+/* harmony import */var _isBoolean_js__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ./isBoolean.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isBoolean.js");
+/* harmony import */var _isDate_js__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! ./isDate.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isDate.js");
+/* harmony import */var _isFunction_js__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(/*! ./isFunction.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isFunction.js");
+/* harmony import */var _isIterable_js__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__(/*! ./isIterable.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isIterable.js");
+/* harmony import */var _isNumber_js__WEBPACK_IMPORTED_MODULE_27__ = __webpack_require__(/*! ./isNumber.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isNumber.js");
+/* harmony import */var _isObject_js__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__(/*! ./isObject.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isObject.js");
+/* harmony import */var _isRegExp_js__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__(/*! ./isRegExp.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isRegExp.js");
+/* harmony import */var _isString_js__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__(/*! ./isString.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isString.js");
+/* harmony import */var _key_js__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__(/*! ./key.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/key.js");
+/* harmony import */var _lerp_js__WEBPACK_IMPORTED_MODULE_32__ = __webpack_require__(/*! ./lerp.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/lerp.js");
+/* harmony import */var _lruCache_js__WEBPACK_IMPORTED_MODULE_33__ = __webpack_require__(/*! ./lruCache.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/lruCache.js");
+/* harmony import */var _merge_js__WEBPACK_IMPORTED_MODULE_34__ = __webpack_require__(/*! ./merge.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/merge.js");
+/* harmony import */var _pad_js__WEBPACK_IMPORTED_MODULE_35__ = __webpack_require__(/*! ./pad.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/pad.js");
+/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_36__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/peek.js");
+/* harmony import */var _repeat_js__WEBPACK_IMPORTED_MODULE_37__ = __webpack_require__(/*! ./repeat.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/repeat.js");
+/* harmony import */var _span_js__WEBPACK_IMPORTED_MODULE_38__ = __webpack_require__(/*! ./span.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/span.js");
+/* harmony import */var _splitAccessPath_js__WEBPACK_IMPORTED_MODULE_39__ = __webpack_require__(/*! ./splitAccessPath.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/splitAccessPath.js");
+/* harmony import */var _stringValue_js__WEBPACK_IMPORTED_MODULE_40__ = __webpack_require__(/*! ./stringValue.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/stringValue.js");
+/* harmony import */var _toBoolean_js__WEBPACK_IMPORTED_MODULE_41__ = __webpack_require__(/*! ./toBoolean.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toBoolean.js");
+/* harmony import */var _toDate_js__WEBPACK_IMPORTED_MODULE_42__ = __webpack_require__(/*! ./toDate.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toDate.js");
+/* harmony import */var _toNumber_js__WEBPACK_IMPORTED_MODULE_43__ = __webpack_require__(/*! ./toNumber.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toNumber.js");
+/* harmony import */var _toString_js__WEBPACK_IMPORTED_MODULE_44__ = __webpack_require__(/*! ./toString.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toString.js");
+/* harmony import */var _toSet_js__WEBPACK_IMPORTED_MODULE_45__ = __webpack_require__(/*! ./toSet.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toSet.js");
+/* harmony import */var _truncate_js__WEBPACK_IMPORTED_MODULE_46__ = __webpack_require__(/*! ./truncate.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/truncate.js");
+/* harmony import */var _visitArray_js__WEBPACK_IMPORTED_MODULE_47__ = __webpack_require__(/*! ./visitArray.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/visitArray.js");
 
 
 
@@ -158292,13 +158717,13 @@ __webpack_require__.d(__webpack_exports__, {
 //# sourceMappingURL=index.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/inherits.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/inherits.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return /* export default binding */ __WEBPACK_DEFAULT_EXPORT__; }
 });
-/* harmony import */var _extend_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./extend.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/extend.js");
+/* harmony import */var _extend_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./extend.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/extend.js");
 
 /* harmony default export */ function __WEBPACK_DEFAULT_EXPORT__(child, parent, members) {
     const proto = (child.prototype = Object.create(parent.prototype));
@@ -158313,7 +158738,7 @@ __webpack_require__.d(__webpack_exports__, {
 //# sourceMappingURL=inherits.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/inrange.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/inrange.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158339,7 +158764,7 @@ function inrange(value, range, left, right) {
 //# sourceMappingURL=inrange.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/interpreter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/interpreter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158358,7 +158783,7 @@ const DisallowedObjectProperties = new Set([...Object.getOwnPropertyNames(Object
 //# sourceMappingURL=interpreter.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isArray.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isArray.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158371,7 +158796,7 @@ const isArray = Array.isArray;
 //# sourceMappingURL=isArray.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isBoolean.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isBoolean.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158386,7 +158811,7 @@ function isBoolean(value) {
 //# sourceMappingURL=isBoolean.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isDate.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isDate.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158401,7 +158826,7 @@ function isDate(value) {
 //# sourceMappingURL=isDate.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isFunction.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isFunction.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158416,13 +158841,13 @@ function isFunction(value) {
 //# sourceMappingURL=isFunction.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isIterable.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isIterable.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return isIterable; }
 });
-/* harmony import */var _isFunction_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isFunction.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isFunction.js");
+/* harmony import */var _isFunction_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isFunction.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isFunction.js");
 
 /**
  * Test if the value exposes the iterator protocol via `Symbol.iterator`.
@@ -158433,7 +158858,7 @@ function isIterable(value) {
 //# sourceMappingURL=isIterable.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isNumber.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isNumber.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158448,7 +158873,7 @@ function isNumber(value) {
 //# sourceMappingURL=isNumber.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isObject.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isObject.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158460,7 +158885,7 @@ function isObject(_) {
 //# sourceMappingURL=isObject.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isRegExp.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isRegExp.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158475,7 +158900,7 @@ function isRegExp(value) {
 //# sourceMappingURL=isRegExp.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isString.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isString.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158487,16 +158912,16 @@ function isString(_) {
 //# sourceMappingURL=isString.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/key.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/key.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return key; }
 });
-/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/accessor.js");
-/* harmony import */var _array_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./array.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/array.js");
-/* harmony import */var _getter_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./getter.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/getter.js");
-/* harmony import */var _splitAccessPath_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./splitAccessPath.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/splitAccessPath.js");
+/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/accessor.js");
+/* harmony import */var _array_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./array.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/array.js");
+/* harmony import */var _getter_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./getter.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/getter.js");
+/* harmony import */var _splitAccessPath_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./splitAccessPath.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/splitAccessPath.js");
 
 
 
@@ -158530,13 +158955,13 @@ function key(fields, flat, opt) {
 //# sourceMappingURL=key.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/lerp.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/lerp.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return /* export default binding */ __WEBPACK_DEFAULT_EXPORT__; }
 });
-/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/peek.js");
+/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/peek.js");
 
 /* harmony default export */ function __WEBPACK_DEFAULT_EXPORT__(array, frac) {
     const lo = array[0], hi = (0,_peek_js__WEBPACK_IMPORTED_MODULE_0__["default"])(array), f = +frac;
@@ -158547,7 +158972,7 @@ __webpack_require__.d(__webpack_exports__, {
 //# sourceMappingURL=lerp.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/logger.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/logger.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158604,13 +159029,13 @@ const Debug = 4;
 //# sourceMappingURL=logger.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/lruCache.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/lruCache.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return /* export default binding */ __WEBPACK_DEFAULT_EXPORT__; }
 });
-/* harmony import */var _hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./hasOwnProperty.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/hasOwnProperty.js");
+/* harmony import */var _hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./hasOwnProperty.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/hasOwnProperty.js");
 
 const DEFAULT_MAX_SIZE = 10000;
 /**
@@ -158647,7 +159072,7 @@ const DEFAULT_MAX_SIZE = 10000;
 //# sourceMappingURL=lruCache.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/merge.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/merge.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158687,15 +159112,15 @@ function merge(compare, array0, array1, output) {
 //# sourceMappingURL=merge.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/mergeConfig.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/mergeConfig.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   mergeConfig: function() { return mergeConfig; },
   writeConfig: function() { return writeConfig; }
 });
-/* harmony import */var _isArray_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isArray.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isArray.js");
-/* harmony import */var _isObject_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./isObject.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isObject.js");
+/* harmony import */var _isArray_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isArray.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isArray.js");
+/* harmony import */var _isObject_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./isObject.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isObject.js");
 
 
 const isLegalKey = (key) => key !== '__proto__' && key !== 'constructor' && key !== 'prototype';
@@ -158765,13 +159190,13 @@ function mergeNamed(a, b) {
 //# sourceMappingURL=mergeConfig.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/pad.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/pad.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return pad; }
 });
-/* harmony import */var _repeat_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./repeat.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/repeat.js");
+/* harmony import */var _repeat_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./repeat.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/repeat.js");
 
 /**
  * Pads a string to a specified length with a padding character.
@@ -158786,7 +159211,7 @@ function pad(str, length, padchar, align) {
 //# sourceMappingURL=pad.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/peek.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/peek.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158798,7 +159223,7 @@ function peek(array) {
 //# sourceMappingURL=peek.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/quarter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/quarter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158814,7 +159239,7 @@ function utcquarter(date) {
 //# sourceMappingURL=quarter.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/repeat.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/repeat.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158832,13 +159257,13 @@ function repeat(str, reps) {
 //# sourceMappingURL=repeat.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/span.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/span.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return /* export default binding */ __WEBPACK_DEFAULT_EXPORT__; }
 });
-/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/peek.js");
+/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/peek.js");
 
 /**
  * Return the numerical span of an array: the difference between
@@ -158850,13 +159275,13 @@ __webpack_require__.d(__webpack_exports__, {
 //# sourceMappingURL=span.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/splitAccessPath.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/splitAccessPath.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return splitAccessPath; }
 });
-/* harmony import */var _error_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./error.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/error.js");
+/* harmony import */var _error_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./error.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/error.js");
 
 /**
  * Splits an access path string into its component parts.
@@ -158931,15 +159356,15 @@ function splitAccessPath(p) {
 //# sourceMappingURL=splitAccessPath.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/stringValue.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/stringValue.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return stringValue; }
 });
-/* harmony import */var _isArray_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isArray.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isArray.js");
-/* harmony import */var _isObject_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./isObject.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isObject.js");
-/* harmony import */var _isString_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./isString.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isString.js");
+/* harmony import */var _isArray_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isArray.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isArray.js");
+/* harmony import */var _isObject_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./isObject.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isObject.js");
+/* harmony import */var _isString_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./isString.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isString.js");
 
 
 
@@ -158960,7 +159385,7 @@ function stringValue(x) {
 //# sourceMappingURL=stringValue.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/toBoolean.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toBoolean.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158976,14 +159401,14 @@ function toBoolean(_) {
 //# sourceMappingURL=toBoolean.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/toDate.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toDate.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return toDate; }
 });
-/* harmony import */var _isDate_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isDate.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isDate.js");
-/* harmony import */var _isNumber_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./isNumber.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/isNumber.js");
+/* harmony import */var _isDate_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isDate.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isDate.js");
+/* harmony import */var _isNumber_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./isNumber.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isNumber.js");
 
 
 const defaultParser = (_) => 
@@ -159000,7 +159425,7 @@ function toDate(_, parser) {
 //# sourceMappingURL=toDate.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/toNumber.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toNumber.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159015,7 +159440,7 @@ function toNumber(_) {
 //# sourceMappingURL=toNumber.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/toSet.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toSet.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159030,7 +159455,7 @@ function toSet(_) {
 //# sourceMappingURL=toSet.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/toString.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toString.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159045,7 +159470,7 @@ function toString(_) {
 //# sourceMappingURL=toString.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/transform.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/transform.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159058,9 +159483,9 @@ __webpack_require__.d(__webpack_exports__, {
   zoomPow: function() { return zoomPow; },
   zoomSymlog: function() { return zoomSymlog; }
 });
-/* harmony import */var _error_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./error.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/error.js");
-/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/peek.js");
-/* harmony import */var _toNumber_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./toNumber.js */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/toNumber.js");
+/* harmony import */var _error_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./error.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/error.js");
+/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/peek.js");
+/* harmony import */var _toNumber_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./toNumber.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toNumber.js");
 
 
 
@@ -159123,7 +159548,7 @@ function zoomSymlog(domain, anchor, scale, constant) {
 //# sourceMappingURL=transform.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/truncate.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/truncate.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159142,7 +159567,7 @@ function truncate(str, length, align, ellipsis) {
 //# sourceMappingURL=truncate.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/visitArray.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/visitArray.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159181,9 +159606,9 @@ __webpack_require__.d(__webpack_exports__, {
   render: function() { return Render; },
   viewlayout: function() { return ViewLayout; }
 });
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.3/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.0/node_modules/vega-scenegraph/build/vega-scenegraph.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.4/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.1/node_modules/vega-scenegraph/build/vega-scenegraph.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 
 
 
@@ -160505,17 +160930,17 @@ function viewSizeLayout(view, group, viewBounds, _) {
 
 
 }),
-"./node_modules/.pnpm/vega-view@6.2.0/node_modules/vega-view/build/vega-view.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-view@6.2.1/node_modules/vega-view/build/vega-view.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   View: function() { return View; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.3/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.0/node_modules/vega-scenegraph/build/vega-scenegraph.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.4/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.1/node_modules/vega-scenegraph/build/vega-scenegraph.js");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
-/* harmony import */var vega_functions__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-functions */ "./node_modules/.pnpm/vega-functions@6.2.1/node_modules/vega-functions/build/vega-functions.js");
+/* harmony import */var vega_functions__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-functions */ "./node_modules/.pnpm/vega-functions@6.2.2/node_modules/vega-functions/build/vega-functions.js");
 /* harmony import */var vega_runtime__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-runtime */ "./node_modules/.pnpm/vega-runtime@7.1.3/node_modules/vega-runtime/build/vega-runtime.js");
 /* harmony import */var d3_timer__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! d3-timer */ "./node_modules/.pnpm/d3-timer@3.0.2/node_modules/d3-timer/dist/d3-timer.mjs");
 /* harmony import */var vega_format__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! vega-format */ "./node_modules/.pnpm/vega-format@2.1.3/node_modules/vega-format/build/vega-format.js");
@@ -160740,15 +161165,15 @@ function observeContainer(view) {
     listeners = view._containerListeners;
   if (typeof ResizeObserver === 'undefined' || !el || !listeners.length) return;
 
-  // the size the listeners last saw, so that the observe-time notification
-  // and fractional changes that leave the client size intact dispatch nothing
+  // Track the last observed client size so unchanged notifications dispatch nothing.
   let width = el.clientWidth,
     height = el.clientHeight;
   view._resizeObserver = new ResizeObserver(() => {
-    if (!el.clientWidth && !el.clientHeight) return;
     if (el.clientWidth === width && el.clientHeight === height) return;
     width = el.clientWidth;
     height = el.clientHeight;
+    // Remember the hidden size so revealing at the previous size emits a resize.
+    if (!width && !height) return;
     listeners.forEach(handler => handler({
       type: 'resize',
       target: el
@@ -161886,8 +162311,8 @@ __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   voronoi: function() { return Voronoi; }
 });
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.3/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.4/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_delaunay__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! d3-delaunay */ "./node_modules/.pnpm/d3-delaunay@6.0.6/node_modules/d3-delaunay/dist/d3-delaunay.mjs");
 
 
@@ -161978,10 +162403,10 @@ __webpack_require__.d(__webpack_exports__, {
   wordcloud: function() { return Wordcloud; }
 });
 /* harmony import */var vega_canvas__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-canvas */ "./node_modules/.pnpm/vega-canvas@2.0.0/node_modules/vega-canvas/build/vega-canvas.browser.js");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.3/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.4/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
 /* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.3/node_modules/vega-scale/build/vega-scale.js");
-/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.0/node_modules/vega-statistics/build/vega-statistics.js");
+/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.1/node_modules/vega-statistics/build/vega-statistics.js");
 
 
 
@@ -162524,7 +162949,7 @@ Wordcloud.Definition = {
 
 
 }),
-"./node_modules/.pnpm/vega@6.4.0/node_modules/vega/build/vega.module.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega@6.4.2/node_modules/vega/build/vega.module.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -162765,28 +163190,28 @@ __webpack_require__.d(__webpack_exports__, {
   zoomPow: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.zoomPow; },
   zoomSymlog: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.zoomSymlog; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.3/node_modules/vega-util/build/index.js");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.3/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_transforms__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-transforms */ "./node_modules/.pnpm/vega-transforms@5.2.2/node_modules/vega-transforms/build/vega-transforms.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.4/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_transforms__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-transforms */ "./node_modules/.pnpm/vega-transforms@5.2.3/node_modules/vega-transforms/build/vega-transforms.js");
 /* harmony import */var vega_view_transforms__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-view-transforms */ "./node_modules/.pnpm/vega-view-transforms@5.2.2/node_modules/vega-view-transforms/build/vega-view-transforms.js");
 /* harmony import */var vega_encode__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-encode */ "./node_modules/.pnpm/vega-encode@5.2.2/node_modules/vega-encode/build/vega-encode.js");
 /* harmony import */var vega_geo__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! vega-geo */ "./node_modules/.pnpm/vega-geo@5.1.3/node_modules/vega-geo/build/vega-geo.js");
 /* harmony import */var vega_force__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! vega-force */ "./node_modules/.pnpm/vega-force@5.1.3/node_modules/vega-force/build/vega-force.js");
 /* harmony import */var vega_hierarchy__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! vega-hierarchy */ "./node_modules/.pnpm/vega-hierarchy@5.1.3/node_modules/vega-hierarchy/build/vega-hierarchy.js");
-/* harmony import */var vega_label__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! vega-label */ "./node_modules/.pnpm/vega-label@2.1.3/node_modules/vega-label/build/vega-label.js");
-/* harmony import */var vega_regression__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! vega-regression */ "./node_modules/.pnpm/vega-regression@2.1.3/node_modules/vega-regression/build/vega-regression.js");
+/* harmony import */var vega_label__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! vega-label */ "./node_modules/.pnpm/vega-label@2.1.4/node_modules/vega-label/build/vega-label.js");
+/* harmony import */var vega_regression__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! vega-regression */ "./node_modules/.pnpm/vega-regression@2.1.4/node_modules/vega-regression/build/vega-regression.js");
 /* harmony import */var vega_voronoi__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! vega-voronoi */ "./node_modules/.pnpm/vega-voronoi@5.1.3/node_modules/vega-voronoi/build/vega-voronoi.js");
 /* harmony import */var vega_wordcloud__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! vega-wordcloud */ "./node_modules/.pnpm/vega-wordcloud@5.1.3/node_modules/vega-wordcloud/build/vega-wordcloud.js");
-/* harmony import */var vega_crossfilter__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! vega-crossfilter */ "./node_modules/.pnpm/vega-crossfilter@5.1.3/node_modules/vega-crossfilter/build/vega-crossfilter.js");
-/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.0/node_modules/vega-statistics/build/vega-statistics.js");
-/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.0/node_modules/vega-time/build/vega-time.js");
+/* harmony import */var vega_crossfilter__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! vega-crossfilter */ "./node_modules/.pnpm/vega-crossfilter@5.1.4/node_modules/vega-crossfilter/build/vega-crossfilter.js");
+/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.1/node_modules/vega-statistics/build/vega-statistics.js");
+/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.1/node_modules/vega-time/build/vega-time.js");
 /* harmony import */var vega_loader__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! vega-loader */ "./node_modules/.pnpm/vega-loader@5.1.3/node_modules/vega-loader/build/vega-loader.browser.js");
-/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.0/node_modules/vega-scenegraph/build/vega-scenegraph.js");
+/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.1/node_modules/vega-scenegraph/build/vega-scenegraph.js");
 /* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.3/node_modules/vega-scale/build/vega-scale.js");
 /* harmony import */var vega_projection__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! vega-projection */ "./node_modules/.pnpm/vega-projection@2.1.3/node_modules/vega-projection/build/vega-projection.js");
-/* harmony import */var vega_view__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! vega-view */ "./node_modules/.pnpm/vega-view@6.2.0/node_modules/vega-view/build/vega-view.js");
+/* harmony import */var vega_view__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! vega-view */ "./node_modules/.pnpm/vega-view@6.2.1/node_modules/vega-view/build/vega-view.js");
 /* harmony import */var vega_format__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! vega-format */ "./node_modules/.pnpm/vega-format@2.1.3/node_modules/vega-format/build/vega-format.js");
-/* harmony import */var vega_functions__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! vega-functions */ "./node_modules/.pnpm/vega-functions@6.2.1/node_modules/vega-functions/build/vega-functions.js");
+/* harmony import */var vega_functions__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! vega-functions */ "./node_modules/.pnpm/vega-functions@6.2.2/node_modules/vega-functions/build/vega-functions.js");
 /* harmony import */var vega_parser__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! vega-parser */ "./node_modules/.pnpm/vega-parser@7.1.3/node_modules/vega-parser/build/vega-parser.js");
 /* harmony import */var vega_runtime__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! vega-runtime */ "./node_modules/.pnpm/vega-runtime@7.1.3/node_modules/vega-runtime/build/vega-runtime.js");
 /* harmony import */var vega_expression__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! vega-expression */ "./node_modules/.pnpm/vega-expression@6.2.2/node_modules/vega-expression/build/vega-expression.js");
@@ -162820,7 +163245,7 @@ __webpack_require__.d(__webpack_exports__, {
 
 
 
-var version$1 = "6.4.0";
+var version$1 = "6.4.2";
 
 // -- Transforms -----
 
@@ -162976,7 +163401,7 @@ __webpack_require__.d(__webpack_exports__, {
 /* harmony import */var lz_string__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lz-string */ "./node_modules/.pnpm/lz-string@1.5.0/node_modules/lz-string/libs/lz-string.js");
 /* harmony import */var lz_string__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(lz_string__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */var jsonm__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! jsonm */ "./node_modules/.pnpm/jsonm@1.0.10/node_modules/jsonm/build/node/index.js");
-/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.4.0_vega-lite@6.5.0_vega@6.4.0__vega@6.4.0/node_modules/vega-embed/build/embed.js");
+/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.2__vega@6.4.2/node_modules/vega-embed/build/embed.js");
 /* harmony import */var qrcode__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! qrcode */ "./node_modules/.pnpm/qrcode@1.5.4/node_modules/qrcode/lib/browser.js");
 /* harmony import */var bootstrap__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! bootstrap */ "./node_modules/.pnpm/bootstrap@4.6.2_jquery@3.8.0_popper.js@1.16.1/node_modules/bootstrap/dist/js/bootstrap.js");
 /* harmony import */var bootstrap__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(bootstrap__WEBPACK_IMPORTED_MODULE_5__);
