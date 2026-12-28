@@ -7612,17 +7612,17 @@ var __webpack_modules__ = ({
 
 
 }),
-"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-select.min.css": (function (module, __webpack_exports__, __webpack_require__) {
+"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-select.min.css": (function (module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
 // Imports
 
 
-var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
+var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
 // Module
 ___CSS_LOADER_EXPORT___.push([module.id, `/*!
  * Bootstrap-select v1.13.18 (https://developer.snapappointments.com/bootstrap-select)
@@ -7635,17 +7635,17 @@ ___CSS_LOADER_EXPORT___.push([module.id, `/*!
 
 
 }),
-"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-table-fixed-columns.min.css": (function (module, __webpack_exports__, __webpack_require__) {
+"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-table-fixed-columns.min.css": (function (module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
 // Imports
 
 
-var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
+var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
 // Module
 ___CSS_LOADER_EXPORT___.push([module.id, `/**
   * bootstrap-table - An extended table to integration with some of the most widely used CSS frameworks. (Supports Bootstrap, Semantic UI, Bulma, Material Design, Foundation)
@@ -7662,15 +7662,15 @@ ___CSS_LOADER_EXPORT___.push([module.id, `/**
 
 
 }),
-"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-table.min.css": (function (module, __webpack_exports__, __webpack_require__) {
+"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-table.min.css": (function (module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__);
 // Imports
 
 
@@ -7678,10 +7678,10 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_URL_IMPORT_0___ = new URL(/* asset import */__webpack_require__(/*! data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAATCAQAAADYWf5HAAAAkElEQVQoz7X QMQ5AQBCF4dWQSJxC5wwax1Cq1e7BAdxD5SL+Tq/QCM1oNiJidwox0355mXnG/DrEtIQ6azioNZQxI0ykPhTQIwhCR+BmBYtlK7kLJYwWCcJA9M4qdrZrd8pPjZWPtOqdRQy320YSV17OatFC4euts6z39GYMKRPCTKY9UnPQ6P+GtMRfGtPnBCiqhAeJPmkqAAAAAElFTkSuQmCC */ "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAATCAQAAADYWf5HAAAAkElEQVQoz7X QMQ5AQBCF4dWQSJxC5wwax1Cq1e7BAdxD5SL+Tq/QCM1oNiJidwox0355mXnG/DrEtIQ6azioNZQxI0ykPhTQIwhCR+BmBYtlK7kLJYwWCcJA9M4qdrZrd8pPjZWPtOqdRQy320YSV17OatFC4euts6z39GYMKRPCTKY9UnPQ6P+GtMRfGtPnBCiqhAeJPmkqAAAAAElFTkSuQmCC"), __webpack_require__.b);
 var ___CSS_LOADER_URL_IMPORT_1___ = new URL(/* asset import */__webpack_require__(/*! data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAATCAYAAAByUDbMAAAAZ0lEQVQ4y2NgGLKgquEuFxBPAGI2ahhWCsS/gDibUoO0gPgxEP8H4ttArEyuQYxAPBdqEAxPBImTY5gjEL9DM+wTENuQahAvEO9DMwiGdwAxOymGJQLxTyD+jgWDxCMZRsEoGAVoAADeemwtPcZI2wAAAABJRU5ErkJggg== */ "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAATCAYAAAByUDbMAAAAZ0lEQVQ4y2NgGLKgquEuFxBPAGI2ahhWCsS/gDibUoO0gPgxEP8H4ttArEyuQYxAPBdqEAxPBImTY5gjEL9DM+wTENuQahAvEO9DMwiGdwAxOymGJQLxTyD+jgWDxCMZRsEoGAVoAADeemwtPcZI2wAAAABJRU5ErkJggg=="), __webpack_require__.b);
 var ___CSS_LOADER_URL_IMPORT_2___ = new URL(/* asset import */__webpack_require__(/*! data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAATCAYAAAByUDbMAAAAZUlEQVQ4y2NgGAWjYBSggaqGu5FA/BOIv2PBIPFEUgxjB+IdQPwfC94HxLykus4GiD+hGfQOiB3J8SojEE9EM2wuSJzcsFMG4ttQgx4DsRalkZENxL+AuJQaMcsGxBOAmGvopk8AVz1sLZgg0bsAAAAASUVORK5CYII= */ "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAATCAYAAAByUDbMAAAAZUlEQVQ4y2NgGAWjYBSggaqGu5FA/BOIv2PBIPFEUgxjB+IdQPwfC94HxLykus4GiD+hGfQOiB3J8SojEE9EM2wuSJzcsFMG4ttQgx4DsRalkZENxL+AuJQaMcsGxBOAmGvopk8AVz1sLZgg0bsAAAAASUVORK5CYII="), __webpack_require__.b);
-var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
-var ___CSS_LOADER_URL_REPLACEMENT_0___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_0___);
-var ___CSS_LOADER_URL_REPLACEMENT_1___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_1___);
-var ___CSS_LOADER_URL_REPLACEMENT_2___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_2___);
+var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
+var ___CSS_LOADER_URL_REPLACEMENT_0___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_0___);
+var ___CSS_LOADER_URL_REPLACEMENT_1___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_1___);
+var ___CSS_LOADER_URL_REPLACEMENT_2___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_2___);
 // Module
 ___CSS_LOADER_EXPORT___.push([module.id, `/**
   * bootstrap-table - An extended table to integration with some of the most widely used CSS frameworks. (Supports Bootstrap, Semantic UI, Bulma, Material Design, Foundation)
@@ -7698,15 +7698,15 @@ ___CSS_LOADER_EXPORT___.push([module.id, `/**
 
 
 }),
-"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap.min.css": (function (module, __webpack_exports__, __webpack_require__) {
+"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap.min.css": (function (module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__);
 // Imports
 
 
@@ -7721,17 +7721,17 @@ var ___CSS_LOADER_URL_IMPORT_6___ = new URL(/* asset import */__webpack_require_
 var ___CSS_LOADER_URL_IMPORT_7___ = new URL(/* asset import */__webpack_require__(/*! data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2730%27 height=%2730%27 viewBox=%270 0 30 30%27%3e%3cpath stroke=%27rgba%28255, 255, 255, 0.5%29%27 stroke-linecap=%27round%27 stroke-miterlimit=%2710%27 stroke-width=%272%27 d=%27M4 7h22M4 15h22M4 23h22%27/%3e%3c/svg%3e */ "data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2730%27 height=%2730%27 viewBox=%270 0 30 30%27%3e%3cpath stroke=%27rgba%28255, 255, 255, 0.5%29%27 stroke-linecap=%27round%27 stroke-miterlimit=%2710%27 stroke-width=%272%27 d=%27M4 7h22M4 15h22M4 23h22%27/%3e%3c/svg%3e"), __webpack_require__.b);
 var ___CSS_LOADER_URL_IMPORT_8___ = new URL(/* asset import */__webpack_require__(/*! data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 fill=%27%23fff%27 width=%278%27 height=%278%27 viewBox=%270 0 8 8%27%3e%3cpath d=%27M5.25 0l-4 4 4 4 1.5-1.5L4.25 4l2.5-2.5L5.25 0z%27/%3e%3c/svg%3e */ "data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 fill=%27%23fff%27 width=%278%27 height=%278%27 viewBox=%270 0 8 8%27%3e%3cpath d=%27M5.25 0l-4 4 4 4 1.5-1.5L4.25 4l2.5-2.5L5.25 0z%27/%3e%3c/svg%3e"), __webpack_require__.b);
 var ___CSS_LOADER_URL_IMPORT_9___ = new URL(/* asset import */__webpack_require__(/*! data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 fill=%27%23fff%27 width=%278%27 height=%278%27 viewBox=%270 0 8 8%27%3e%3cpath d=%27M2.75 0l-1.5 1.5L3.75 4l-2.5 2.5L2.75 8l4-4-4-4z%27/%3e%3c/svg%3e */ "data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 fill=%27%23fff%27 width=%278%27 height=%278%27 viewBox=%270 0 8 8%27%3e%3cpath d=%27M2.75 0l-1.5 1.5L3.75 4l-2.5 2.5L2.75 8l4-4-4-4z%27/%3e%3c/svg%3e"), __webpack_require__.b);
-var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
-var ___CSS_LOADER_URL_REPLACEMENT_0___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_0___);
-var ___CSS_LOADER_URL_REPLACEMENT_1___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_1___);
-var ___CSS_LOADER_URL_REPLACEMENT_2___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_2___);
-var ___CSS_LOADER_URL_REPLACEMENT_3___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_3___);
-var ___CSS_LOADER_URL_REPLACEMENT_4___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_4___);
-var ___CSS_LOADER_URL_REPLACEMENT_5___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_5___);
-var ___CSS_LOADER_URL_REPLACEMENT_6___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_6___);
-var ___CSS_LOADER_URL_REPLACEMENT_7___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_7___);
-var ___CSS_LOADER_URL_REPLACEMENT_8___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_8___);
-var ___CSS_LOADER_URL_REPLACEMENT_9___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_9___);
+var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
+var ___CSS_LOADER_URL_REPLACEMENT_0___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_0___);
+var ___CSS_LOADER_URL_REPLACEMENT_1___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_1___);
+var ___CSS_LOADER_URL_REPLACEMENT_2___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_2___);
+var ___CSS_LOADER_URL_REPLACEMENT_3___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_3___);
+var ___CSS_LOADER_URL_REPLACEMENT_4___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_4___);
+var ___CSS_LOADER_URL_REPLACEMENT_5___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_5___);
+var ___CSS_LOADER_URL_REPLACEMENT_6___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_6___);
+var ___CSS_LOADER_URL_REPLACEMENT_7___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_7___);
+var ___CSS_LOADER_URL_REPLACEMENT_8___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_8___);
+var ___CSS_LOADER_URL_REPLACEMENT_9___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_9___);
 // Module
 ___CSS_LOADER_EXPORT___.push([module.id, `/*!
  * Bootstrap v4.5.2 (https://getbootstrap.com/)
@@ -7745,24 +7745,24 @@ ___CSS_LOADER_EXPORT___.push([module.id, `/*!
 
 
 }),
-"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/datavzrd.css": (function (module, __webpack_exports__, __webpack_require__) {
+"../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/datavzrd.css": (function (module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js");
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js */ "./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js");
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__);
 // Imports
 
 
 
 var ___CSS_LOADER_URL_IMPORT_0___ = new URL(/* asset import */__webpack_require__(/*! data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M4 8a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7A.5.5 0 0 1 4 8z"/></svg> */ "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"currentColor\" viewBox=\"0 0 16 16\"><path d=\"M4 8a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7A.5.5 0 0 1 4 8z\"/></svg>"), __webpack_require__.b);
 var ___CSS_LOADER_URL_IMPORT_1___ = new URL(/* asset import */__webpack_require__(/*! data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z"/></svg> */ "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"currentColor\" viewBox=\"0 0 16 16\"><path d=\"M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z\"/></svg>"), __webpack_require__.b);
-var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
-var ___CSS_LOADER_URL_REPLACEMENT_0___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_0___);
-var ___CSS_LOADER_URL_REPLACEMENT_1___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_1___);
+var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
+var ___CSS_LOADER_URL_REPLACEMENT_0___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_0___);
+var ___CSS_LOADER_URL_REPLACEMENT_1___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_1___);
 // Module
 ___CSS_LOADER_EXPORT___.push([module.id, `* {
     color-adjust: exact!important;
@@ -8399,7 +8399,7 @@ th.col-drag-over {
 
 
 }),
-"./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js": (function (module) {
+"./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/api.js": (function (module) {
 "use strict";
 
 
@@ -8488,7 +8488,7 @@ module.exports = function (cssWithMappingToString) {
 };
 
 }),
-"./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js": (function (module) {
+"./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/getUrl.js": (function (module) {
 "use strict";
 
 
@@ -8518,7 +8518,7 @@ module.exports = function (url, options) {
 };
 
 }),
-"./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js": (function (module) {
+"./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/runtime/sourceMaps.js": (function (module) {
 "use strict";
 
 
@@ -69260,19 +69260,19 @@ if (typeof define === 'function' && define.amd) {
 "./style/bootstrap-select.min.css": (function (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./bootstrap-select.min.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-select.min.css");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./bootstrap-select.min.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-select.min.css");
 
       
       
@@ -69286,39 +69286,39 @@ __webpack_require__.r(__webpack_exports__);
 
 var options = {};
 
-options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
-options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
+options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
+options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
 
-      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
+      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
     
-options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
-options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
+options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
+options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
 
-var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
-
-
+var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
 
 
-       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
+
+
+       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_select_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
 
 
 }),
 "./style/bootstrap-table-fixed-columns.min.css": (function (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./bootstrap-table-fixed-columns.min.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-table-fixed-columns.min.css");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./bootstrap-table-fixed-columns.min.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-table-fixed-columns.min.css");
 
       
       
@@ -69332,39 +69332,39 @@ __webpack_require__.r(__webpack_exports__);
 
 var options = {};
 
-options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
-options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
+options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
+options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
 
-      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
+      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
     
-options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
-options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
+options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
+options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
 
-var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
-
-
+var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
 
 
-       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
+
+
+       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_fixed_columns_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
 
 
 }),
 "./style/bootstrap-table.min.css": (function (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./bootstrap-table.min.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-table.min.css");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./bootstrap-table.min.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap-table.min.css");
 
       
       
@@ -69378,39 +69378,39 @@ __webpack_require__.r(__webpack_exports__);
 
 var options = {};
 
-options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
-options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
+options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
+options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
 
-      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
+      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
     
-options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
-options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
+options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
+options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
 
-var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
-
-
+var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
 
 
-       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
+
+
+       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_table_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
 
 
 }),
 "./style/bootstrap.min.css": (function (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./bootstrap.min.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap.min.css");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./bootstrap.min.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/bootstrap.min.css");
 
       
       
@@ -69424,39 +69424,39 @@ __webpack_require__.r(__webpack_exports__);
 
 var options = {};
 
-options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
-options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
+options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
+options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
 
-      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
+      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
     
-options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
-options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
+options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
+options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
 
-var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
-
-
+var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
 
 
-       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
+
+
+       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
 
 
 }),
 "./style/datavzrd.css": (function (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
-/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./datavzrd.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.1_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/datavzrd.css");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js");
+/* harmony import */var _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */var _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./datavzrd.css */ "../node_modules/.pnpm/css-loader@7.1.5_@rspack+core@0.7.5_webpack@5.114.4_postcss@8.5.35_/node_modules/css-loader/dist/cjs.js!./style/datavzrd.css");
 
       
       
@@ -69470,24 +69470,24 @@ __webpack_require__.r(__webpack_exports__);
 
 var options = {};
 
-options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
-options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
+options.styleTagTransform = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
+options.setAttributes = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
 
-      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
+      options.insert = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
     
-options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
-options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
+options.domAPI = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
+options.insertStyleElement = (_node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
 
-var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_1_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
-
-
+var update = _node_modules_pnpm_style_loader_3_3_4_webpack_5_114_4_postcss_8_5_35_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
 
 
-       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_1_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
+
+
+       /* harmony default export */ __webpack_exports__["default"] = (_node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_pnpm_css_loader_7_1_5_rspack_core_0_7_5_webpack_5_114_4_postcss_8_5_35_node_modules_css_loader_dist_cjs_js_datavzrd_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
 
 
 }),
-"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js": (function (module) {
+"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js": (function (module) {
 "use strict";
 
 
@@ -69575,7 +69575,7 @@ module.exports = function (list, options) {
 };
 
 }),
-"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js": (function (module) {
+"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertBySelector.js": (function (module) {
 "use strict";
 
 
@@ -69613,7 +69613,7 @@ function insertBySelector(insert, style) {
 module.exports = insertBySelector;
 
 }),
-"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js": (function (module) {
+"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/insertStyleElement.js": (function (module) {
 "use strict";
 
 
@@ -69627,7 +69627,7 @@ function insertStyleElement(options) {
 module.exports = insertStyleElement;
 
 }),
-"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js": (function (module, __unused_webpack_exports, __webpack_require__) {
+"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js": (function (module, __unused_webpack_exports, __webpack_require__) {
 "use strict";
 
 
@@ -69641,7 +69641,7 @@ function setAttributesWithoutAttributes(styleElement) {
 module.exports = setAttributesWithoutAttributes;
 
 }),
-"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js": (function (module) {
+"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleDomAPI.js": (function (module) {
 "use strict";
 
 
@@ -69706,7 +69706,7 @@ function domAPI(options) {
 module.exports = domAPI;
 
 }),
-"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.1_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js": (function (module) {
+"./node_modules/.pnpm/style-loader@3.3.4_webpack@5.114.4_postcss@8.5.35_/node_modules/style-loader/dist/runtime/styleTagTransform.js": (function (module) {
 "use strict";
 
 
@@ -70391,7 +70391,7 @@ __webpack_require__.d(__webpack_exports__, {
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(jquery__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */var _plot_heatmap__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./plot/heatmap */ "./src/plot/heatmap.js");
 /* harmony import */var _plot_pills__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./plot/pills */ "./src/plot/pills.js");
-/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.3__vega@6.4.3/node_modules/vega-embed/build/embed.js");
+/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.6__vega@6.4.6/node_modules/vega-embed/build/embed.js");
 
 
 
@@ -70983,7 +70983,7 @@ __webpack_require__.d(__webpack_exports__, {
 });
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! jquery */ "./node_modules/.pnpm/jquery@3.8.0/node_modules/jquery/dist/jquery.js");
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(jquery__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.3__vega@6.4.3/node_modules/vega-embed/build/embed.js");
+/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.6__vega@6.4.6/node_modules/vega-embed/build/embed.js");
 /* harmony import */var _utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../utils */ "./src/utils.js");
 
 
@@ -71419,7 +71419,7 @@ __webpack_require__.d(__webpack_exports__, {
 });
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! jquery */ "./node_modules/.pnpm/jquery@3.8.0/node_modules/jquery/dist/jquery.js");
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(jquery__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.3__vega@6.4.3/node_modules/vega-embed/build/embed.js");
+/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.6__vega@6.4.6/node_modules/vega-embed/build/embed.js");
 /* harmony import */var _error__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../error */ "./src/error.js");
 
 
@@ -71557,7 +71557,7 @@ __webpack_require__.d(__webpack_exports__, {
 });
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! jquery */ "./node_modules/.pnpm/jquery@3.8.0/node_modules/jquery/dist/jquery.js");
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(jquery__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */var vega__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega */ "./node_modules/.pnpm/vega@6.4.3/node_modules/vega/build/vega.module.js");
+/* harmony import */var vega__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega */ "./node_modules/.pnpm/vega@6.4.6/node_modules/vega/build/vega.module.js");
 /* harmony import */var d3__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! d3 */ "./node_modules/.pnpm/d3-color@3.1.1/node_modules/d3-color/dist/d3-color.mjs");
 /* harmony import */var d3__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! d3 */ "./node_modules/.pnpm/d3@7.9.2/node_modules/d3/dist/d3.mjs");
 /* harmony import */var _utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../utils */ "./src/utils.js");
@@ -72070,7 +72070,7 @@ __webpack_require__.d(__webpack_exports__, {
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! jquery */ "./node_modules/.pnpm/jquery@3.8.0/node_modules/jquery/dist/jquery.js");
 /* harmony import */var jquery__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(jquery__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */var _utils__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../utils */ "./src/utils.js");
-/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.3__vega@6.4.3/node_modules/vega-embed/build/embed.js");
+/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.6__vega@6.4.6/node_modules/vega-embed/build/embed.js");
 
 
 
@@ -105281,14 +105281,19 @@ function stringify(passedObj, options = {}) {
 
 
 }),
-"./node_modules/.pnpm/vega-canvas@2.0.0/node_modules/vega-canvas/build/vega-canvas.browser.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-canvas@2.0.2/node_modules/vega-canvas/build/vega-canvas.browser.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   canvas: function() { return domCanvas; },
+  createCanvasHandle: function() { return createCanvasHandle; },
   domCanvas: function() { return domCanvas; },
-  image: function() { return domImage; }
+  image: function() { return domImage; },
+  resolveCanvas: function() { return resolveCanvas; }
 });
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
+
+
 function domCanvas(w, h) {
   if (typeof document !== 'undefined' && document.createElement) {
     const c = document.createElement('canvas');
@@ -105302,12 +105307,42 @@ function domCanvas(w, h) {
 }
 const domImage = () => typeof Image !== 'undefined' ? Image : null;
 
+var name = "vega-canvas";
+var version = "2.0.2";
+var pkg = {
+	name: name,
+	version: version};
+
+(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.registerPackageInstance)(pkg.name, pkg.version);
+const canvases = new WeakMap();
+
+/**
+ * Registers `canvas` and returns a frozen `{width, height}` handle for data
+ * tuples. Transforms store this handle on rows instead of the canvas object.
+ */
+function createCanvasHandle(canvas) {
+  const handle = Object.freeze({
+    width: canvas.width,
+    height: canvas.height
+  });
+  canvases.set(handle, canvas);
+  return handle;
+}
+
+/**
+ * Returns the canvas registered for `value`, or `undefined` if `value` is not
+ * a handle from {@link createCanvasHandle}.
+ */
+function resolveCanvas(value) {
+  return canvases.get(value);
+}
+
 
 //# sourceMappingURL=vega-canvas.browser.js.map
 
 
 }),
-"./node_modules/.pnpm/vega-crossfilter@5.1.5/node_modules/vega-crossfilter/build/vega-crossfilter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-crossfilter@5.1.8/node_modules/vega-crossfilter/build/vega-crossfilter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -105315,8 +105350,8 @@ __webpack_require__.d(__webpack_exports__, {
   resolvefilter: function() { return ResolveFilter; }
 });
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.5/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.8/node_modules/vega-dataflow/build/vega-dataflow.js");
 
 
 
@@ -105324,6 +105359,11 @@ __webpack_require__.d(__webpack_exports__, {
 const array8 = n => new Uint8Array(n);
 const array16 = n => new Uint16Array(n);
 const array32 = n => new Uint32Array(n);
+
+const BITMAPS = new WeakSet();
+function isBitmaps(value) {
+  return BITMAPS.has(value);
+}
 
 /**
  * Maintains CrossFilter state.
@@ -105334,7 +105374,7 @@ function Bitmaps() {
     seen = array32(0),
     curr = array(0, width),
     prev = array(0, width);
-  return {
+  const bitmaps = {
     data: () => data,
     seen: () => seen = lengthen(seen, data.length),
     add(array) {
@@ -105394,6 +105434,8 @@ function Bitmaps() {
       }
     }
   };
+  BITMAPS.add(bitmaps);
+  return bitmaps;
 }
 function lengthen(array, length, copy) {
   if (array.length >= length) return array;
@@ -105945,8 +105987,11 @@ ResolveFilter.Definition = {
   transform(_, pulse) {
     const ignore = ~(_.ignore || 0),
       // bit mask where zeros -> dims to ignore
-      bitmap = _.filter,
-      mask = bitmap.mask;
+      bitmap = _.filter;
+    if (!isBitmaps(bitmap)) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('ResolveFilter filter must be a CrossFilter bitmap.');
+    }
+    const mask = bitmap.mask;
 
     // exit early if no relevant filter changes
     if ((mask & ignore) === 0) return pulse.StopPropagation;
@@ -105991,7 +106036,7 @@ ResolveFilter.Definition = {
 
 
 }),
-"./node_modules/.pnpm/vega-dataflow@6.1.5/node_modules/vega-dataflow/build/vega-dataflow.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-dataflow@6.1.8/node_modules/vega-dataflow/build/vega-dataflow.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -106001,14 +106046,17 @@ __webpack_require__.d(__webpack_exports__, {
   Operator: function() { return Operator; },
   Parameters: function() { return Parameters; },
   Pulse: function() { return Pulse; },
+  SCENEGRAPH_ITEM: function() { return SCENEGRAPH_ITEM; },
   Transform: function() { return Transform; },
   UniqueList: function() { return UniqueList; },
   asyncCallback: function() { return asyncCallback; },
   changeset: function() { return changeset; },
+  createEventStream: function() { return createEventStream; },
   definition: function() { return definition; },
   derive: function() { return derive; },
   ingest: function() { return ingest$1; },
   isChangeSet: function() { return isChangeSet; },
+  isOperator: function() { return isOperator; },
   isTuple: function() { return isTuple; },
   rederive: function() { return rederive; },
   replace: function() { return replace; },
@@ -106017,12 +106065,18 @@ __webpack_require__.d(__webpack_exports__, {
   transforms: function() { return transforms; },
   tupleid: function() { return tupleid; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
-/* harmony import */var vega_loader__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-loader */ "./node_modules/.pnpm/vega-loader@5.1.4/node_modules/vega-loader/build/vega-loader.browser.js");
-/* harmony import */var vega_format__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-format */ "./node_modules/.pnpm/vega-format@2.1.4/node_modules/vega-format/build/vega-format.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_loader__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-loader */ "./node_modules/.pnpm/vega-loader@5.1.7/node_modules/vega-loader/build/vega-loader.browser.js");
+/* harmony import */var vega_format__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-format */ "./node_modules/.pnpm/vega-format@2.1.7/node_modules/vega-format/build/vega-format.js");
 
 
 
+
+var name = "vega-dataflow";
+var version = "6.1.8";
+var pkg = {
+	name: name,
+	version: version};
 
 function UniqueList(idFunc) {
   const $ = idFunc || vega_util__WEBPACK_IMPORTED_MODULE_0__.identity,
@@ -106065,7 +106119,31 @@ async function asyncCallback (df, callback) {
 }
 
 const TUPLE_ID_KEY = Symbol('vega_id');
+// Brand for scenegraph items. Registering through Symbol.for keeps
+// independently loaded package copies on the same value.
+const SCENEGRAPH_ITEM = Symbol.for('vega_scenegraph_item');
 let TUPLE_ID = 1;
+const BUILTIN_PROTOTYPES = new Set([Object.prototype, Array.prototype, Function.prototype, Map.prototype, Set.prototype, WeakMap.prototype, WeakSet.prototype, RegExp.prototype, Date.prototype, Error.prototype, Promise.prototype]);
+function isPrototypeOrBuiltin(v) {
+  if (BUILTIN_PROTOTYPES.has(v)) return true;
+  // Built-in namespaces like Math, JSON, and Reflect inherit directly from Object.prototype.
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(v, Symbol.toStringTag)) return true;
+  return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(v, 'constructor') && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(v.constructor) && v.constructor.prototype === v;
+}
+function isPlainTuple(v) {
+  if (typeof v !== 'object' || isPrototypeOrBuiltin(v)) return false;
+  // Root group item is ingested once during View init before it has a tuple id.
+  // Reject scenegraph items on any later ingest.
+  if (tupleid(v) && v[SCENEGRAPH_ITEM]) return false;
+  const proto = Object.getPrototypeOf(v);
+  if (proto === Object.prototype || proto === null) return true;
+  if (proto === Array.prototype) return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(v);
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(v)) {
+    const base = Object.getPrototypeOf(proto);
+    return base !== null && Object.getPrototypeOf(base) === null;
+  }
+  return Object.getPrototypeOf(proto) === null;
+}
 
 /**
  * Checks if an input value is a registered tuple.
@@ -106106,9 +106184,17 @@ function setid(t, id) {
  * @return {object} The ingested data tuple.
  */
 function ingest$1(datum) {
-  const t = datum === Object(datum) && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isDate)(datum) ? datum : {
-    data: datum
-  };
+  let t;
+  if (datum === Object(datum) && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isDate)(datum)) {
+    if (!isPlainTuple(datum)) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Data tuples must be plain objects or arrays.');
+    }
+    t = datum;
+  } else {
+    t = {
+      data: datum
+    };
+  }
   return tupleid(t) ? t : setid(t, TUPLE_ID++);
 }
 
@@ -106311,6 +106397,26 @@ function changeset() {
 }
 
 const CACHE = '_:mod:_';
+function checkOutputName(value) {
+  if (value == null) return;
+  if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(value)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Illegal property name.');
+  }
+  if (value !== 'constructor' && vega_util__WEBPACK_IMPORTED_MODULE_0__.DisallowedObjectProperties.has(value)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Illegal property: ' + value);
+  }
+}
+function checkAs(value, index) {
+  if (index != null && index >= 0) {
+    checkOutputName(value);
+  } else if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(value)) {
+    for (let i = 0, n = value.length; i < n; ++i) {
+      checkOutputName(value[i]);
+    }
+  } else {
+    checkOutputName(value);
+  }
+}
 
 /**
  * Hash that tracks modifications to assigned values.
@@ -106319,7 +106425,7 @@ const CACHE = '_:mod:_';
 function Parameters() {
   Object.defineProperty(this, CACHE, {
     writable: true,
-    value: {}
+    value: Object.create(null)
   });
 }
 Parameters.prototype = {
@@ -106335,6 +106441,7 @@ Parameters.prototype = {
    * @return {Parameters} - This parameter object.
    */
   set(name, index, value, force) {
+    if (name === 'as') checkAs(value, index);
     const o = this,
       v = o[name],
       mod = o[CACHE];
@@ -106380,12 +106487,13 @@ Parameters.prototype = {
    * all parameters are considered unmodified.
    */
   clear() {
-    this[CACHE] = {};
+    this[CACHE] = Object.create(null);
     return this;
   }
 };
 
 let OP_ID = 0;
+const OPERATORS = new WeakSet();
 const PULSE = 'pulse',
   NO_PARAMS = new Parameters();
 
@@ -106411,6 +106519,7 @@ const SKIP$1 = 1,
  * @see parameters
  */
 function Operator(init, update, params, react) {
+  if (this instanceof Operator) OPERATORS.add(this);
   this.id = ++OP_ID;
   this.value = init;
   this.stamp = -1;
@@ -106421,6 +106530,11 @@ function Operator(init, update, params, react) {
     this._update = update;
   }
   if (params) this.parameters(params, react);
+}
+
+/** Checks Operator identity, not just prototype inheritance. */
+function isOperator(value) {
+  return OPERATORS.has(value);
 }
 function flag(bit) {
   return function (state) {
@@ -106686,8 +106800,36 @@ function connect (target, sources) {
 
 let STREAM_ID = 0;
 
+// Events are passed to expressions. Keep the dataflow reference off them.
+const streamDataflow = new WeakMap();
+function inherit(parent, child) {
+  const df = streamDataflow.get(parent);
+  if (df) streamDataflow.set(child, df);
+  return child;
+}
+function pipe(parent, filter, apply) {
+  const s = inherit(parent, stream(filter, apply));
+  parent.targets().add(s);
+  return s;
+}
+
+/**
+ * Create an EventStream associated with a Dataflow.
+ * @param {Dataflow} df - The owning dataflow instance.
+ * @param {function(Object, number): boolean} [filter] - Event filter predicate.
+ * @param {function(Object): *} [apply] - Applied to input events to produce
+ *   new event values.
+ * @return {EventStream}
+ */
+function createEventStream(df, filter, apply) {
+  const s = stream(filter, apply);
+  if (df) streamDataflow.set(s, df);
+  return s;
+}
+
 /**
  * Models an event stream.
+ * Prefer {@link createEventStream} when the stream belongs to a Dataflow.
  * @constructor
  * @param {function(Object, number): boolean} [filter] - Filter predicate.
  *   Events pass through when truthy, events are suppressed when falsy.
@@ -106703,16 +106845,6 @@ function EventStream(filter, apply, receive) {
   if (filter) this._filter = filter;
   if (apply) this._apply = apply;
 }
-
-/**
- * Creates a new event stream instance with the provided
- * (optional) filter, apply and receive functions.
- * @param {function(Object, number): boolean} [filter] - Filter predicate.
- *   Events pass through when truthy, events are suppressed when falsy.
- * @param {function(Object): *} [apply] - Applied to input events to produce
- *   new event values.
- * @see EventStream
- */
 function stream(filter, apply, receive) {
   return new EventStream(filter, apply, receive);
 }
@@ -106740,20 +106872,16 @@ EventStream.prototype = {
     }
   },
   filter(filter) {
-    const s = stream(filter);
-    this.targets().add(s);
-    return s;
+    return pipe(this, filter);
   },
   apply(apply) {
-    const s = stream(null, apply);
-    this.targets().add(s);
-    return s;
+    return pipe(this, null, apply);
   },
   merge() {
-    const s = stream();
-    this.targets().add(s);
+    const s = pipe(this);
     for (let i = 0, n = arguments.length; i < n; ++i) {
       arguments[i].targets().add(s);
+      if (!streamDataflow.has(s)) inherit(arguments[i], s);
     }
     return s;
   },
@@ -106770,9 +106898,9 @@ EventStream.prototype = {
     });
   },
   debounce(delay) {
-    const s = stream();
+    const s = inherit(this, stream());
     this.targets().add(stream(null, null, (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.debounce)(delay, e => {
-      const df = e.dataflow;
+      const df = streamDataflow.get(this);
       s.receive(e);
       if (df && df.run) df.run();
     })));
@@ -106806,9 +106934,8 @@ EventStream.prototype = {
  */
 function events (source, type, filter, apply) {
   const df = this,
-    s = stream(filter, apply),
+    s = createEventStream(df, filter, apply),
     send = function (e) {
-      e.dataflow = df;
       try {
         s.receive(e);
       } catch (error) {
@@ -106875,6 +107002,7 @@ async function request(url, format) {
       data = df.parse(data, format);
     } catch (err) {
       status = -2;
+      data = null;
       df.warn('Data ingestion failed', url, err);
     }
   } catch (err) {
@@ -107880,6 +108008,7 @@ function siftup(array, idx, cmp) {
  * @constructor
  */
 function Dataflow() {
+  (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.registerBlockedInternal)(this);
   this.logger((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.logger)());
   this.logLevel(vega_util__WEBPACK_IMPORTED_MODULE_0__.Error);
   this._clock = 0;
@@ -108099,12 +108228,14 @@ function transform(type) {
   return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(transforms, type) ? transforms[type] : null;
 }
 
+(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.registerPackageInstance)(pkg.name, pkg.version);
+
 
 //# sourceMappingURL=vega-dataflow.js.map
 
 
 }),
-"./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.3__vega@6.4.3/node_modules/vega-embed/build/embed.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.6__vega@6.4.6/node_modules/vega-embed/build/embed.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -108117,11 +108248,11 @@ __webpack_require__.d(__webpack_exports__, {
   version: function() { return version; }
 });
 /* harmony import */var json_stringify_pretty_compact__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! json-stringify-pretty-compact */ "./node_modules/.pnpm/json-stringify-pretty-compact@4.0.0/node_modules/json-stringify-pretty-compact/index.js");
-/* harmony import */var vega__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega */ "./node_modules/.pnpm/vega@6.4.3/node_modules/vega/build/vega.module.js");
-/* harmony import */var vega_interpreter__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-interpreter */ "./node_modules/.pnpm/vega-interpreter@2.3.3/node_modules/vega-interpreter/build/vega-interpreter.js");
-/* harmony import */var vega_lite__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-lite */ "./node_modules/.pnpm/vega-lite@6.5.0_vega@6.4.3/node_modules/vega-lite/build/index.js");
+/* harmony import */var vega__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega */ "./node_modules/.pnpm/vega@6.4.6/node_modules/vega/build/vega.module.js");
+/* harmony import */var vega_interpreter__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-interpreter */ "./node_modules/.pnpm/vega-interpreter@2.3.6/node_modules/vega-interpreter/build/vega-interpreter.js");
+/* harmony import */var vega_lite__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-lite */ "./node_modules/.pnpm/vega-lite@6.5.0_vega@6.4.6/node_modules/vega-lite/build/index.js");
 /* harmony import */var vega_schema_url_parser__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-schema-url-parser */ "./node_modules/.pnpm/vega-schema-url-parser@3.0.2/node_modules/vega-schema-url-parser/dist/parser.modern.js");
-/* harmony import */var vega_themes__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! vega-themes */ "./node_modules/.pnpm/vega-themes@3.0.0_vega-lite@6.5.0_vega@6.4.3__vega@6.4.3/node_modules/vega-themes/build/index.js");
+/* harmony import */var vega_themes__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! vega-themes */ "./node_modules/.pnpm/vega-themes@3.0.0_vega-lite@6.5.0_vega@6.4.6__vega@6.4.6/node_modules/vega-themes/build/index.js");
 /* harmony import */var vega_tooltip__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! vega-tooltip */ "./node_modules/.pnpm/vega-tooltip@1.1.1/node_modules/vega-tooltip/build/index.js");
 
 
@@ -111547,7 +111678,7 @@ async function container (spec, opt = {}) {
 
 
 }),
-"./node_modules/.pnpm/vega-encode@5.2.3/node_modules/vega-encode/build/vega-encode.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-encode@5.2.6/node_modules/vega-encode/build/vega-encode.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -111561,9 +111692,9 @@ __webpack_require__.d(__webpack_exports__, {
   sortitems: function() { return SortItems; },
   stack: function() { return Stack; }
 });
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.5/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.4/node_modules/vega-scale/build/vega-scale.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.8/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.7/node_modules/vega-scale/build/vega-scale.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
 /* harmony import */var d3_interpolate__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! d3-interpolate */ "./node_modules/.pnpm/d3-interpolate@3.0.2/node_modules/d3-interpolate/dist/d3-interpolate.mjs");
 
@@ -111595,6 +111726,9 @@ function AxisTicks(params) {
   transform(_, pulse) {
     if (this.value && !_.modified()) {
       return pulse.StopPropagation;
+    }
+    if (_.values != null && !(0,vega_util__WEBPACK_IMPORTED_MODULE_2__.isArray)(_.values)) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_2__.error)('Axis values must be an array.');
     }
     var locale = pulse.dataflow.locale(),
       out = pulse.fork(pulse.NO_SOURCE | pulse.NO_FIELDS),
@@ -111680,6 +111814,8 @@ function newMap(key) {
         }
       } else {
         x = item(t);
+        // Brand items at creation. Mark initializes them only later.
+        x[vega_dataflow__WEBPACK_IMPORTED_MODULE_0__.SCENEGRAPH_ITEM] = true;
         map.set(k, x);
         out.add.push(x);
       }
@@ -111815,6 +111951,9 @@ function LegendEntries(params) {
   transform(_, pulse) {
     if (this.value != null && !_.modified()) {
       return pulse.StopPropagation;
+    }
+    if (_.values != null && !(0,vega_util__WEBPACK_IMPORTED_MODULE_2__.isArray)(_.values)) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_2__.error)('Legend values must be an array.');
     }
     var locale = pulse.dataflow.locale(),
       out = pulse.fork(pulse.NO_SOURCE | pulse.NO_FIELDS),
@@ -112101,7 +112240,39 @@ Pie.Definition = {
   }
 });
 
-const DEFAULT_COUNT = 5;
+const DEFAULT_COUNT = 5,
+  slice = Array.prototype.slice;
+function hasOwnFunction(value) {
+  for (const key in value) {
+    if ((0,vega_util__WEBPACK_IMPORTED_MODULE_2__.hasOwnProperty)(value, key) && (0,vega_util__WEBPACK_IMPORTED_MODULE_2__.isFunction)(value[key])) return true;
+  }
+  return false;
+}
+
+/**
+ * Copy array-shaped values of the parameters in SKIP. Own methods of the
+ * supplied value never run, in the copy or afterward. The dataflow
+ * already copies static parameter values. Signal-resolved values arrive
+ * by reference, and the copies here cover them. Plain data objects (the
+ * {start, stop, step} form of bins) pass through unchanged. Values with
+ * own function properties are rejected. Other shapes flow to the
+ * consumers, which validate each parameter's documented form.
+ */
+function copyArrayParameters(_) {
+  const params = {
+    ..._
+  };
+  for (const name in params) {
+    const value = params[name];
+    if (value == null || typeof value !== 'object') continue;
+    if (SKIP[name] && ((0,vega_util__WEBPACK_IMPORTED_MODULE_2__.isArray)(value) || typeof value.length === 'number')) {
+      params[name] = slice.call(value);
+    } else if (hasOwnFunction(value)) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_2__.error)(SKIP[name] ? `Scale ${name} must be an array or plain object.` : `Invalid scale parameter value: ${name}`);
+    }
+  }
+  return params;
+}
 function includeZero(scale) {
   const type = scale.type;
   return !scale.bins && (type === vega_scale__WEBPACK_IMPORTED_MODULE_1__.Linear || type === vega_scale__WEBPACK_IMPORTED_MODULE_1__.Pow || type === vega_scale__WEBPACK_IMPORTED_MODULE_1__.Sqrt);
@@ -112122,6 +112293,7 @@ function Scale(params) {
 }
 (0,vega_util__WEBPACK_IMPORTED_MODULE_2__.inherits)(Scale, vega_dataflow__WEBPACK_IMPORTED_MODULE_0__.Transform, {
   transform(_, pulse) {
+    _ = copyArrayParameters(_);
     var df = pulse.dataflow,
       scale$1 = this.value,
       key = scaleKey(_);
@@ -112164,6 +112336,7 @@ function configureDomain(scale, _, df) {
     zero = _.zero || _.zero === undefined && includeZero(scale),
     n,
     mid;
+  if (domain && !(0,vega_util__WEBPACK_IMPORTED_MODULE_2__.isArray)(domain)) (0,vega_util__WEBPACK_IMPORTED_MODULE_2__.error)('Scale domain must be an array.');
   if (!domain) return 0;
 
   // adjust domain based on zero, min, max settings
@@ -112207,6 +112380,7 @@ function configureDomain(scale, _, df) {
 }
 function rawDomain(scale, raw, df) {
   if (raw) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_2__.isArray)(raw)) (0,vega_util__WEBPACK_IMPORTED_MODULE_2__.error)('Scale domainRaw must be an array.');
     scale.domain(domainCheck(scale.type, raw, df));
     return raw.length;
   } else {
@@ -112275,6 +112449,9 @@ function configureRange(scale, _, count) {
   var type = scale.type,
     round = _.round || false,
     range = _.range;
+  if (range && !(0,vega_util__WEBPACK_IMPORTED_MODULE_2__.isString)(range) && !(0,vega_util__WEBPACK_IMPORTED_MODULE_2__.isArray)(range)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_2__.error)('Scale range must be an array or string.');
+  }
 
   // if range step specified, calculate full range extent
   if (_.rangeStep != null) {
@@ -112322,6 +112499,8 @@ function configureScheme(type, _, count) {
   var extent = _.schemeExtent,
     name,
     scheme$1;
+  if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_2__.isArray)(_.scheme) && !(0,vega_util__WEBPACK_IMPORTED_MODULE_2__.isString)(_.scheme)) (0,vega_util__WEBPACK_IMPORTED_MODULE_2__.error)('Scale scheme must be an array or string.');
+  if (extent && !(0,vega_util__WEBPACK_IMPORTED_MODULE_2__.isArray)(extent)) (0,vega_util__WEBPACK_IMPORTED_MODULE_2__.error)('Scale schemeExtent must be an array.');
   if ((0,vega_util__WEBPACK_IMPORTED_MODULE_2__.isArray)(_.scheme)) {
     scheme$1 = (0,vega_scale__WEBPACK_IMPORTED_MODULE_1__.interpolateColors)(_.scheme, _.interpolate, _.interpolateGamma);
   } else {
@@ -112340,7 +112519,7 @@ function adjustScheme(scheme, extent, reverse) {
   return (0,vega_util__WEBPACK_IMPORTED_MODULE_2__.isFunction)(scheme) && (extent || reverse) ? (0,vega_scale__WEBPACK_IMPORTED_MODULE_1__.interpolateRange)(scheme, flip(extent || [0, 1], reverse)) : scheme;
 }
 function flip(array, reverse) {
-  return reverse ? array.slice().reverse() : array;
+  return reverse ? slice.call(array).reverse() : array;
 }
 
 /**
@@ -112721,7 +112900,7 @@ function parseThrottle(s) {
 
 
 }),
-"./node_modules/.pnpm/vega-expression@6.2.3/node_modules/vega-expression/build/vega-expression.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-expression@6.2.6/node_modules/vega-expression/build/vega-expression.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -112743,7 +112922,7 @@ __webpack_require__.d(__webpack_exports__, {
   functions: function() { return Functions; },
   parseExpression: function() { return parser; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
 
 
 const RawCode = 'RawCode';
@@ -113862,9 +114041,6 @@ function parseGroupExpression() {
 
 // 11.1 Primary Expressions
 
-const legalKeywords = {
-  'if': 1
-};
 function parsePrimaryExpression() {
   var type, token, expr;
   if (match('(')) {
@@ -113878,7 +114054,9 @@ function parsePrimaryExpression() {
   }
   type = lookahead.type;
   index = lookahead.start;
-  if (type === TokenIdentifier || legalKeywords[lookahead.value]) {
+
+  // Parse if(...) as a call even though the lexer marks if as a keyword.
+  if (type === TokenIdentifier || lookahead.value === 'if') {
     expr = finishIdentifier(lex().value);
   } else if (type === TokenStringLiteral || type === TokenNumericLiteral) {
     if (lookahead.octal) {
@@ -114162,7 +114340,19 @@ function Functions (codegen) {
   }
   const DATE = 'new Date',
     STRING = 'String',
-    REGEXP = 'RegExp';
+    IS_REGEXP = `(v => {
+          if (!v || typeof v !== "object" || v === RegExp.prototype) return false;
+          try {
+            Object.getOwnPropertyDescriptor(RegExp.prototype, "source").get.call(v);
+            return true;
+          } catch {
+            return false;
+          }
+        })`;
+  function regexpGuard(name, params, body) {
+    const err = `throw Error("Please pass a string or RegExp argument to ${name}.")`;
+    return args => `((${params}) => {` + `const isRe = ${IS_REGEXP};` + body(err) + `})(${args.map(codegen).join(',')})`;
+  }
   return {
     // MATH functions
     isNaN: 'Number.isNaN',
@@ -114222,7 +114412,11 @@ function Functions (codegen) {
     upper: fn('toUpperCase', STRING, 0),
     lower: fn('toLowerCase', STRING, 0),
     substring: fn('substring', STRING),
-    split: fn('split', STRING),
+    split: regexpGuard('split', 's, p, l', err => `
+      if (p === undefined || typeof p === "string") return String(s).split(p, l);
+      if (!isRe(p)) ${err};
+      return String(s).split(new RegExp(p), l);
+    `),
     trim: fn('trim', STRING, 0),
     // base64 encode/decode
     btoa: 'btoa',
@@ -114230,8 +114424,17 @@ function Functions (codegen) {
     // URI encoding
     encodeURIComponent: 'encodeURIComponent',
     // REGEXP functions
-    regexp: REGEXP,
-    test: fn('test', REGEXP),
+    regexp: regexpGuard('regexp', 'p, f', err => `
+      if (typeof p !== "string" && !isRe(p)) ${err};
+      if (f !== undefined && typeof f !== "string") {
+        throw Error("Please pass a string flags argument to regexp.");
+      }
+      return new RegExp(p, f);
+    `),
+    test: regexpGuard('test', 'r, t', err => `
+      if (typeof r !== "string" && !isRe(r)) ${err};
+      return new RegExp(r).test(t);
+    `),
     // Control Flow functions
     if: function (args) {
       if (args.length < 3) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Missing arguments to if function.');
@@ -114242,6 +114445,7 @@ function Functions (codegen) {
   };
 }
 
+const BuiltinFunctions = Functions();
 function stripQuotes(s) {
   const n = s && s.length - 1;
   return n && (s[0] === '"' && s[n] === '"' || s[0] === '\'' && s[n] === '\'') ? s.slice(1, -1) : s;
@@ -114254,23 +114458,27 @@ function codegen (opt) {
     functions = (opt.functions || Functions)(visit),
     globalvar = opt.globalvar,
     fieldvar = opt.fieldvar,
+    guard = opt.guard,
     outputGlobal = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(globalvar) ? globalvar : id => `${globalvar}["${id}"]`;
   let globals = {},
-    fields = {},
-    memberDepth = 0;
+    fields = {};
   function visit(ast) {
     if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(ast)) return ast;
     const generator = Generators[ast.type];
     if (generator == null) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Unsupported type: ' + ast.type);
     return generator(ast);
   }
+
+  // Property names are not variables. Deciding per node instead of tracking
+  // a depth counter leaves no state behind when a visit throws halfway.
+  function propertyName(key) {
+    return key.type === 'Identifier' ? key.name : visit(key);
+  }
   const Generators = {
     Literal: n => n.raw,
     Identifier: n => {
       const id = n.name;
-      if (memberDepth > 0) {
-        return id;
-      } else if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(forbidden, id)) {
+      if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(forbidden, id)) {
         return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Illegal identifier: ' + id);
       } else if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(constants, id)) {
         return constants[id];
@@ -114283,15 +114491,14 @@ function codegen (opt) {
     },
     MemberExpression: n => {
       const d = !n.computed,
-        o = visit(n.object);
-      if (d) memberDepth += 1;
-      const p = visit(n.property);
+        o = visit(n.object),
+        p = d ? propertyName(n.property) : visit(n.property);
       if (o === fieldvar) {
         // strip quotes to sanitize field name (#1653)
         fields[stripQuotes(p)] = 1;
       }
-      if (d) memberDepth -= 1;
-      return o + (d ? '.' + p : '[' + p + ']');
+      const expr = o + (d ? '.' + p : '[' + p + ']');
+      return guard ? `${guard}(${expr})` : expr;
     },
     CallExpression: n => {
       if (n.callee.type !== 'Identifier') {
@@ -114301,7 +114508,9 @@ function codegen (opt) {
         args = n.arguments,
         fn = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(functions, callee) && functions[callee];
       if (!fn) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Unrecognized function: ' + callee);
-      return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(fn) ? fn(args) : fn + '(' + args.map(visit).join(',') + ')';
+      if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(fn)) return fn(args);
+      const call = fn + '(' + args.map(visit).join(',') + ')';
+      return guard && fn !== BuiltinFunctions[callee] ? `${guard}(${call})` : call;
     },
     ArrayExpression: n => '[' + n.elements.map(visit).join(',') + ']',
     BinaryExpression: n => '(' + visit(n.left) + ' ' + n.operator + ' ' + visit(n.right) + ')',
@@ -114318,22 +114527,16 @@ function codegen (opt) {
       }
       return '{' + n.properties.map(visit).join(',') + '}';
     },
-    Property: n => {
-      memberDepth += 1;
-      const k = visit(n.key);
-      memberDepth -= 1;
-      return k + ':' + visit(n.value);
-    }
+    Property: n => propertyName(n.key) + ':' + visit(n.value)
   };
   function codegen(ast) {
-    const result = {
+    globals = {};
+    fields = {};
+    return {
       code: visit(ast),
       globals: Object.keys(globals),
       fields: Object.keys(fields)
     };
-    globals = {};
-    fields = {};
-    return result;
   }
   codegen.functions = functions;
   codegen.constants = constants;
@@ -114345,14 +114548,14 @@ function codegen (opt) {
 
 
 }),
-"./node_modules/.pnpm/vega-force@5.1.4/node_modules/vega-force/build/vega-force.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-force@5.1.7/node_modules/vega-force/build/vega-force.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   force: function() { return Force; }
 });
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.5/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.8/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_force__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! d3-force */ "./node_modules/.pnpm/d3-force@3.0.1/node_modules/d3-force/dist/d3-force.mjs");
 
 
@@ -114645,7 +114848,7 @@ function setForceParam(f, v, _) {
 
 
 }),
-"./node_modules/.pnpm/vega-format@2.1.4/node_modules/vega-format/build/vega-format.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-format@2.1.7/node_modules/vega-format/build/vega-format.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -114661,8 +114864,8 @@ __webpack_require__.d(__webpack_exports__, {
 });
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
 /* harmony import */var d3_format__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! d3-format */ "./node_modules/.pnpm/d3-format@3.1.3/node_modules/d3-format/dist/d3-format.mjs");
-/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.2/node_modules/vega-time/build/vega-time.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.5/node_modules/vega-time/build/vega-time.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_time_format__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! d3-time-format */ "./node_modules/.pnpm/d3-time-format@4.1.1/node_modules/d3-time-format/dist/d3-time-format.mjs");
 
 
@@ -114853,7 +115056,7 @@ function resetDefaultLocale() {
 
 
 }),
-"./node_modules/.pnpm/vega-functions@6.2.3/node_modules/vega-functions/build/vega-functions.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-functions@6.2.6/node_modules/vega-functions/build/vega-functions.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -114905,6 +115108,7 @@ __webpack_require__.d(__webpack_exports__, {
   pinchDistance: function() { return pinchDistance; },
   pluck: function() { return pluck; },
   range: function() { return range; },
+  regexp: function() { return regexp; },
   replace: function() { return replace; },
   reverse: function() { return reverse; },
   scale: function() { return scale; },
@@ -114912,8 +115116,10 @@ __webpack_require__.d(__webpack_exports__, {
   scaleVisitor: function() { return scaleVisitor; },
   screen: function() { return screen; },
   setdata: function() { return setdata; },
-  slice: function() { return slice; },
+  slice: function() { return slice$1; },
   sort: function() { return sort; },
+  split: function() { return split; },
+  test: function() { return test; },
   timeFormat: function() { return timeFormat; },
   timeParse: function() { return timeParse; },
   treeAncestors: function() { return treeAncestors; },
@@ -114923,17 +115129,17 @@ __webpack_require__.d(__webpack_exports__, {
   warn: function() { return warn; },
   windowSize: function() { return windowSize; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_ease__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! d3-ease */ "./node_modules/.pnpm/d3-ease@3.0.2/node_modules/d3-ease/dist/d3-ease.mjs");
-/* harmony import */var vega_expression__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-expression */ "./node_modules/.pnpm/vega-expression@6.2.3/node_modules/vega-expression/build/vega-expression.js");
-/* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.4/node_modules/vega-scale/build/vega-scale.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.8/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_expression__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-expression */ "./node_modules/.pnpm/vega-expression@6.2.6/node_modules/vega-expression/build/vega-expression.js");
+/* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.7/node_modules/vega-scale/build/vega-scale.js");
 /* harmony import */var d3_geo__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! d3-geo */ "./node_modules/.pnpm/d3-geo@3.1.2/node_modules/d3-geo/dist/d3-geo.mjs");
 /* harmony import */var d3_color__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! d3-color */ "./node_modules/.pnpm/d3-color@3.1.1/node_modules/d3-color/dist/d3-color.mjs");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.5/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.2/node_modules/vega-scenegraph/build/vega-scenegraph.js");
-/* harmony import */var vega_selections__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! vega-selections */ "./node_modules/.pnpm/vega-selections@6.1.6/node_modules/vega-selections/build/vega-selection.js");
-/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.1/node_modules/vega-statistics/build/vega-statistics.js");
-/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.2/node_modules/vega-time/build/vega-time.js");
+/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.5/node_modules/vega-scenegraph/build/vega-scenegraph.js");
+/* harmony import */var vega_selections__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! vega-selections */ "./node_modules/.pnpm/vega-selections@6.1.9/node_modules/vega-selections/build/vega-selection.js");
+/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.2/node_modules/vega-statistics/build/vega-statistics.js");
+/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.5/node_modules/vega-time/build/vega-time.js");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
 
 
@@ -114961,6 +115167,9 @@ function setdata(name, tuples) {
   const df = this.context.dataflow,
     data = this.context.data[name],
     input = data.input;
+  if (data.mark === input) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('setdata can not change the items of a mark');
+  }
   df.pulse(input, df.changeset().remove(vega_util__WEBPACK_IMPORTED_MODULE_0__.truthy).insert(tuples));
   return 1;
 }
@@ -115017,7 +115226,10 @@ const easeFunctions = {
 function encode (item, name, retval) {
   if (item) {
     const df = this.context.dataflow,
-      target = item.mark.source;
+      target = item.mark && item.mark.source;
+    if (!(0,vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.isOperator)(target)) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('encode item argument must be a scenegraph item');
+    }
     df.pulse(target, df.changeset().encode(item, name));
   }
   return retval !== undefined ? retval : item;
@@ -115085,7 +115297,7 @@ const ScalePrefix = '%';
 const SignalPrefix = '$';
 
 function dataVisitor(name, args, scope, params) {
-  if (args[0].type !== vega_expression__WEBPACK_IMPORTED_MODULE_1__.Literal) {
+  if (args[0].type !== vega_expression__WEBPACK_IMPORTED_MODULE_2__.Literal) {
     (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('First argument to data functions must be a string literal.');
   }
   const data = args[0].value,
@@ -115099,8 +115311,8 @@ function dataVisitor(name, args, scope, params) {
   }
 }
 function indataVisitor(name, args, scope, params) {
-  if (args[0].type !== vega_expression__WEBPACK_IMPORTED_MODULE_1__.Literal) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('First argument to indata must be a string literal.');
-  if (args[1].type !== vega_expression__WEBPACK_IMPORTED_MODULE_1__.Literal) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Second argument to indata must be a string literal.');
+  if (args[0].type !== vega_expression__WEBPACK_IMPORTED_MODULE_2__.Literal) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('First argument to indata must be a string literal.');
+  if (args[1].type !== vega_expression__WEBPACK_IMPORTED_MODULE_2__.Literal) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Second argument to indata must be a string literal.');
   const data = args[0].value,
     field = args[1].value,
     indexName = IndexPrefix + field;
@@ -115109,7 +115321,7 @@ function indataVisitor(name, args, scope, params) {
   }
 }
 function scaleVisitor(name, args, scope, params) {
-  if (args[0].type === vega_expression__WEBPACK_IMPORTED_MODULE_1__.Literal) {
+  if (args[0].type === vega_expression__WEBPACK_IMPORTED_MODULE_2__.Literal) {
     // add scale dependency
     addScaleDependency(scope, params, args[0].value);
   } else {
@@ -115137,9 +115349,9 @@ function addScaleDependency(scope, params, name) {
 function getScale(nameOrFunction, ctx) {
   if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(nameOrFunction)) {
     const maybeScale = ctx.scales[nameOrFunction];
-    return maybeScale && (0,vega_scale__WEBPACK_IMPORTED_MODULE_2__.isRegisteredScale)(maybeScale.value) ? maybeScale.value : undefined;
+    return maybeScale && (0,vega_scale__WEBPACK_IMPORTED_MODULE_3__.isRegisteredScale)(maybeScale.value) ? maybeScale.value : undefined;
   } else if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(nameOrFunction)) {
-    return (0,vega_scale__WEBPACK_IMPORTED_MODULE_2__.isRegisteredScale)(nameOrFunction) ? nameOrFunction : undefined;
+    return (0,vega_scale__WEBPACK_IMPORTED_MODULE_3__.isRegisteredScale)(nameOrFunction) ? nameOrFunction : undefined;
   }
   return undefined;
 }
@@ -115153,7 +115365,7 @@ function internalScaleFunctions(codegen, fnctx, visitors) {
   visitors._scale = scaleVisitor;
 
   // resolve scale reference directly to the signal hash argument
-  const ref = arg => '_[' + (arg.type === vega_expression__WEBPACK_IMPORTED_MODULE_1__.Literal ? (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue)(ScalePrefix + arg.value) : (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue)(ScalePrefix) + '+' + codegen(arg)) + ']';
+  const ref = arg => '_[' + (arg.type === vega_expression__WEBPACK_IMPORTED_MODULE_2__.Literal ? (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue)(ScalePrefix + arg.value) : (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue)(ScalePrefix) + '+' + codegen(arg)) + ']';
 
   // define and return internal scale function code generators
   // these internal functions are called by mark encoders
@@ -115219,6 +115431,37 @@ function debug() {
   return log(this.context.dataflow, 'debug', arguments);
 }
 
+function isSafeColor(v) {
+  if (!(v instanceof d3_color__WEBPACK_IMPORTED_MODULE_10__.color) || v === d3_color__WEBPACK_IMPORTED_MODULE_10__.color.prototype) return false;
+  for (const k of Object.getOwnPropertyNames(v)) {
+    const d = Object.getOwnPropertyDescriptor(v, k);
+    if (!('value' in d) || typeof d.value !== 'number') return false;
+  }
+  return true;
+}
+function wrapColor(fn) {
+  return function (...args) {
+    if (args.length === 1) {
+      const v = args[0];
+      if (v != null && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(v) && !isSafeColor(v)) {
+        (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Color argument must be a string or color object.');
+      }
+    } else {
+      for (let i = 0, n = args.length; i < n; ++i) {
+        const v = args[i];
+        if (v != null && typeof v !== 'number' && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(v)) {
+          (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Color channel argument must be a number or string.');
+        }
+      }
+    }
+    return fn(...args);
+  };
+}
+const rgb = wrapColor(d3_color__WEBPACK_IMPORTED_MODULE_10__.rgb);
+const hsl = wrapColor(d3_color__WEBPACK_IMPORTED_MODULE_10__.hsl);
+const lab = wrapColor(d3_color__WEBPACK_IMPORTED_MODULE_10__.lab);
+const hcl = wrapColor(d3_color__WEBPACK_IMPORTED_MODULE_10__.hcl);
+
 // https://www.w3.org/TR/2008/REC-WCAG20-20081211/#relativeluminancedef
 function channel_luminance_value(channelValue) {
   const val = channelValue / 255;
@@ -115228,7 +115471,7 @@ function channel_luminance_value(channelValue) {
   return Math.pow((val + 0.055) / 1.055, 2.4);
 }
 function luminance(color) {
-  const c = (0,d3_color__WEBPACK_IMPORTED_MODULE_10__.rgb)(color),
+  const c = rgb(color),
     r = channel_luminance_value(c.r),
     g = channel_luminance_value(c.g),
     b = channel_luminance_value(c.b);
@@ -115250,6 +115493,31 @@ function merge () {
   return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.extend)(...args);
 }
 
+function isScenegraphItem(v) {
+  return !!(v && typeof v === 'object' && v[vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.SCENEGRAPH_ITEM]);
+}
+function hasScenegraphItem(v) {
+  return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(v) ? v.some(isScenegraphItem) : isScenegraphItem(v);
+}
+const BUILTIN_PROTOTYPES = new Set([Object.prototype, Array.prototype, Function.prototype, Map.prototype, Set.prototype, WeakMap.prototype, WeakSet.prototype, RegExp.prototype, Date.prototype, Error.prototype, Promise.prototype]);
+function isPrototypeOrBuiltin(v) {
+  if (!v || typeof v !== 'object') return false;
+  if (BUILTIN_PROTOTYPES.has(v)) return true;
+  // Built-in namespaces like Math, JSON, and Reflect inherit directly from Object.prototype.
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(v, Symbol.toStringTag)) return true;
+  return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(v, 'constructor') && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(v.constructor) && v.constructor.prototype === v;
+}
+function isPlainData(v) {
+  if (v == null || typeof v !== 'object') return true;
+  const proto = Object.getPrototypeOf(v);
+  if (proto === Object.prototype || proto === null) return true;
+  if (proto === Array.prototype) return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(v);
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(v)) {
+    const base = Object.getPrototypeOf(proto);
+    return base !== null && Object.getPrototypeOf(base) === null;
+  }
+  return Object.getPrototypeOf(proto) === null;
+}
 function equal(a, b) {
   return a === b || a !== a && b !== b ? true : (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(a) ? (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(b) && a.length === b.length ? equalArray(a, b) : false : (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(a) && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(b) ? equalObject(a, b) : false;
 }
@@ -115261,6 +115529,7 @@ function equalArray(a, b) {
 }
 function equalObject(a, b) {
   for (const key in a) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(a, key)) continue;
     if (!equal(a[key], b[key])) return false;
   }
   return true;
@@ -115272,9 +115541,24 @@ function removePredicate(props) {
 // remove() calls a function argument with each tuple, and a function inserted
 // as data can be passed to a later remove(). Functions nested inside data
 // are not called, so checking the argument values is enough.
-function checkData(value, arg) {
-  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(value) || (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(value) && value.some(vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)) {
-    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('modify ' + arg + ' argument must be data, not a function');
+// mode: 'plain' (default, plain data only), 'target' (plain data or scenegraph item), 'any' (values).
+function checkValue(v, label, mode) {
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(v)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('modify ' + label + ' must be data, not a function');
+  }
+  if (isPrototypeOrBuiltin(v)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('modify ' + label + ' cannot reference built-in or prototype objects');
+  }
+  if (mode !== 'any' && (!isPlainData(v) || mode === 'plain' && isScenegraphItem(v))) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('modify ' + label + ' must be plain data');
+  }
+}
+function checkData(value, label, mode = 'plain') {
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(value)) {
+    checkValue(value, label, mode);
+    for (let i = 0, n = value.length; i < n; ++i) checkValue(value[i], label, mode);
+  } else {
+    checkValue(value, label, mode);
   }
 }
 
@@ -115292,12 +115576,26 @@ function modify (name, insert, remove, toggle, modify, values) {
     data = this.context.data[name],
     input = data.input,
     stamp = df.stamp();
-  checkData(insert, 'insert');
-  checkData(remove, 'remove');
-  checkData(toggle, 'toggle');
+  checkData(insert, 'insert argument');
+  checkData(remove, 'remove argument');
+  checkData(toggle, 'toggle argument');
+  if (data.mark === input && (insert || toggle)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('modify can not add items to a mark');
+  }
   let changes = data.changes,
     predicate,
     key;
+  if (modify) {
+    checkData(modify, 'parameter', 'target');
+    const hasItem = hasScenegraphItem(modify);
+    for (key in values) {
+      if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(values, key)) continue;
+      if (vega_util__WEBPACK_IMPORTED_MODULE_0__.DisallowedObjectProperties.has(key) || key === 'prototype' || hasItem && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isReservedItemProperty)(key)) {
+        (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('modify values contain invalid property name');
+      }
+      checkData(values[key], 'values', 'any');
+    }
+  }
   if (df._trigger === false || !(input.value.length || insert || toggle)) {
     // nothing to do!
     return 0;
@@ -115311,7 +115609,7 @@ function modify (name, insert, remove, toggle, modify, values) {
     }, true, 1);
   }
   if (remove) {
-    predicate = remove === true ? vega_util__WEBPACK_IMPORTED_MODULE_0__.truthy : (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(remove) || (0,vega_dataflow__WEBPACK_IMPORTED_MODULE_3__.isTuple)(remove) ? remove : removePredicate(remove);
+    predicate = remove === true ? vega_util__WEBPACK_IMPORTED_MODULE_0__.truthy : (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(remove) || (0,vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.isTuple)(remove) ? remove : removePredicate(remove);
     changes.remove(predicate);
   }
   if (insert) {
@@ -115326,15 +115624,9 @@ function modify (name, insert, remove, toggle, modify, values) {
     }
   }
   if (modify) {
-    if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(modify)) {
-      throw Error('modify parameter must be a data tuple, not a function');
-    }
     for (key in values) {
-      const value = values[key];
-      if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(value)) {
-        throw Error('modify values must be data values, not functions');
-      }
-      changes.modify(modify, key, value);
+      if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(values, key)) continue;
+      changes.modify(modify, key, values[key]);
     }
   }
   return 1;
@@ -115351,45 +115643,87 @@ function pinchAngle(event) {
   return Math.atan2(t[0].clientY - t[1].clientY, t[0].clientX - t[1].clientX);
 }
 
+const map = Array.prototype.map;
+
 // memoize accessor functions
-const accessors = {};
+const accessors = Object.create(null);
 function pluck (data, name) {
   const accessor = accessors[name] || (accessors[name] = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.field)(name));
-  return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(data) ? data.map(accessor) : accessor(data);
+  return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(data) ? map.call(data, accessor) : accessor(data);
 }
 
-function array(seq) {
-  return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(seq) || ArrayBuffer.isView(seq) ? seq : null;
+const ArrayProto = Array.prototype;
+const StringProto = String.prototype;
+const TypedArrayProto = Object.getPrototypeOf(Uint8Array.prototype);
+const regexpExec = RegExp.prototype.exec;
+const regexpSource = Object.getOwnPropertyDescriptor(RegExp.prototype, 'source').get;
+
+// check RegExp internal slot
+function isRealRegExp(v) {
+  if (!v || typeof v !== 'object' || v === RegExp.prototype) return false;
+  try {
+    regexpSource.call(v);
+    return true;
+  } catch {
+    return false;
+  }
 }
-function sequence(seq) {
-  return array(seq) || ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(seq) ? seq : null);
+function assertRegExp(v, name) {
+  if (!isRealRegExp(v)) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Please pass a string or RegExp argument to ' + name + '.');
+  return v;
+}
+function arrayProto(seq) {
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(seq)) return ArrayProto;
+  if (ArrayBuffer.isView(seq) && !(seq instanceof DataView)) return TypedArrayProto;
+  (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Expected an array or typed array argument.');
+}
+function sequenceProto(seq) {
+  return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(seq) ? StringProto : arrayProto(seq);
 }
 function join(seq, ...args) {
-  return array(seq).join(...args);
+  return arrayProto(seq).join.apply(seq, args);
 }
 function indexof(seq, ...args) {
-  return sequence(seq).indexOf(...args);
+  return sequenceProto(seq).indexOf.apply(seq, args);
 }
 function lastindexof(seq, ...args) {
-  return sequence(seq).lastIndexOf(...args);
+  return sequenceProto(seq).lastIndexOf.apply(seq, args);
 }
-function slice(seq, ...args) {
-  return sequence(seq).slice(...args);
+function slice$1(seq, ...args) {
+  return sequenceProto(seq).slice.apply(seq, args);
 }
 function replace(str, pattern, repl) {
   if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(repl)) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Function argument passed to replace.');
-  if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(pattern) && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isRegExp)(pattern)) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Please pass a string or RegExp argument to replace.');
-  return String(str).replace(pattern, repl);
+  // clone RegExp to ignore own properties
+  return String(str).replace((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(pattern) ? pattern : new RegExp(assertRegExp(pattern, 'replace')), repl);
+}
+function split(str, sep, limit) {
+  // clone RegExp to ignore own properties
+  return String(str).split(sep === undefined || (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(sep) ? sep : new RegExp(assertRegExp(sep, 'split')), limit);
+}
+function regexp(pattern, flags) {
+  const p = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(pattern) ? pattern : assertRegExp(pattern, 'regexp');
+  if (flags !== undefined && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(flags)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Please pass a string flags argument to regexp.');
+  }
+  return new RegExp(p, flags);
+}
+function test(pattern, str) {
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(pattern)) return regexpExec.call(new RegExp(pattern), str) !== null;
+  assertRegExp(pattern, 'test');
+  return regexpExec.call(typeof pattern.lastIndex === 'number' ? pattern : new RegExp(pattern), str) !== null;
 }
 function reverse(seq) {
-  return array(seq).slice().reverse();
+  const proto = arrayProto(seq);
+  return proto.reverse.call(proto.slice.call(seq));
 }
 function sort(seq) {
-  return array(seq).slice().sort(vega_util__WEBPACK_IMPORTED_MODULE_0__.ascending);
+  const proto = arrayProto(seq);
+  return proto.sort.call(proto.slice.call(seq), vega_util__WEBPACK_IMPORTED_MODULE_0__.ascending);
 }
 
 function bandspace(count, paddingInner, paddingOuter) {
-  return (0,vega_scale__WEBPACK_IMPORTED_MODULE_2__.bandSpace)(count || 0, paddingInner || 0, paddingOuter || 0);
+  return (0,vega_scale__WEBPACK_IMPORTED_MODULE_3__.bandSpace)(count || 0, paddingInner || 0, paddingOuter || 0);
 }
 function bandwidth(name, group) {
   const s = getScale(name, (group || this).context);
@@ -115425,9 +115759,9 @@ function scaleGradient (scale, p0, p1, count, group) {
     fraction = vega_util__WEBPACK_IMPORTED_MODULE_0__.identity;
   if (!(max - min)) {
     // expand scale if domain has zero span, fix #1479
-    scale = (scale.interpolator ? (0,vega_scale__WEBPACK_IMPORTED_MODULE_2__.scale)('sequential')().interpolator(scale.interpolator()) : (0,vega_scale__WEBPACK_IMPORTED_MODULE_2__.scale)('linear')().interpolate(scale.interpolate()).range(scale.range())).domain([min = 0, max = 1]);
+    scale = (scale.interpolator ? (0,vega_scale__WEBPACK_IMPORTED_MODULE_3__.scale)('sequential')().interpolator(scale.interpolator()) : (0,vega_scale__WEBPACK_IMPORTED_MODULE_3__.scale)('linear')().interpolate(scale.interpolate()).range(scale.range())).domain([min = 0, max = 1]);
   } else {
-    fraction = (0,vega_scale__WEBPACK_IMPORTED_MODULE_2__.scaleFraction)(scale, min, max);
+    fraction = (0,vega_scale__WEBPACK_IMPORTED_MODULE_3__.scaleFraction)(scale, min, max);
   }
   if (scale.ticks) {
     stops = scale.ticks(+count || 15);
@@ -115440,30 +115774,32 @@ function scaleGradient (scale, p0, p1, count, group) {
 
 function geoShape(projection, geojson, group) {
   const p = getScale(projection, (group || this).context);
-  return function (context) {
+  return (0,vega_scenegraph__WEBPACK_IMPORTED_MODULE_4__.registerClip)(function (context) {
     return p ? p.path.context(context)(geojson) : '';
-  };
+  });
 }
 function pathShape(path) {
+  path = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(path) ? path : '';
   let p = null;
-  return function (context) {
+  return (0,vega_scenegraph__WEBPACK_IMPORTED_MODULE_4__.registerClip)(function (context) {
     return context ? (0,vega_scenegraph__WEBPACK_IMPORTED_MODULE_4__.pathRender)(context, p = p || (0,vega_scenegraph__WEBPACK_IMPORTED_MODULE_4__.pathParse)(path)) : path;
-  };
+  });
 }
 
 const datum = d => d.data;
 function treeNodes(name, context) {
   const tree = data.call(context, name);
-  return tree.root && tree.root.lookup || {};
+  return tree.root && tree.root.lookup || Object.create(null);
 }
 function treePath(name, source, target) {
   const nodes = treeNodes(name, this),
-    s = nodes[source],
-    t = nodes[target];
+    s = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(nodes, source) ? nodes[source] : null,
+    t = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(nodes, target) ? nodes[target] : null;
   return s && t ? s.path(t).map(datum) : undefined;
 }
 function treeAncestors(name, node) {
-  const n = treeNodes(name, this)[node];
+  const nodes = treeNodes(name, this),
+    n = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(nodes, node) ? nodes[node] : null;
   return n ? n.ancestors().map(datum) : undefined;
 }
 
@@ -115482,6 +115818,7 @@ function containerSize() {
   return el ? [el.clientWidth, el.clientHeight] : [undefined, undefined];
 }
 
+const some = Array.prototype.some;
 function intersect (b, opt, group) {
   if (!b) return [];
   const [u, v] = b,
@@ -115494,10 +115831,12 @@ function filter(opt) {
   if (opt) {
     const types = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.array)(opt.marktype),
       names = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.array)(opt.markname);
-    p = _ => (!types.length || types.some(t => _.marktype === t)) && (!names.length || names.some(s => _.name === s));
+    p = _ => (!types.length || some.call(types, t => _.marktype === t)) && (!names.length || some.call(names, s => _.name === s));
   }
   return p;
 }
+
+const slice = Array.prototype.slice;
 
 /**
  * Appends a new point to the lasso
@@ -115513,7 +115852,12 @@ function lassoAppend(lasso, x, y, minDist = 5) {
   const last = lasso[lasso.length - 1];
 
   // Add point to lasso if its the first point or distance to last point exceed minDist
-  return last === undefined || Math.hypot(last[0] - x, last[1] - y) > minDist ? [...lasso, [x, y]] : lasso;
+  if (last === undefined || Math.hypot(last[0] - x, last[1] - y) > minDist) {
+    const out = slice.call(lasso);
+    out.push([x, y]);
+    return out;
+  }
+  return lasso;
 }
 
 /**
@@ -115523,9 +115867,14 @@ function lassoAppend(lasso, x, y, minDist = 5) {
  * @returns the svg path command that draws the lasso
  */
 function lassoPath(lasso) {
-  return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.array)(lasso).reduce((svg, [x, y], i) => {
-    return svg += i == 0 ? `M ${x},${y} ` : i === lasso.length - 1 ? ' Z' : `L ${x},${y} `;
-  }, '');
+  const pts = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.array)(lasso),
+    n = pts.length;
+  let svg = '';
+  for (let i = 0; i < n; ++i) {
+    const pt = pts[i];
+    svg += i === 0 ? `M ${pt[0]},${pt[1]} ` : i === n - 1 ? ' Z' : `L ${pt[0]},${pt[1]} `;
+  }
+  return svg;
 }
 
 /**
@@ -115546,7 +115895,11 @@ function intersectLasso(markname, pixelLasso, unit) {
   const bb = new vega_scenegraph__WEBPACK_IMPORTED_MODULE_4__.Bounds().set(Number.MAX_SAFE_INTEGER, Number.MAX_SAFE_INTEGER, Number.MIN_SAFE_INTEGER, Number.MIN_SAFE_INTEGER);
 
   // Get bounding box around lasso
-  for (const [px, py] of pixelLasso) {
+  const pts = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.array)(pixelLasso);
+  for (let i = 0, n = pts.length; i < n; ++i) {
+    const pt = pts[i],
+      px = pt[0],
+      py = pt[1];
     if (px < bb.x1) bb.x1 = px;
     if (px > bb.x2) bb.x2 = px;
     if (py < bb.y1) bb.y1 = py;
@@ -115558,7 +115911,7 @@ function intersectLasso(markname, pixelLasso, unit) {
   const intersection = intersect([[bb.x1, bb.y1], [bb.x2, bb.y2]], markname, mark);
 
   // Check every point against the lasso
-  return intersection.filter(tuple => pointInPolygon(tuple.x, tuple.y, pixelLasso));
+  return intersection.filter(tuple => pointInPolygon(tuple.x, tuple.y, pts));
 }
 
 /**
@@ -115615,7 +115968,7 @@ const functionContext = {
   isObject: vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject,
   isRegExp: vega_util__WEBPACK_IMPORTED_MODULE_0__.isRegExp,
   isString: vega_util__WEBPACK_IMPORTED_MODULE_0__.isString,
-  isTuple: vega_dataflow__WEBPACK_IMPORTED_MODULE_3__.isTuple,
+  isTuple: vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.isTuple,
   isValid(_) {
     return _ != null && _ === _;
   },
@@ -115629,10 +115982,13 @@ const functionContext = {
   indexof,
   join,
   lastindexof,
+  regexp,
   replace,
   reverse,
   sort,
-  slice,
+  slice: slice$1,
+  split,
+  test,
   flush: vega_util__WEBPACK_IMPORTED_MODULE_0__.flush,
   lerp: vega_util__WEBPACK_IMPORTED_MODULE_0__.lerp,
   interpolateLinear,
@@ -115643,10 +115999,10 @@ const functionContext = {
   span: vega_util__WEBPACK_IMPORTED_MODULE_0__.span,
   inrange: vega_util__WEBPACK_IMPORTED_MODULE_0__.inrange,
   truncate: vega_util__WEBPACK_IMPORTED_MODULE_0__.truncate,
-  rgb: d3_color__WEBPACK_IMPORTED_MODULE_10__.rgb,
-  lab: d3_color__WEBPACK_IMPORTED_MODULE_10__.lab,
-  hcl: d3_color__WEBPACK_IMPORTED_MODULE_10__.hcl,
-  hsl: d3_color__WEBPACK_IMPORTED_MODULE_10__.hsl,
+  rgb,
+  lab,
+  hcl,
+  hsl,
   luminance,
   contrast,
   sequence: d3_array__WEBPACK_IMPORTED_MODULE_11__.range,
@@ -115705,7 +116061,10 @@ const functionContext = {
   intersectLasso,
   ...easeFunctions
 };
-const eventFunctions = ['view', 'item', 'group', 'xy', 'x', 'y'],
+Object.defineProperty(functionContext, '_v', {
+  value: v => (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isBlockedValue)(v) ? undefined : v
+});
+const eventFunctions = ['item', 'group', 'xy', 'x', 'y'],
   // event functions
   eventPrefix = 'event.vega.',
   // event function prefix
@@ -115716,20 +116075,21 @@ const eventFunctions = ['view', 'item', 'group', 'xy', 'x', 'y'],
 // export code generator parameters
 const codegenParams = {
   forbidden: ['_'],
-  allowed: ['datum', 'event', 'item'],
+  allowed: vega_util__WEBPACK_IMPORTED_MODULE_0__.ExpressionScopeNames,
   fieldvar: 'datum',
+  guard: 'this._v',
   globalvar: id => `_[${(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue)(SignalPrefix + id)}]`,
   functions: buildFunctions,
-  constants: vega_expression__WEBPACK_IMPORTED_MODULE_1__.constants,
+  constants: vega_expression__WEBPACK_IMPORTED_MODULE_2__.constants,
   visitors: astVisitors
 };
 
 // export code generator
-const codeGenerator = (0,vega_expression__WEBPACK_IMPORTED_MODULE_1__.codegenExpression)(codegenParams);
+const codeGenerator = (0,vega_expression__WEBPACK_IMPORTED_MODULE_2__.codegenExpression)(codegenParams);
 
 // Build expression function registry
 function buildFunctions(codegen) {
-  const fn = (0,vega_expression__WEBPACK_IMPORTED_MODULE_1__.functions)(codegen);
+  const fn = (0,vega_expression__WEBPACK_IMPORTED_MODULE_2__.functions)(codegen);
   eventFunctions.forEach(name => fn[name] = eventPrefix + name);
   for (const name in functionContext) {
     fn[name] = thisPrefix + name;
@@ -115788,14 +116148,14 @@ function parser (expr, scope) {
   let ast;
   try {
     expr = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(expr) ? expr : (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue)(expr) + '';
-    ast = (0,vega_expression__WEBPACK_IMPORTED_MODULE_1__.parseExpression)(expr);
+    ast = (0,vega_expression__WEBPACK_IMPORTED_MODULE_2__.parseExpression)(expr);
   } catch (err) {
     (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Expression parse error: ' + expr);
   }
 
   // analyze ast function calls for dependencies
   ast.visit(node => {
-    if (node.type !== vega_expression__WEBPACK_IMPORTED_MODULE_1__.CallExpression) return;
+    if (node.type !== vega_expression__WEBPACK_IMPORTED_MODULE_2__.CallExpression) return;
     const name = node.callee.name,
       visit = codegenParams.visitors[name];
     if (visit) visit(name, node.arguments, scope, params);
@@ -115829,7 +116189,7 @@ function parser (expr, scope) {
 
 
 }),
-"./node_modules/.pnpm/vega-geo@5.1.4/node_modules/vega-geo/build/vega-geo.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-geo@5.1.7/node_modules/vega-geo/build/vega-geo.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -115844,14 +116204,14 @@ __webpack_require__.d(__webpack_exports__, {
   kde2d: function() { return KDE2D; },
   projection: function() { return Projection; }
 });
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.5/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.8/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
-/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.1/node_modules/vega-statistics/build/vega-statistics.js");
-/* harmony import */var vega_projection__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-projection */ "./node_modules/.pnpm/vega-projection@2.1.4/node_modules/vega-projection/build/vega-projection.js");
+/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.2/node_modules/vega-statistics/build/vega-statistics.js");
+/* harmony import */var vega_projection__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-projection */ "./node_modules/.pnpm/vega-projection@2.1.7/node_modules/vega-projection/build/vega-projection.js");
 /* harmony import */var d3_geo__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! d3-geo */ "./node_modules/.pnpm/d3-geo@3.1.2/node_modules/d3-geo/dist/d3-geo.mjs");
 /* harmony import */var d3_color__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! d3-color */ "./node_modules/.pnpm/d3-color@3.1.1/node_modules/d3-color/dist/d3-color.mjs");
-/* harmony import */var vega_canvas__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-canvas */ "./node_modules/.pnpm/vega-canvas@2.0.0/node_modules/vega-canvas/build/vega-canvas.browser.js");
+/* harmony import */var vega_canvas__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-canvas */ "./node_modules/.pnpm/vega-canvas@2.0.2/node_modules/vega-canvas/build/vega-canvas.browser.js");
 
 
 
@@ -116148,6 +116508,7 @@ Isocontour.Definition = {
   }, {
     'name': 'scale',
     'type': 'number',
+    'allowArray': true,
     'expr': true
   }, {
     'name': 'translate',
@@ -116199,10 +116560,13 @@ function levels(values, f, _) {
   return _.resolve !== 'shared' ? q : q(values.map(t => (0,d3_array__WEBPACK_IMPORTED_MODULE_5__.max)(f(t).values)));
 }
 function transformPaths(paths, grid, datum, _) {
-  let s = _.scale || grid.scale,
-    t = _.translate || grid.translate;
-  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_1__.isFunction)(s)) s = s(datum, _);
-  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_1__.isFunction)(t)) t = t(datum, _);
+  let s = _.scale,
+    t = _.translate;
+  s = (0,vega_util__WEBPACK_IMPORTED_MODULE_1__.isFunction)(s) ? s(datum, _) : s || grid.scale;
+  t = (0,vega_util__WEBPACK_IMPORTED_MODULE_1__.isFunction)(t) ? t(datum, _) : t || grid.translate;
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_1__.isFunction)(s) || (0,vega_util__WEBPACK_IMPORTED_MODULE_1__.isFunction)(t)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_1__.error)('Invalid grid transform parameter.');
+  }
   if ((s === 1 || s == null) && !t) return;
   const sx = ((0,vega_util__WEBPACK_IMPORTED_MODULE_1__.isNumber)(s) ? s : s[0]) || 1,
     sy = ((0,vega_util__WEBPACK_IMPORTED_MODULE_1__.isNumber)(s) ? s : s[1]) || 1,
@@ -116889,9 +117253,9 @@ function Graticule(params) {
 }
 Graticule.Definition = {
   'type': 'Graticule',
+  // adds tuples, but also passes source tuples through
   'metadata': {
-    'changes': true,
-    'generates': true
+    'changes': true
   },
   'params': [{
     'name': 'extent',
@@ -117114,7 +117478,7 @@ function toCanvas(grid, obj, color, opacity) {
     }
   }
   ctx.putImageData(img, 0, 0);
-  return can;
+  return (0,vega_canvas__WEBPACK_IMPORTED_MODULE_4__.createCanvasHandle)(can);
 }
 
 /**
@@ -117149,6 +117513,9 @@ function fit(proj, _) {
   _.extent ? proj.fitExtent(_.extent, data) : _.size ? proj.fitSize(_.size, data) : 0;
 }
 function create(type) {
+  if (type != null && !(0,vega_util__WEBPACK_IMPORTED_MODULE_1__.isString)(type)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_1__.error)('Projection type must be a string.');
+  }
   const constructor = (0,vega_projection__WEBPACK_IMPORTED_MODULE_3__.projection)((type || 'mercator').toLowerCase());
   if (!constructor) (0,vega_util__WEBPACK_IMPORTED_MODULE_1__.error)('Unrecognized projection type: ' + type);
   return constructor();
@@ -117175,7 +117542,7 @@ function featurize(f) {
 
 
 }),
-"./node_modules/.pnpm/vega-hierarchy@5.1.4/node_modules/vega-hierarchy/build/vega-hierarchy.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-hierarchy@5.1.7/node_modules/vega-hierarchy/build/vega-hierarchy.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -117187,8 +117554,8 @@ __webpack_require__.d(__webpack_exports__, {
   treelinks: function() { return TreeLinks; },
   treemap: function() { return Treemap; }
 });
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.5/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.8/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_hierarchy__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! d3-hierarchy */ "./node_modules/.pnpm/d3-hierarchy@3.1.3/node_modules/d3-hierarchy/dist/d3-hierarchy.mjs");
 
 
@@ -117233,7 +117600,9 @@ Nest.Definition = {
     'type': 'boolean'
   }]
 };
-const children = n => n.values;
+
+// Only groups made by this transform have children. A values field on a tuple is data.
+const children = n => (0,vega_dataflow__WEBPACK_IMPORTED_MODULE_0__.isTuple)(n) ? null : n.values;
 (0,vega_util__WEBPACK_IMPORTED_MODULE_1__.inherits)(Nest, vega_dataflow__WEBPACK_IMPORTED_MODULE_0__.Transform, {
   transform(_, pulse) {
     if (!pulse.source) {
@@ -117754,13 +118123,13 @@ Treemap.Definition = {
 
 
 }),
-"./node_modules/.pnpm/vega-interpreter@2.3.3/node_modules/vega-interpreter/build/vega-interpreter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-interpreter@2.3.6/node_modules/vega-interpreter/build/vega-interpreter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   expressionInterpreter: function() { return expression; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
 
 
 function adjustSpatial (item, encode, swap) {
@@ -117840,11 +118209,34 @@ var Unary = {
   '!': a => !a
 };
 
-const slice = Array.prototype.slice;
-const apply = (m, args, cast) => {
-  const obj = cast ? cast(args[0]) : args[0];
-  return obj[m].apply(obj, slice.call(args, 1));
-};
+const ArrayProto = Array.prototype;
+const StringProto = String.prototype;
+const TypedArrayProto = Object.getPrototypeOf(Uint8Array.prototype);
+const regexpExec = RegExp.prototype.exec;
+const regexpSource = Object.getOwnPropertyDescriptor(RegExp.prototype, 'source').get;
+
+// check RegExp internal slot
+function isRealRegExp(v) {
+  if (!v || typeof v !== 'object' || v === RegExp.prototype) return false;
+  try {
+    regexpSource.call(v);
+    return true;
+  } catch {
+    return false;
+  }
+}
+function assertRegExp(v, name) {
+  if (!isRealRegExp(v)) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Please pass a string or RegExp argument to ' + name + '.');
+  return v;
+}
+function arrayProto(seq) {
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(seq)) return ArrayProto;
+  if (ArrayBuffer.isView(seq) && !(seq instanceof DataView)) return TypedArrayProto;
+  (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Expected an array or typed array argument.');
+}
+function sequenceProto(seq) {
+  return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(seq) ? StringProto : arrayProto(seq);
+}
 const datetime = (yearOrTimestring, m = 0, d = 1, H = 0, M = 0, S = 0, ms = 0) => (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(yearOrTimestring) ? new Date(yearOrTimestring) : new Date(yearOrTimestring, m, d, H, M, S, ms);
 var Functions = {
   // math functions
@@ -117894,33 +118286,31 @@ var Functions = {
   utcmilliseconds: d => new Date(d).getUTCMilliseconds(),
   // sequence functions
   length: x => x.length,
-  join: function () {
-    return apply('join', arguments);
+  join: (seq, ...args) => arrayProto(seq).join.apply(seq, args),
+  indexof: (seq, ...args) => sequenceProto(seq).indexOf.apply(seq, args),
+  lastindexof: (seq, ...args) => sequenceProto(seq).lastIndexOf.apply(seq, args),
+  slice: (seq, ...args) => sequenceProto(seq).slice.apply(seq, args),
+  reverse: seq => {
+    const proto = arrayProto(seq);
+    return proto.reverse.call(proto.slice.call(seq));
   },
-  indexof: function () {
-    return apply('indexOf', arguments);
+  sort: seq => {
+    const proto = arrayProto(seq);
+    return proto.sort.call(proto.slice.call(seq), vega_util__WEBPACK_IMPORTED_MODULE_0__.ascending);
   },
-  lastindexof: function () {
-    return apply('lastIndexOf', arguments);
-  },
-  slice: function () {
-    return apply('slice', arguments);
-  },
-  reverse: x => x.slice().reverse(),
-  sort: x => x.slice().sort(vega_util__WEBPACK_IMPORTED_MODULE_0__.ascending),
   // string functions
   parseFloat: parseFloat,
   parseInt: parseInt,
   upper: x => String(x).toUpperCase(),
   lower: x => String(x).toLowerCase(),
-  substring: function () {
-    return apply('substring', arguments, String);
-  },
-  split: function () {
-    return apply('split', arguments, String);
-  },
-  replace: function () {
-    return apply('replace', arguments, String);
+  substring: (s, ...args) => StringProto.substring.apply(String(s), args),
+  split: (str, sep, limit) => String(str).split(
+  // clone RegExp to ignore own properties
+  sep === undefined || (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(sep) ? sep : new RegExp(assertRegExp(sep, 'split')), limit),
+  replace: (str, pattern, repl) => {
+    if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(repl)) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Function argument passed to replace.');
+    // clone RegExp to ignore own properties
+    return String(str).replace((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(pattern) ? pattern : new RegExp(assertRegExp(pattern, 'replace')), repl);
   },
   trim: x => String(x).trim(),
   // Base64 encode/decode
@@ -117931,20 +118321,46 @@ var Functions = {
   // URI encoding
   encodeURIComponent: x => encodeURIComponent(x),
   // regexp functions
-  regexp: RegExp,
-  test: (r, t) => RegExp(r).test(t)
+  regexp: (pattern, flags) => {
+    const p = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(pattern) ? pattern : assertRegExp(pattern, 'regexp');
+    if (flags !== undefined && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(flags)) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Please pass a string flags argument to regexp.');
+    }
+    return new RegExp(p, flags);
+  },
+  test: (pattern, str) => {
+    if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(pattern)) return regexpExec.call(new RegExp(pattern), str) !== null;
+    assertRegExp(pattern, 'test');
+    return regexpExec.call(typeof pattern.lastIndex === 'number' ? pattern : new RegExp(pattern), str) !== null;
+  }
 };
 
-const EventFunctions = ['view', 'item', 'group', 'xy', 'x', 'y'];
-const DisallowedMethods = new Set([Function, eval, setTimeout, setInterval]);
-if (typeof setImmediate === 'function') DisallowedMethods.add(setImmediate);
-const Visitors = {
+const nullProto = obj => Object.assign(Object.create(null), obj);
+const EventFunctions = ['item', 'group', 'xy', 'x', 'y'];
+const ConstantMap = nullProto(Constants);
+const OpMap = nullProto(Ops);
+const UnaryMap = nullProto(Unary);
+const FunctionMap = nullProto(Functions);
+function reportBlocked(kind, name) {
+  // eslint-disable-next-line no-console
+  console.error(`Prevented interpretation of ${kind} "${name}" which could lead to insecure code execution`);
+}
+function checkValue(v, kind, name) {
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isBlockedValue)(v)) {
+    reportBlocked(kind, name);
+    return;
+  }
+  return v;
+}
+const Visitors = nullProto({
   // global and sticky regexps carry lastIndex across calls, so hand out a
   // fresh instance per evaluation, as the generated code path does
-  Literal: ($, n) => n.regex && n.value && (n.value.global || n.value.sticky) ? new RegExp(n.regex.pattern, n.regex.flags) : n.value,
+  Literal: ($, n) => n.regex && n.value && (n.value.global || n.value.sticky) ? new RegExp(n.regex.pattern, n.regex.flags) : checkValue(n.value, 'literal', n.raw),
   Identifier: ($, n) => {
     const id = n.name;
-    return $.memberDepth > 0 ? id : id === 'datum' ? $.datum : id === 'event' ? $.event : id === 'item' ? $.item : Constants[id] || $.params['$' + id];
+    if ($.memberDepth > 0) return id;
+    const v = id === 'datum' ? $.datum : id === 'event' ? $.event : id === 'item' ? $.item : id in ConstantMap ? ConstantMap[id] : $.params && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)($.params, '$' + id) ? $.params['$' + id] : undefined;
+    return checkValue(v, 'identifier', id);
   },
   MemberExpression: ($, n) => {
     const d = !n.computed,
@@ -117952,16 +118368,14 @@ const Visitors = {
     if (d) $.memberDepth += 1;
     const p = $(n.property);
     if (d) $.memberDepth -= 1;
-    if (DisallowedMethods.has(o[p])) {
-      // eslint-disable-next-line no-console
-      console.error(`Prevented interpretation of member "${p}" which could lead to insecure code execution`);
-      return;
-    }
-    return o[p];
+    return checkValue(o[p], 'member', p);
   },
   CallExpression: ($, n) => {
     const args = n.arguments;
-    let name = n.callee.name;
+    let name = n.callee && n.callee.name;
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(name)) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Unrecognized function: ' + name);
+    }
 
     // handle special internal functions used by encoders
     // re-route to corresponding standard function
@@ -117970,32 +118384,54 @@ const Visitors = {
     }
 
     // special case "if" due to conditional evaluation of branches
-    return name === 'if' ? $(args[0]) ? $(args[1]) : $(args[2]) : ($.fn[name] || Functions[name]).apply($.fn, args.map($));
+    if (name === 'if') {
+      return $(args[0]) ? $(args[1]) : $(args[2]);
+    }
+    const f = $.fn[name];
+    const fn = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(f) && f !== Object.prototype[name] ? f : FunctionMap[name];
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(fn)) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Unrecognized function: ' + name);
+    }
+    return checkValue(fn.apply($.fn, args.map($)), 'call', name);
   },
   ArrayExpression: ($, n) => n.elements.map($),
-  BinaryExpression: ($, n) => Ops[n.operator]($(n.left), $(n.right)),
-  UnaryExpression: ($, n) => Unary[n.operator]($(n.argument)),
+  BinaryExpression: ($, n) => {
+    const op = OpMap[n.operator];
+    if (!op) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Unsupported operator: ' + n.operator);
+    return op($(n.left), $(n.right));
+  },
+  UnaryExpression: ($, n) => {
+    const op = UnaryMap[n.operator];
+    if (!op) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Unsupported operator: ' + n.operator);
+    return op($(n.argument));
+  },
   ConditionalExpression: ($, n) => $(n.test) ? $(n.consequent) : $(n.alternate),
-  LogicalExpression: ($, n) => n.operator === '&&' ? $(n.left) && $(n.right) : $(n.left) || $(n.right),
+  LogicalExpression: ($, n) => {
+    if (n.operator === '&&') return $(n.left) && $(n.right);
+    if (n.operator === '||') return $(n.left) || $(n.right);
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Unsupported operator: ' + n.operator);
+  },
   ObjectExpression: ($, n) => n.properties.reduce((o, p) => {
     $.memberDepth += 1;
     const k = $(p.key);
     $.memberDepth -= 1;
     const v = $(p.value);
     if (vega_util__WEBPACK_IMPORTED_MODULE_0__.DisallowedObjectProperties.has(k)) {
-      // eslint-disable-next-line no-console
-      console.error(`Prevented interpretation of property "${k}" which could lead to insecure code execution`);
-    } else if (DisallowedMethods.has(v)) {
-      // eslint-disable-next-line no-console
-      console.error(`Prevented interpretation of method "${k}" which could lead to insecure code execution`);
+      reportBlocked('property', k);
     } else {
       o[k] = v;
     }
     return o;
   }, {})
-};
+});
 function interpret (ast, fn, params, datum, event, item) {
-  const $ = n => Visitors[n.type]($, n);
+  const $ = n => {
+    const visit = n && Visitors[n.type];
+    if (!visit) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Unsupported AST node: ' + (n && n.type));
+    }
+    return visit($, n);
+  };
   $.memberDepth = 0;
   $.fn = Object.create(fn);
   $.params = params;
@@ -118078,16 +118514,16 @@ var expression = {
 
 
 }),
-"./node_modules/.pnpm/vega-label@2.1.5/node_modules/vega-label/build/vega-label.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-label@2.1.8/node_modules/vega-label/build/vega-label.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   label: function() { return Label; }
 });
-/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.2/node_modules/vega-scenegraph/build/vega-scenegraph.js");
-/* harmony import */var vega_canvas__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-canvas */ "./node_modules/.pnpm/vega-canvas@2.0.0/node_modules/vega-canvas/build/vega-canvas.browser.js");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.5/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.5/node_modules/vega-scenegraph/build/vega-scenegraph.js");
+/* harmony import */var vega_canvas__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-canvas */ "./node_modules/.pnpm/vega-canvas@2.0.2/node_modules/vega-canvas/build/vega-canvas.browser.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.8/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
 
 
 
@@ -118928,11 +119364,13 @@ Label.Definition = {
     name: 'anchor',
     type: 'string',
     array: true,
+    allowScalar: true,
     default: Anchors
   }, {
     name: 'offset',
     type: 'number',
     array: true,
+    allowScalar: true,
     default: [1]
   }, {
     name: 'padding',
@@ -119000,7 +119438,7 @@ Label.Definition = {
 
 
 }),
-"./node_modules/.pnpm/vega-lite@6.5.0_vega@6.4.3/node_modules/vega-lite/build/index.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-lite@6.5.0_vega@6.4.6/node_modules/vega-lite/build/index.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -119054,10 +119492,10 @@ __webpack_require__.d(__webpack_exports__, {
   version: function() { return version; },
   writeConfig: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.writeConfig; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
-/* harmony import */var vega__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega */ "./node_modules/.pnpm/vega@6.4.3/node_modules/vega/build/vega.module.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
+/* harmony import */var vega__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega */ "./node_modules/.pnpm/vega@6.4.6/node_modules/vega/build/vega.module.js");
 /* harmony import */var vega_event_selector__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-event-selector */ "./node_modules/.pnpm/vega-event-selector@4.0.0/node_modules/vega-event-selector/build/vega-event-selector.js");
-/* harmony import */var vega_expression__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-expression */ "./node_modules/.pnpm/vega-expression@6.2.3/node_modules/vega-expression/build/vega-expression.js");
+/* harmony import */var vega_expression__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-expression */ "./node_modules/.pnpm/vega-expression@6.2.6/node_modules/vega-expression/build/vega-expression.js");
 
 
 
@@ -139829,7 +140267,7 @@ const version = pkg.version;
 
 
 }),
-"./node_modules/.pnpm/vega-loader@5.1.4/node_modules/vega-loader/build/vega-loader.browser.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-loader@5.1.7/node_modules/vega-loader/build/vega-loader.browser.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -139842,10 +140280,10 @@ __webpack_require__.d(__webpack_exports__, {
   responseType: function() { return responseType; },
   typeParsers: function() { return typeParsers; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_dsv__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! d3-dsv */ "./node_modules/.pnpm/d3-dsv@3.0.2/node_modules/d3-dsv/dist/d3-dsv.mjs");
 /* harmony import */var topojson_client__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! topojson-client */ "./node_modules/.pnpm/topojson-client@3.1.0/node_modules/topojson-client/src/index.js");
-/* harmony import */var vega_format__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-format */ "./node_modules/.pnpm/vega-format@2.1.4/node_modules/vega-format/build/vega-format.js");
+/* harmony import */var vega_format__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-format */ "./node_modules/.pnpm/vega-format@2.1.7/node_modules/vega-format/build/vega-format.js");
 
 
 
@@ -139857,6 +140295,7 @@ const protocol_re = /^(data:|([A-Za-z]+:)?\/\/)/;
 
 // Matches allowed URIs. From https://github.com/cure53/DOMPurify/blob/master/src/regexp.js with added file://
 const allowed_re = /^(?:(?:(?:f|ht)tps?|mailto|tel|callto|cid|xmpp|file|data):|[^a-z]|[a-z+.\-]+(?:[^a-z+.\-:]|$))/i; // eslint-disable-line no-useless-escape
+const windows_drive_re = /^[a-z]:[/\\]/i; // windows drive letters ('C:/x', 'C:\\x') read like a scheme but are file paths
 const whitespace_re = /[\u0000-\u0020\u00A0\u1680\u180E\u2000-\u2029\u205f\u3000]/g; // eslint-disable-line no-control-regex
 
 // Special treatment in node.js for the file: protocol
@@ -139937,11 +140376,11 @@ async function sanitize(uri, options) {
   loadFile = (isFile = uri.startsWith(fileProtocol)) || options.mode === 'file' || options.mode !== 'http' && !hasProtocol && fileAccess;
   if (isFile) {
     // strip file protocol
-    uri = uri.slice(fileProtocol.length);
+    uri = filePath(uri.slice(fileProtocol.length));
   } else if (uri.startsWith('//')) {
     if (options.defaultProtocol === 'file') {
       // if is file, strip protocol and set loadFile flag
-      uri = uri.slice(2);
+      uri = filePath(uri.slice(2));
       loadFile = true;
     } else {
       // if relative protocol (starts with '//'), prepend default protocol
@@ -139975,6 +140414,21 @@ async function sanitize(uri, options) {
 
   // return
   return result;
+}
+
+/**
+ * Mark a stripped file path as relative if it would read as a uri with a
+ * disallowed protocol. A relative path is not dereferenced as one. The
+ * allowlist test mirrors the uri entry check in sanitize. Keep the two in
+ * sync when the allowed set changes.
+ * @param {string} path - The path remaining after the file protocol was stripped.
+ * @return {string} The path, prefixed './' if it reads as a disallowed uri.
+ */
+function filePath(path) {
+  if (!path || windows_drive_re.test(path) || allowed_re.test(path.replace(whitespace_re, ''))) {
+    return path;
+  }
+  return './' + path;
 }
 
 /**
@@ -140063,46 +140517,158 @@ function delimitedFormat(delimiter) {
   return parse;
 }
 function dsv(data, format) {
-  if (format.header) {
+  if (format && format.delimiter != null && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(format.delimiter)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Format delimiter must be a string.');
+  }
+  if (format && format.header != null) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(format.header) || !format.header.every(vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Format header must be an array of strings.');
+    }
     data = format.header.map(vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue).join(format.delimiter) + '\n' + data;
   }
   return (0,d3_dsv__WEBPACK_IMPORTED_MODULE_3__.dsvFormat)(format.delimiter).parse(data + '');
 }
 dsv.responseType = 'text';
 
+const PrototypeProperties = new Set(['__proto__', 'constructor', 'prototype']);
+const dateGetTime = Date.prototype.getTime;
+const dateToISOString = Date.prototype.toISOString;
+
+/**
+ * Select the data at a format.property path. Because downstream transforms
+ * write to the selected data, a path segment naming __proto__, constructor,
+ * or prototype must be an own property of the current object. Data fields
+ * with those names still select normally.
+ */
+function property(data, path) {
+  (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.splitAccessPath)(path).forEach(name => {
+    if (PrototypeProperties.has(name) && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(data, name)) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Illegal property: ' + (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue)(path));
+    }
+    data = data[name];
+  });
+  return data;
+}
 function isBuffer(_) {
   return typeof Buffer === 'function' && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(Buffer.isBuffer) ? Buffer.isBuffer(_) : false;
 }
 function json(data, format) {
-  const prop = format && format.property ? (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.field)(format.property) : vega_util__WEBPACK_IMPORTED_MODULE_0__.identity;
+  if (format && format.property != null && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(format.property)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Format property must be a string.');
+  }
+  const prop = format && format.property ? _ => property(_, format.property) : vega_util__WEBPACK_IMPORTED_MODULE_0__.identity;
   return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(data) && !isBuffer(data) ? parseJSON(prop(data), format) : prop(JSON.parse(data));
 }
 json.responseType = 'json';
+function isOmitted(v) {
+  return v === undefined || typeof v === 'function' || typeof v === 'symbol';
+}
+
+// Copy JSON-compatible values directly; JSON.stringify invokes input toJSON methods.
+function copyJSON(value, seen) {
+  if (value === null || typeof value !== 'object') {
+    return typeof value === 'number' && !Number.isFinite(value) ? null : value;
+  }
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isDate)(value)) {
+    return Number.isFinite(dateGetTime.call(value)) ? dateToISOString.call(value) : null;
+  }
+  if (seen.has(value)) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Converting circular structure to JSON');
+  seen.add(value);
+  let out;
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(value)) {
+    out = new Array(value.length);
+    for (let i = 0, n = value.length; i < n; ++i) {
+      const v = value[i];
+      out[i] = isOmitted(v) ? null : copyJSON(v, seen);
+    }
+  } else {
+    out = {};
+    for (const k in value) {
+      if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(value, k)) continue;
+      const v = value[k];
+      if (isOmitted(v)) continue;
+      const cloned = copyJSON(v, seen);
+      if (k === '__proto__') {
+        Object.defineProperty(out, k, {
+          value: cloned,
+          enumerable: true,
+          writable: true,
+          configurable: true
+        });
+      } else {
+        out[k] = cloned;
+      }
+    }
+  }
+  seen.delete(value);
+  return out;
+}
 function parseJSON(data, format) {
   if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(data) && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isIterable)(data)) {
     data = [...data];
   }
-  return format && format.copy ? JSON.parse(JSON.stringify(data)) : data;
+  return format && format.copy ? copyJSON(data, new Set()) : data;
 }
 
 const filters = {
   interior: (a, b) => a !== b,
   exterior: (a, b) => a === b
 };
+function validateArcs(arcs, seen) {
+  if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(arcs) || seen.has(arcs)) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid TopoJSON arcs.');
+  seen.add(arcs);
+  for (let i = 0, n = arcs.length; i < n; ++i) {
+    const a = arcs[i];
+    if (typeof a !== 'number') validateArcs(a, seen);
+  }
+  seen.delete(arcs);
+}
+function validateGeometry(geom, seen) {
+  if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(geom) || seen.has(geom)) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid TopoJSON geometry.');
+  seen.add(geom);
+  if (geom.geometries != null) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(geom.geometries)) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid TopoJSON geometries.');
+    for (let i = 0, n = geom.geometries.length; i < n; ++i) {
+      validateGeometry(geom.geometries[i], seen);
+    }
+  }
+  if (geom.arcs != null) validateArcs(geom.arcs, seen);
+  if (geom.coordinates != null && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(geom.coordinates)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid TopoJSON coordinates.');
+  }
+  seen.delete(geom);
+}
 function topojson(data, format) {
-  let method, object, property, filter;
+  let method, property, filter;
   data = json(data, format);
   if (format && format.feature) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(format.feature)) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('TopoJSON feature must be a string.');
     method = topojson_client__WEBPACK_IMPORTED_MODULE_1__.feature;
     property = format.feature;
   } else if (format && format.mesh) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(format.mesh)) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('TopoJSON mesh must be a string.');
+    if (format.filter != null && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(format.filter)) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('TopoJSON filter must be a string.');
+    }
     method = topojson_client__WEBPACK_IMPORTED_MODULE_1__.mesh;
     property = format.mesh;
-    filter = filters[format.filter];
+    filter = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(filters, format.filter) ? filters[format.filter] : undefined;
   } else {
     (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Missing TopoJSON feature or mesh parameter.');
   }
-  object = (object = data.objects[property]) ? method(data, object, filter) : (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid TopoJSON object: ' + property);
+  if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(data) || !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(data.objects) || !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(data.objects, property)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid TopoJSON object: ' + property);
+  }
+  if (data.arcs != null) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(data.arcs)) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid TopoJSON arcs.');
+    // Each arc must be an array because topojson-client stitch() calls arc.forEach().
+    for (let i = 0, n = data.arcs.length; i < n; ++i) {
+      if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(data.arcs[i])) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid TopoJSON arcs.');
+    }
+  }
+  const target = data.objects[property];
+  validateGeometry(target, new Set());
+  const object = method(data, target, filter);
   return object && object.features || [object];
 }
 topojson.responseType = 'json';
@@ -140129,6 +140695,9 @@ function responseType(type) {
 
 function read (data, schema, timeParser, utcParser) {
   schema = schema || {};
+  if (schema.type != null && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(schema.type)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid data format type.');
+  }
   const reader = formats(schema.type || 'json');
   if (!reader) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Unknown data format type: ' + schema.type);
   data = reader(data, schema);
@@ -140137,12 +140706,12 @@ function read (data, schema, timeParser, utcParser) {
   return data;
 }
 function parse(data, types, timeParser, utcParser) {
-  if (!data.length) return; // early exit for empty data
-
+  if (!data.length) return; // early exit for empty data or a single object
+  if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(data)) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Loaded data must be an array.');
   const locale = (0,vega_format__WEBPACK_IMPORTED_MODULE_2__.timeFormatDefaultLocale)();
   timeParser = timeParser || locale.timeParse;
   utcParser = utcParser || locale.utcParse;
-  let fields = data.columns || Object.keys(data[0]),
+  let fields = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(data.columns) ? data.columns : Object.keys(data[0]),
     datum,
     field,
     i,
@@ -140154,7 +140723,10 @@ function parse(data, types, timeParser, utcParser) {
   const parsers = fields.map(field => {
     const type = types[field];
     let parts, pattern;
-    if (type && (type.startsWith('date:') || type.startsWith('utc:'))) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(type)) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Illegal format pattern: ' + field);
+    }
+    if (type.startsWith('date:') || type.startsWith('utc:')) {
       parts = type.split(/:(.+)?/, 2); // split on first :
       pattern = parts[1];
       if (pattern[0] === '\'' && pattern[pattern.length - 1] === '\'' || pattern[0] === '"' && pattern[pattern.length - 1] === '"') {
@@ -140163,7 +140735,7 @@ function parse(data, types, timeParser, utcParser) {
       const parse = parts[0] === 'utc' ? utcParser : timeParser;
       return parse(pattern);
     }
-    if (!typeParsers[type]) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(typeParsers, type)) {
       throw Error('Illegal format pattern: ' + field + ':' + type);
     }
     return typeParsers[type];
@@ -140185,7 +140757,7 @@ const loader = loaderFactory(null // no file system access
 
 
 }),
-"./node_modules/.pnpm/vega-parser@7.1.4/node_modules/vega-parser/build/vega-parser.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-parser@7.1.7/node_modules/vega-parser/build/vega-parser.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -140211,11 +140783,11 @@ __webpack_require__.d(__webpack_exports__, {
   signalUpdates: function() { return parseSignalUpdates; },
   stream: function() { return parseStream; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
-/* harmony import */var vega_functions__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-functions */ "./node_modules/.pnpm/vega-functions@6.2.3/node_modules/vega-functions/build/vega-functions.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_functions__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-functions */ "./node_modules/.pnpm/vega-functions@6.2.6/node_modules/vega-functions/build/vega-functions.js");
 /* harmony import */var vega_event_selector__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-event-selector */ "./node_modules/.pnpm/vega-event-selector@4.0.0/node_modules/vega-event-selector/build/vega-event-selector.js");
-/* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.4/node_modules/vega-scale/build/vega-scale.js");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.5/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.7/node_modules/vega-scale/build/vega-scale.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.8/node_modules/vega-dataflow/build/vega-dataflow.js");
 
 
 
@@ -140272,15 +140844,42 @@ function addEncoders(object, enter, update) {
     addEncode(object, name, update[name], 'update');
   }
 }
+function checkEncodeSet(key) {
+  if (vega_util__WEBPACK_IMPORTED_MODULE_0__.DisallowedObjectProperties.has(key) || key === 'prototype') {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Illegal property: ' + key);
+  }
+}
+function checkEncodeChannel(key) {
+  checkEncodeSet(key);
+  // _anchor is used internally for legend title encoding
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isReservedItemProperty)(key) && key !== '_anchor') {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Illegal property: ' + key);
+  }
+}
+function checkEncodeBlock(block) {
+  for (const name in block) {
+    if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(block, name)) checkEncodeChannel(name);
+  }
+}
+function checkEncode(encode) {
+  for (const key in encode) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(encode, key)) continue;
+    checkEncodeSet(key);
+    checkEncodeBlock(encode[key]);
+  }
+}
 function extendEncode(encode, extra, skip) {
   for (const name in extra) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(extra, name)) continue;
     if (skip && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(skip, name)) continue;
-    encode[name] = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.extend)(encode[name] || {}, extra[name]);
+    checkEncodeSet(name);
+    checkEncodeBlock(extra[name]);
+    encode[name] = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.extend)((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(encode, name) && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(encode[name]) && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(encode[name]) ? encode[name] : {}, extra[name]);
   }
   return encode;
 }
 function has(key, encode) {
-  return encode && (encode.enter && encode.enter[key] || encode.update && encode.update[key]);
+  return encode && (encode.enter && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(encode.enter, key) && encode.enter[key] || encode.update && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(encode.update, key) && encode.update[key]);
 }
 
 const MarkRole = 'mark';
@@ -140466,14 +141065,170 @@ function rule (enc) {
   return code;
 }
 
+/**
+ * Constructors and literal escaping for `$`-prefixed runtime directives.
+ *
+ * All directives intended for `vega-runtime` must be created here so they are
+ * registered in `DIRECTIVES`. Any unregistered value with `$`-prefixed own
+ * keys (or array containing one) passed through `escapeParams` / `escapeUpdate`
+ * is wrapped in `{$value}` so literal data stays distinct from directives.
+ */
+const DIRECTIVES = new WeakSet();
+function mark(obj) {
+  DIRECTIVES.add(obj);
+  return obj;
+}
+function isDirective(obj) {
+  return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(obj) && DIRECTIVES.has(obj);
+}
+
+// -- Runtime directive constructors -----
+
+function ref(op) {
+  const r = mark({
+    $ref: op.id
+  });
+  // if operator not yet registered, cache ref to resolve later
+  if (op.id < 0) (op.refs = op.refs || []).push(r);
+  return r;
+}
+mark({
+  $tupleid: 1,
+  toString: function () {
+    return ':_tupleid_:';
+  }
+});
+function fieldRef$1(field, name) {
+  return mark(name ? {
+    $field: field,
+    $name: name
+  } : {
+    $field: field
+  });
+}
+const keyFieldRef = fieldRef$1('key');
+function compareRef(fields, orders) {
+  return mark({
+    $compare: fields,
+    $order: orders
+  });
+}
+function keyRef(fields, flat) {
+  const r = mark({
+    $key: fields
+  });
+  if (flat) r.$flat = true;
+  return r;
+}
+function exprDirective(expr, scope) {
+  return mark((0,vega_functions__WEBPACK_IMPORTED_MODULE_1__.parseExpression)(expr, scope));
+}
+function valueExprDirective(expr, params) {
+  return mark({
+    $expr: expr,
+    $params: params
+  });
+}
+function encodeDirective(enc) {
+  return mark({
+    $encode: enc
+  });
+}
+function contextDirective() {
+  return mark({
+    $context: true
+  });
+}
+function subflowDirective(runtimeSpec) {
+  return mark({
+    $subflow: runtimeSpec
+  });
+}
+function ingestDirective(values, format) {
+  return format !== undefined ? mark({
+    $ingest: values,
+    $format: format
+  }) : mark({
+    $ingest: values
+  });
+}
+function requestDirective(url, format) {
+  return mark({
+    $request: url,
+    $format: format
+  });
+}
+function valueDirective(val) {
+  return mark({
+    $value: val
+  });
+}
+
+// -- Literal escaping -----
+
+function hasDollarKey(v) {
+  if (!v || !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(v)) return false;
+  const keys = Object.getOwnPropertyNames(v);
+  for (let i = 0, n = keys.length; i < n; ++i) {
+    if (keys[i].charCodeAt(0) === 36) return true; // '$'
+  }
+  return false;
+}
+function escapeDirectiveParams(d) {
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(d, '$params') && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(d.$params)) {
+    escapeParams(d.$params);
+  }
+}
+function escapeValue(v) {
+  if (!v || !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(v)) return v;
+  if (isDirective(v)) {
+    escapeDirectiveParams(v);
+    return v;
+  }
+  return hasDollarKey(v) ? valueDirective(v) : v;
+}
+function escapeParams(params) {
+  if (!params || !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(params)) return params;
+  for (const key in params) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(params, key)) continue;
+    const v = params[key];
+    if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(v)) {
+      let hasDir = false,
+        hasDollar = false;
+      for (let i = 0, n = v.length; i < n; ++i) {
+        const elem = v[i];
+        if (!elem || !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(elem)) continue;
+        if (isDirective(elem)) {
+          hasDir = true;
+          escapeDirectiveParams(elem);
+        } else if (hasDollarKey(elem)) {
+          hasDollar = true;
+        }
+      }
+      if (hasDollar) {
+        params[key] = hasDir ? v.map(escapeValue) : valueDirective(v);
+      }
+    } else {
+      params[key] = escapeValue(v);
+    }
+  }
+  return params;
+}
+function escapeUpdate(entry) {
+  if (entry && entry.update !== undefined) {
+    entry.update = escapeValue(entry.update);
+  }
+  return entry;
+}
+
 function parseEncode (encode, type, role, style, scope, params) {
   const enc = {};
   params = params || {};
-  params.encoders = {
-    $encode: enc
-  };
+  params.encoders = encodeDirective(enc);
+  checkEncode(encode);
   encode = applyDefaults(encode, type, role, style, scope.config);
   for (const key in encode) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(encode, key)) continue;
     enc[key] = parseBlock(encode[key], type, params, scope);
   }
   return params;
@@ -140482,6 +141237,8 @@ function parseBlock(block, marktype, params, scope) {
   const channels = {},
     fields = {};
   for (const name in block) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(block, name)) continue;
+    checkEncodeChannel(name);
     if (block[name] != null) {
       // skip any null entries
       channels[name] = parse$1(expr(block[name]), scope, params, fields);
@@ -140544,45 +141301,15 @@ function operator(value, params) {
 
 // -----
 
-function ref(op) {
-  const ref = {
-    $ref: op.id
-  };
-  // if operator not yet registered, cache ref to resolve later
-  if (op.id < 0) (op.refs = op.refs || []).push(ref);
-  return ref;
-}
-function fieldRef$1(field, name) {
-  return name ? {
-    $field: field,
-    $name: name
-  } : {
-    $field: field
-  };
-}
-const keyFieldRef = fieldRef$1('key');
-function compareRef(fields, orders) {
-  return {
-    $compare: fields,
-    $order: orders
-  };
-}
-function keyRef(fields, flat) {
-  const ref = {
-    $key: fields
-  };
-  if (flat) ref.$flat = true;
-  return ref;
-}
-
-// -----
-
 const Ascending = 'ascending';
 const Descending = 'descending';
 function sortKey(sort) {
   return !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(sort) ? '' : (sort.order === Descending ? '-' : '+') + aggrField(sort.op, sort.field);
 }
 function aggrField(op, field) {
+  if (field && !field.signal && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(field)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Unsupported field: ' + (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue)(field));
+  }
   return (op && op.signal ? '$' + op.signal : op || '') + (op && field ? '_' : '') + (field && field.signal ? '$' + field.signal
   // Replace non-alphanumeric character sequences with underscores and trim leading/trailing underscores
   // to prevent incorrect path extraction for nested target fields or target fields with (escaped) dots. 
@@ -140605,7 +141332,7 @@ function isExpr$1(_) {
 function hasSignal(_) {
   if (isSignal(_)) return true;
   if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(_)) for (const key in _) {
-    if (hasSignal(_[key])) return true;
+    if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(_, key) && hasSignal(_[key])) return true;
   }
   return false;
 }
@@ -140735,12 +141462,9 @@ function parseUpdate (spec, scope, target) {
   }
 
   // resolve update value
-  entry.update = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(update) ? (0,vega_functions__WEBPACK_IMPORTED_MODULE_1__.parseExpression)(update, scope) : update.expr != null ? (0,vega_functions__WEBPACK_IMPORTED_MODULE_1__.parseExpression)(update.expr, scope) : update.value != null ? update.value : update.signal != null ? {
-    $expr: OP_VALUE_EXPR,
-    $params: {
-      $value: scope.signalRef(update.signal)
-    }
-  } : (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid signal update specification.');
+  entry.update = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(update) ? exprDirective(update, scope) : update.expr != null ? exprDirective(update.expr, scope) : update.value != null ? update.value : update.signal != null ? valueExprDirective(OP_VALUE_EXPR, {
+    $value: scope.signalRef(update.signal)
+  }) : (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid signal update specification.');
   if (spec.force) {
     entry.options = {
       force: true
@@ -140892,9 +141616,7 @@ function fieldRef(data, scope) {
   const name = '_:vega:_' + FIELD_REF_ID++,
     coll = Collect({});
   if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(data) && !data.some(isSignal)) {
-    coll.value = {
-      $ingest: data
-    };
+    coll.value = ingestDirective(data);
   } else {
     const values = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(data) ? '[' + data.map(v => isSignal(v) ? v.signal : (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue)(v)).join(',') + ']' : data.signal;
     const code = 'setdata(' + (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue)(name) + ',' + values + ')';
@@ -141668,7 +142390,7 @@ function clip (clip, scope) {
   let expr;
   if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(clip)) {
     if (clip.signal) {
-      expr = clip.signal;
+      expr = '!!(' + clip.signal + ')';
     } else if (clip.path) {
       expr = 'pathShape(' + param(clip.path) + ')';
     } else if (clip.sphere) {
@@ -141704,10 +142426,10 @@ function interactive (spec, scope) {
 /**
  * Parse a data transform specification.
  */
-function parseTransform (spec, scope) {
+function parseTransform (spec, scope, isMark) {
   const def = (0,vega_dataflow__WEBPACK_IMPORTED_MODULE_4__.definition)(spec.type);
   if (!def) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Unrecognized transform type: ' + (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue)(spec.type));
-  const t = entry(def.type.toLowerCase(), null, parseParameters(def, spec, scope));
+  const t = entry(def.type.toLowerCase(), null, parseParameters(def, spec, scope, isMark));
   if (spec.signal) scope.addSignal(spec.signal, scope.proxy(t));
   t.metadata = def.metadata || {};
   return t;
@@ -141716,12 +142438,12 @@ function parseTransform (spec, scope) {
 /**
  * Parse all parameters of a data transform.
  */
-function parseParameters(def, spec, scope) {
+function parseParameters(def, spec, scope, isMark) {
   const params = {},
     n = def.params.length;
   for (let i = 0; i < n; ++i) {
     const pdef = def.params[i];
-    params[pdef.name] = parseParameter(pdef, spec, scope);
+    params[pdef.name] = parseParameter(pdef, spec, scope, isMark);
   }
   return params;
 }
@@ -141729,7 +142451,7 @@ function parseParameters(def, spec, scope) {
 /**
  * Parse a data transform parameter.
  */
-function parseParameter(def, spec, scope) {
+function parseParameter(def, spec, scope, isMark) {
   const type = def.type,
     value = spec[def.name];
   if (type === 'index') {
@@ -141740,24 +142462,56 @@ function parseParameter(def, spec, scope) {
     }
     return;
   } else if (type === 'param') {
-    return parseSubParameters(def, spec, scope);
+    return parseSubParameters(def, spec, scope, isMark);
   } else if (type === 'projection') {
     return scope.projectionRef(spec[def.name]);
   }
-  return def.array && !isSignal(value) ? value.map(v => parameterValue(def, v, scope)) : parameterValue(def, value, scope);
+
+  // def.output marks a field parameter that names output columns after its
+  // fields. A string value names the overriding parameter.
+  const derivesOutput = !!def.output && !((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(def.output) && spec[def.output] != null);
+  return def.array && !isSignal(value) ? value.map(v => parameterValue(def, v, scope, isMark, derivesOutput)) : parameterValue(def, value, scope, isMark, derivesOutput);
 }
 
 /**
  * Parse a single parameter value.
  */
-function parameterValue(def, value, scope) {
+function parameterValue(def, value, scope, isMark, derivesOutput) {
   const type = def.type;
   if (isSignal(value)) {
+    if (isMark && (def.name === 'as' || derivesOutput)) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Mark transform output names cannot be signals.');
+    }
     return isExpr(type) ? (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Expression references can not be signals.') : isField(type) ? scope.fieldRef(value) : isCompare(type) ? scope.compareRef(value) : scope.signalRef(value.signal);
   } else {
+    if (isMark && derivesOutput) checkOutputField(value);
     const expr = def.expr || isField(type);
-    return expr && outerExpr(value) ? scope.exprRef(value.expr, value.as) : expr && outerField(value) ? fieldRef$1(value.field, value.as) : isExpr(type) ? (0,vega_functions__WEBPACK_IMPORTED_MODULE_1__.parseExpression)(value, scope) : isData(type) ? ref(scope.getData(value).values) : isField(type) ? fieldRef$1(value) : isCompare(type) ? scope.compareRef(value) : value;
+    return expr && outerExpr(value) ? scope.exprRef(value.expr, checkOutputName(value.as, isMark)) : expr && outerField(value) ? fieldRef$1(value.field, checkOutputName(value.as, isMark)) : isExpr(type) ? exprDirective(value, scope) : isData(type) ? ref(scope.getData(value).values) : isField(type) ? fieldRef$1(value) : isCompare(type) ? scope.compareRef(value) : def.name === 'as' ? checkOutputName(value, isMark) : value;
   }
+}
+function checkOutputName(value, isMark) {
+  if (value == null) return value;
+  if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(value)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Illegal property name.');
+  }
+  if (isMark) {
+    checkEncodeChannel(value);
+  } else if (value !== 'constructor' && vega_util__WEBPACK_IMPORTED_MODULE_0__.DisallowedObjectProperties.has(value)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Illegal property: ' + value);
+  }
+  return value;
+}
+
+/**
+ * Check the output name a field parameter writes under, when the spec
+ * supplies no "as" name. Names supplied through "as" are checked in
+ * checkOutputName. Derived names follow the encoding channel restrictions.
+ */
+function checkOutputField(value) {
+  if (value && value.as) return;
+  const name = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(value) ? value : value && value.field;
+  if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(name)) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid output field of a mark transform.');
+  checkEncodeChannel((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.accessorName)((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.field)(name)));
 }
 
 /**
@@ -141773,23 +142527,23 @@ function parseIndexParameter(def, spec, scope) {
 /**
  * Parse a parameter that contains one or more sub-parameter objects.
  */
-function parseSubParameters(def, spec, scope) {
+function parseSubParameters(def, spec, scope, isMark) {
   const value = spec[def.name];
   if (def.array) {
     if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(value)) {
       // signals not allowed!
       (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Expected an array of sub-parameters. Instead: ' + (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue)(value));
     }
-    return value.map(v => parseSubParameter(def, v, scope));
+    return value.map(v => parseSubParameter(def, v, scope, isMark));
   } else {
-    return parseSubParameter(def, value, scope);
+    return parseSubParameter(def, value, scope, isMark);
   }
 }
 
 /**
  * Parse a sub-parameter object.
  */
-function parseSubParameter(def, value, scope) {
+function parseSubParameter(def, value, scope, isMark) {
   const n = def.params.length;
   let pdef;
 
@@ -141808,7 +142562,7 @@ function parseSubParameter(def, value, scope) {
   if (!pdef) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Unsupported parameter: ' + (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue)(value));
 
   // parse params, create Params transform, return ref
-  const params = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.extend)(parseParameters(pdef, value, scope), pdef.key);
+  const params = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.extend)(parseParameters(pdef, value, scope, isMark), pdef.key);
   return ref(scope.add(Params(params)));
 }
 
@@ -141864,7 +142618,7 @@ function parseData$1 (from, group, scope) {
   };
 }
 function getDataRef(from, scope) {
-  return from.$ref ? from : from.data && from.data.$ref ? from.data : ref(scope.getData(from.data).output);
+  return isDirective(from) ? from : isDirective(from.data) ? from.data : ref(scope.getData(from.data).output);
 }
 
 function DataScope(scope, input, output, values, aggr) {
@@ -141875,6 +142629,9 @@ function DataScope(scope, input, output, values, aggr) {
 
   // last aggregate in transform pipeline
   this.aggregate = aggr;
+
+  // true if this data set holds a named mark's items
+  this.mark = false;
 
   // lookup table of field indices
   this.index = {};
@@ -142033,9 +142790,7 @@ function parseFacet (spec, scope, group) {
   subscope.addSignal('parent', null);
 
   // parse faceted subflow
-  op.params.subflow = {
-    $subflow: subscope.parse(spec).toRuntime()
-  };
+  op.params.subflow = subflowDirective(subscope.parse(spec).toRuntime());
 }
 
 function parseSubflow (spec, scope, input) {
@@ -142047,9 +142802,7 @@ function parseSubflow (spec, scope, input) {
   subscope.addSignal('parent', null);
 
   // parse group mark subflow
-  op.params.subflow = {
-    $subflow: subscope.parse(spec).toRuntime()
-  };
+  op.params.subflow = subflowDirective(subscope.parse(spec).toRuntime());
 }
 
 function parseTrigger (spec, scope, name) {
@@ -142101,9 +142854,7 @@ function parseMark (spec, scope) {
     markdef: definition(spec),
     interactive: interactive(spec.interactive, scope),
     clip: clip(spec.clip, scope),
-    context: {
-      $context: true
-    },
+    context: contextDirective(),
     groups: scope.lookup(),
     parent: scope.signals.parent ? scope.signalRef('parent') : null,
     index: scope.markpath(),
@@ -142123,7 +142874,7 @@ function parseMark (spec, scope) {
   // add post-encoding transforms, if defined
   if (spec.transform) {
     spec.transform.forEach(_ => {
-      const tx = parseTransform(_, scope),
+      const tx = parseTransform(_, scope, true),
         md = tx.metadata;
       if (md.generates || md.changes) {
         (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Mark transforms should not generate new data.');
@@ -142197,7 +142948,7 @@ function parseMark (spec, scope) {
   // add trigger updates if defined
   if (spec.name != null) {
     name = spec.name;
-    scope.addData(name, new DataScope(scope, store, render, sieve));
+    scope.addData(name, new DataScope(scope, store, render, sieve)).mark = true;
     if (spec.on) spec.on.forEach(on => {
       if (on.insert || on.remove || on.toggle) {
         (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Marks only support modify triggers.');
@@ -142370,7 +143121,7 @@ function sizeExpression(spec, scope, marks) {
   const size = deref(getChannel('size', spec, marks)),
     strokeWidth = deref(getChannel('strokeWidth', spec, marks)),
     fontSize = deref(getFontSize(marks[1].encode, scope, GuideLabelStyle));
-  return (0,vega_functions__WEBPACK_IMPORTED_MODULE_1__.parseExpression)(`max(ceil(sqrt(${size})+${strokeWidth}),${fontSize})`, scope);
+  return exprDirective(`max(ceil(sqrt(${size})+${strokeWidth}),${fontSize})`, scope);
 }
 function getChannel(name, spec, marks) {
   return spec[name] ? `scale("${spec[name]}",datum)` : getEncoding(name, marks[0].encode);
@@ -142591,10 +143342,7 @@ function analyze(data, scope, ops) {
       output.push(source = collect());
     } else {
       // otherwise, ingest upon dataflow init
-      output.push(source = collect({
-        $ingest: data.values,
-        $format: data.format
-      }));
+      output.push(source = collect(ingestDirective(data.values, data.format)));
     }
   } else if (data.url) {
     // load data from external source
@@ -142604,10 +143352,7 @@ function analyze(data, scope, ops) {
       output.push(source = collect());
     } else {
       // otherwise, request load upon dataflow init
-      output.push(source = collect({
-        $request: data.url,
-        $format: data.format
-      }));
+      output.push(source = collect(requestDirective(data.url, data.format)));
     }
   } else if (data.source) {
     // derives from one or more other data sets
@@ -143465,6 +144210,10 @@ Scope.prototype = Subscope.prototype = {
   },
   toRuntime() {
     this.finish();
+    this.operators.forEach(op => {
+      if (op.params) escapeParams(op.params);
+    });
+    this.updates.forEach(escapeUpdate);
     return {
       description: this.description,
       operators: this.operators,
@@ -143502,6 +144251,7 @@ Scope.prototype = Subscope.prototype = {
     return stream;
   },
   addUpdate(update) {
+    escapeUpdate(update);
     this.updates.push(update);
     return update;
   },
@@ -143536,6 +144286,7 @@ Scope.prototype = Subscope.prototype = {
       annotate(ds.input, name, 'input');
       annotate(ds.output, name, 'output');
       annotate(ds.values, name, 'values');
+      if (ds.mark) annotate(ds.input, name, 'mark');
       for (const field in ds.index) {
         annotate(ds.index[field], name, 'index:' + field);
       }
@@ -143591,7 +144342,7 @@ Scope.prototype = Subscope.prototype = {
   },
   compareRef(cmp) {
     let signal = false;
-    const check = _ => isSignal(_) ? (signal = true, this.signalRef(_.signal)) : isExpr$1(_) ? (signal = true, this.exprRef(_.expr)) : _;
+    const check = _ => isSignal(_) ? (signal = true, this.signalRef(_.signal)) : isExpr$1(_) ? (signal = true, this.exprRef(_.expr)) : (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(_) ? (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Unsupported compare parameter: ' + (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue)(_)) : _;
     const fields = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.array)(cmp.field).map(check),
       orders = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.array)(cmp.order).map(check);
     return signal ? ref(this.add(Compare({
@@ -143601,8 +144352,7 @@ Scope.prototype = Subscope.prototype = {
   },
   keyRef(fields, flat) {
     let signal = false;
-    const check = _ => isSignal(_) ? (signal = true, ref(sig[_.signal])) : _;
-    const sig = this.signals;
+    const check = _ => isSignal(_) ? (signal = true, this.signalRef(_.signal)) : (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(_) ? (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Unsupported key parameter: ' + (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue)(_)) : _;
     fields = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.array)(fields).map(check);
     return signal ? ref(this.add(Key({
       fields: fields,
@@ -143679,7 +144429,7 @@ Scope.prototype = Subscope.prototype = {
   },
   exprRef(code, name) {
     const params = {
-      expr: (0,vega_functions__WEBPACK_IMPORTED_MODULE_1__.parseExpression)(code, this)
+      expr: exprDirective(code, this)
     };
     if (name) params.expr.$name = name;
     return ref(this.add(Expression(params)));
@@ -144010,7 +144760,7 @@ function parse (spec, config, options) {
 
 
 }),
-"./node_modules/.pnpm/vega-projection@2.1.4/node_modules/vega-projection/build/vega-projection.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-projection@2.1.7/node_modules/vega-projection/build/vega-projection.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -144020,7 +144770,7 @@ __webpack_require__.d(__webpack_exports__, {
 });
 /* harmony import */var d3_geo__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! d3-geo */ "./node_modules/.pnpm/d3-geo@3.1.2/node_modules/d3-geo/dist/d3-geo.mjs");
 /* harmony import */var d3_geo_projection__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! d3-geo-projection */ "./node_modules/.pnpm/d3-geo-projection@4.0.1/node_modules/d3-geo-projection/dist/d3-geo-projection.mjs");
-/* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.4/node_modules/vega-scale/build/vega-scale.js");
+/* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.7/node_modules/vega-scale/build/vega-scale.js");
 
 
 
@@ -144095,16 +144845,16 @@ for (const key in projections) {
 
 
 }),
-"./node_modules/.pnpm/vega-regression@2.1.5/node_modules/vega-regression/build/vega-regression.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-regression@2.1.8/node_modules/vega-regression/build/vega-regression.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   loess: function() { return Loess; },
   regression: function() { return Regression; }
 });
-/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.1/node_modules/vega-statistics/build/vega-statistics.js");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.5/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.2/node_modules/vega-statistics/build/vega-statistics.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.8/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
 
 
 
@@ -144344,14 +145094,14 @@ Regression.Definition = {
 
 
 }),
-"./node_modules/.pnpm/vega-runtime@7.1.4/node_modules/vega-runtime/build/vega-runtime.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-runtime@7.1.7/node_modules/vega-runtime/build/vega-runtime.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   context: function() { return context; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.5/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.8/node_modules/vega-dataflow/build/vega-dataflow.js");
 
 
 
@@ -144434,21 +145184,31 @@ function isCollect(type) {
   return canonicalType(type) === 'collect';
 }
 
+// Avoids sharing mutable literals across Views or subflows created from the same spec.
+function cloneLiteral(v) {
+  if (!v || typeof v !== 'object') return v;
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(v)) return v.slice();
+  const proto = Object.getPrototypeOf(v);
+  if (proto === null) return Object.assign(Object.create(null), v);
+  // plain objects, including cross-realm
+  if (proto === Object.prototype || Object.getPrototypeOf(proto) === null) return {
+    ...v
+  };
+  return v;
+}
+
+const EXPRESSION_ARGS = ['_', ...vega_util__WEBPACK_IMPORTED_MODULE_0__.ExpressionScopeNames];
 function expression(ctx, args, code) {
   // wrap code in return statement if expression does not terminate
   if (!code.endsWith(';')) {
     code = 'return(' + code + ');';
   }
-  const fn = Function(...args.concat(code));
+  // Shadow unbound scope names with var instead of trailing parameters because
+  // callers pass extra arguments such as pulse.
+  const unbound = EXPRESSION_ARGS.filter(name => !args.includes(name));
+  const body = unbound.length ? `var ${unbound.join(',')};${code}` : code;
+  const fn = Function(...args, body);
   return ctx && ctx.functions ? fn.bind(ctx.functions) : fn;
-}
-
-// generate code for comparing a single field
-function _compare(u, v, lt, gt) {
-  return `((u = ${u}) < (v = ${v}) || u == null) && v != null ? ${lt}
-  : (u > v || v == null) && u != null ? ${gt}
-  : ((v = v instanceof Date ? +v : v), (u = u instanceof Date ? +u : u)) !== u && v === v ? ${lt}
-  : v !== v && u === u ? ${gt} : `;
 }
 var expressionCodegen = {
   /**
@@ -144480,42 +145240,41 @@ var expressionCodegen = {
     } = encode;
     let code = 'var o=item,datum=o.datum,m=0,$;';
     for (const name in channels) {
+      if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(channels, name)) continue;
       const o = 'o[' + (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue)(name) + ']';
       code += `$=${channels[name].code};if(${o}!==$)${o}=$,m=1;`;
     }
     code += adjustSpatial(channels, marktype);
     code += 'return m;';
     return expression(ctx, ['item', '_'], code);
-  },
-  /**
-   * Optimized code generators for access and comparison.
-   */
-  codegen: {
-    get(path) {
-      const ref = `[${path.map(vega_util__WEBPACK_IMPORTED_MODULE_0__.stringValue).join('][')}]`;
-      const get = Function('_', `return _${ref};`);
-      get.path = ref;
-      return get;
-    },
-    comparator(fields, orders) {
-      let t;
-      const map = (f, i) => {
-        const o = orders[i];
-        let u, v;
-        if (f.path) {
-          u = `a${f.path}`;
-          v = `b${f.path}`;
-        } else {
-          (t = t || {})['f' + i] = f;
-          u = `this.f${i}(a)`;
-          v = `this.f${i}(b)`;
-        }
-        return _compare(u, v, -o, o);
-      };
-      const fn = Function('a', 'b', 'var u, v; return ' + fields.map(map).join('') + '0;');
-      return t ? fn.bind(t) : fn;
-    }
   }
+};
+
+// Parameter types that receive compiled accessor functions.
+const ACCESSOR_PARAM_TYPES = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.toSet)(['field', 'compare', 'expr']);
+
+// Scalar parameter types whose values transforms coerce from primitives or Dates.
+const SCALAR_PARAM_TYPES = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.toSet)(['number', 'string', 'enum', 'boolean', 'date']);
+
+// Mirrors vega-parser and vega-schema parameter types.
+// Runtime-only Definition.params keys (ignored by vega-parser and vega-schema):
+// - allowArray:  true on a scalar param accepts T or T[] (e.g. isocontour.scale).
+// - allowScalar: true on an array param accepts T[] or a single T (e.g. label.offset).
+// - altTypes:    additional TYPE_CHECKS keys accepted alongside type (e.g. countpattern.pattern).
+const TYPE_CHECKS = {
+  number: vega_util__WEBPACK_IMPORTED_MODULE_0__.isNumber,
+  string: vega_util__WEBPACK_IMPORTED_MODULE_0__.isString,
+  enum: vega_util__WEBPACK_IMPORTED_MODULE_0__.isString,
+  boolean: vega_util__WEBPACK_IMPORTED_MODULE_0__.isBoolean,
+  date: v => (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isNumber)(v) || (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(v) || (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isDate)(v),
+  regexp: vega_util__WEBPACK_IMPORTED_MODULE_0__.isRegExp,
+  array: vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray,
+  data: vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray,
+  // Types checked with falsy can only be compiled accessor functions or empty.
+  // Any value reaching this table is rejected.
+  field: vega_util__WEBPACK_IMPORTED_MODULE_0__.falsy,
+  compare: vega_util__WEBPACK_IMPORTED_MODULE_0__.falsy,
+  expr: vega_util__WEBPACK_IMPORTED_MODULE_0__.falsy
 };
 
 /**
@@ -144530,6 +145289,116 @@ function parseOperator(spec) {
   }
 }
 
+// Validates a single parameter value (scalar param or one element of an array param).
+function checkElement(v, pdef, label) {
+  if (v == null) return;
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(v)) {
+    if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isRegisteredScale)(v)) {
+      if (pdef && pdef.type !== 'projection') (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid parameter value: ' + label);
+      return;
+    }
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isAccessor)(v)) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid function parameter value: ' + label);
+    if (pdef && pdef.type && !pdef.expr && !ACCESSOR_PARAM_TYPES[pdef.type]) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid parameter value: ' + label);
+    }
+    return;
+  }
+  // Primitives and Dates do not have custom methods and are coerced by transforms
+  // (e.g. HTML number/select input bindings emitting strings, or time-scale domains).
+  if (pdef && SCALAR_PARAM_TYPES[pdef.type] && (typeof v !== 'object' || (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isDate)(v))) {
+    return;
+  }
+  const check = pdef && TYPE_CHECKS[pdef.type];
+  if (check && !check(v)) {
+    const alt = pdef.altTypes;
+    if (!alt || !alt.some(t => TYPE_CHECKS[t] && TYPE_CHECKS[t](v))) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid parameter value: ' + label);
+    }
+  }
+}
+
+// Validates an array-typed parameter (or an expression accessor when pdef.expr is set).
+function checkArray(v, pdef, label) {
+  if (v == null) return;
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(v)) return checkElement(v, pdef, label);
+  if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(v)) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid parameter value: ' + label);
+  for (let i = 0, n = v.length; i < n; ++i) checkElement(v[i], pdef, label);
+}
+
+// Validates a parameter documented to accept either a single value or an array of values.
+function checkElementOrArray(v, pdef, label) {
+  if (v == null) return;
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(v)) {
+    for (let i = 0, n = v.length; i < n; ++i) checkElement(v[i], pdef, label);
+  } else {
+    checkElement(v, pdef, label);
+  }
+}
+
+// Internal transforms (Scale, AxisTicks, LegendEntries, Mark, Params, Proxy, ...)
+// omit Definition because vega-parser and vega-schema use Definition as the
+// allowlist of public data/mark transforms. With pdef == null, checkElementOrArray
+// validates function branding while those transforms validate non-function shapes.
+function selectValidator(pdef) {
+  if (!pdef || (pdef.array ? pdef.allowScalar : pdef.allowArray)) return checkElementOrArray;
+  return pdef.array ? checkArray : checkElement;
+}
+
+// Run before op.parameters() to cover initial marshall.
+// Scans one-level arrays matching Operator.prototype.parameters.
+function guardTransformParameters(op, spec, params) {
+  const type = spec.type ? canonicalType(spec.type) : '';
+  if (!type || isOperator(type)) return;
+  const defParams = op.constructor && op.constructor.Definition && op.constructor.Definition.params,
+    entries = [];
+  for (const name in params) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(params, name)) continue;
+    // $ and % are vega-parser expression params. Mark.clip is gated in vega-scenegraph.
+    if (name === 'pulse' || name[0] === '$' || name[0] === '%' || type === 'mark' && name === 'clip' || type === 'proxy' && name === 'value') {
+      continue;
+    }
+    const val = params[name];
+    if (!(0,vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.isOperator)(val) && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(val)) continue;
+    const pdef = defParams ? defParams.find(p => p.name === name) : null,
+      label = type + '.' + name;
+    if ((0,vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.isOperator)(val)) {
+      entries.push({
+        op: val,
+        check: selectValidator(pdef),
+        pdef,
+        label
+      });
+    } else {
+      const check = pdef ? checkElement : checkElementOrArray;
+      for (let i = 0, n = val.length; i < n; ++i) {
+        if ((0,vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.isOperator)(val[i])) entries.push({
+          op: val[i],
+          check,
+          pdef,
+          label
+        });
+      }
+    }
+  }
+  if (!entries.length) return;
+  const base = op.marshall;
+  op.marshall = function (stamp) {
+    for (let i = 0, n = entries.length; i < n; ++i) {
+      const e = entries[i],
+        ref = e.op,
+        val = ref.value;
+      if (stamp == null || ref.stamp !== e.stamp || val !== e.value) {
+        e.check(val, e.pdef, e.label);
+        e.stamp = ref.stamp;
+        e.value = val;
+      }
+    }
+    const argval = base.call(this, stamp);
+    if (this._argops === null) entries.length = 0;
+    return argval;
+  };
+}
+
 /**
  * Parse and assign operator parameters.
  */
@@ -144538,7 +145407,9 @@ function parseOperatorParameters(spec) {
   if (spec.params) {
     const op = ctx.get(spec.id);
     if (!op) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid operator id: ' + spec.id);
-    ctx.dataflow.connect(op, op.parameters(ctx.parseParameters(spec.params), spec.react, spec.initonly));
+    const params = ctx.parseParameters(spec.params);
+    guardTransformParameters(op, spec, params);
+    ctx.dataflow.connect(op, op.parameters(params, spec.react, spec.initonly));
   }
 }
 
@@ -144549,6 +145420,7 @@ function parseParameters(spec, params) {
   params = params || {};
   const ctx = this;
   for (const key in spec) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(spec, key)) continue;
     const value = spec[key];
     params[key] = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(value) ? value.map(v => parseParameter(v, ctx, params)) : parseParameter(value, ctx, params);
   }
@@ -144566,11 +145438,14 @@ function parseParameter(spec, ctx, params) {
       return p.parse(spec, ctx, params);
     }
   }
-  return spec;
+  return cloneLiteral(spec);
 }
 
 /** Reference parsers. */
 var PARSERS = [{
+  key: '$value',
+  parse: getValue
+}, {
   key: '$ref',
   parse: getOperator
 }, {
@@ -144600,6 +145475,13 @@ var PARSERS = [{
 }];
 
 /**
+ * Unwrap an explicit literal value.
+ */
+function getValue(_) {
+  return cloneLiteral(_.$value);
+}
+
+/**
  * Resolve an operator reference.
  */
 function getOperator(_, ctx) {
@@ -144610,7 +145492,7 @@ function getOperator(_, ctx) {
  * Resolve an expression reference.
  */
 function getExpression(_, ctx, params) {
-  if (_.$params) {
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(_, '$params') && _.$params) {
     // parse expression parameters
     ctx.parseParameters(_.$params, params);
   }
@@ -144623,7 +145505,7 @@ function getExpression(_, ctx, params) {
  */
 function getKey(_, ctx) {
   const k = 'k:' + _.$key + '_' + !!_.$flat;
-  return ctx.fn[k] || (ctx.fn[k] = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.key)(_.$key, _.$flat, ctx.expr.codegen));
+  return ctx.fn[k] || (ctx.fn[k] = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.key)(_.$key, _.$flat));
 }
 
 /**
@@ -144632,7 +145514,7 @@ function getKey(_, ctx) {
 function getField(_, ctx) {
   if (!_.$field) return null;
   const k = 'f:' + _.$field + '_' + _.$name;
-  return ctx.fn[k] || (ctx.fn[k] = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.field)(_.$field, _.$name, ctx.expr.codegen));
+  return ctx.fn[k] || (ctx.fn[k] = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.field)(_.$field, _.$name));
 }
 
 /**
@@ -144642,8 +145524,8 @@ function getCompare(_, ctx) {
   // As of Vega 5.5.3, $tupleid sort is no longer used.
   // Keep here for now for backwards compatibility.
   const k = 'c:' + _.$compare + '_' + _.$order,
-    c = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.array)(_.$compare).map(_ => _ && _.$tupleid ? vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.tupleid : _);
-  return ctx.fn[k] || (ctx.fn[k] = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.compare)(c, _.$order, ctx.expr.codegen));
+    c = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.array)(_.$compare).map(_ => (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(_) && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(_, '$tupleid') && _.$tupleid ? vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.tupleid : _);
+  return ctx.fn[k] || (ctx.fn[k] = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.compare)(c, _.$order));
 }
 
 /**
@@ -144653,6 +145535,7 @@ function getEncode(_, ctx) {
   const spec = _.$encode,
     encode = {};
   for (const name in spec) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(spec, name)) continue;
     const enc = spec[name];
     encode[name] = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.accessor)(ctx.encodeExpression(enc.$expr), enc.$fields);
     encode[name].output = enc.$output;
@@ -144728,18 +145611,24 @@ function parseStream (spec) {
  */
 function parseUpdate (spec) {
   var ctx = this,
-    srcid = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(srcid = spec.source) ? srcid.$ref : srcid,
+    srcid = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(srcid = spec.source) && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(srcid, '$ref') ? srcid.$ref : srcid,
     source = ctx.get(srcid),
     target = null,
     update = spec.update,
     params = undefined;
   if (!source) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Source not defined: ' + spec.source);
-  target = spec.target && spec.target.$expr ? ctx.eventExpression(spec.target.$expr) : ctx.get(spec.target);
-  if (update && update.$expr) {
-    if (update.$params) {
-      params = ctx.parseParameters(update.$params);
+  target = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(spec.target) && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(spec.target, '$expr') && spec.target.$expr ? ctx.eventExpression(spec.target.$expr) : ctx.get(spec.target);
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(update)) {
+    if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(update, '$value')) {
+      update = cloneLiteral(update.$value);
+    } else if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(update, '$expr') && update.$expr) {
+      if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(update, '$params') && update.$params) {
+        params = ctx.parseParameters(update.$params);
+      }
+      update = ctx.handlerExpression(update.$expr);
+    } else {
+      update = cloneLiteral(update);
     }
-    update = ctx.handlerExpression(update.$expr);
   }
   ctx.update(spec, source, target, update, params);
 }
@@ -144799,6 +145688,7 @@ function context (df, transforms, functions, expr) {
   return new Context(df, transforms, functions, expr);
 }
 function Context(df, transforms, functions, expr) {
+  (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.registerBlockedInternal)(this);
   this.dataflow = df;
   this.transforms = transforms;
   this.events = df.events.bind(df);
@@ -144813,6 +145703,7 @@ function Context(df, transforms, functions, expr) {
   }
 }
 function Subcontext(ctx) {
+  (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.registerBlockedInternal)(this);
   this.dataflow = ctx.dataflow;
   this.transforms = ctx.transforms;
   this.events = ctx.events;
@@ -144855,9 +145746,9 @@ Context.prototype = Subcontext.prototype = {
       data = spec.value;
     ctx.set(spec.id, op);
     if (isCollect(spec.type) && data) {
-      if (data.$ingest) {
+      if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(data) && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(data, '$ingest') && data.$ingest) {
         df.ingest(op, data.$ingest, data.$format);
-      } else if (data.$request) {
+      } else if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(data) && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(data, '$request') && data.$request) {
         df.preload(op, data.$request, data.$format);
       } else {
         df.pulse(op, df.changeset().insert(data));
@@ -144866,7 +145757,7 @@ Context.prototype = Subcontext.prototype = {
     if (spec.root) {
       ctx.root = op;
     }
-    if (spec.parent) {
+    if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(spec.parent) && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(spec.parent, '$ref')) {
       let p = ctx.get(spec.parent.$ref);
       if (p) {
         df.connect(p, [op]);
@@ -144887,6 +145778,7 @@ Context.prototype = Subcontext.prototype = {
     }
     if (spec.data) {
       for (const name in spec.data) {
+        if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(spec.data, name)) continue;
         const data = ctx.data[name] || (ctx.data[name] = {});
         spec.data[name].forEach(role => data[role] = op);
       }
@@ -144942,7 +145834,7 @@ Context.prototype = Subcontext.prototype = {
 
 
 }),
-"./node_modules/.pnpm/vega-scale@8.1.4/node_modules/vega-scale/build/vega-scale.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-scale@8.1.7/node_modules/vega-scale/build/vega-scale.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -144977,14 +145869,14 @@ __webpack_require__.d(__webpack_exports__, {
   isInterpolating: function() { return isInterpolating; },
   isLogarithmic: function() { return isLogarithmic; },
   isQuantile: function() { return isQuantile; },
-  isRegisteredScale: function() { return isRegisteredScale; },
+  isRegisteredScale: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.isRegisteredScale; },
   isTemporal: function() { return isTemporal; },
   isValidScaleType: function() { return isValidScaleType; },
   labelFormat: function() { return labelFormat; },
   labelFraction: function() { return labelFraction; },
   labelValues: function() { return labelValues; },
   quantizeInterpolator: function() { return quantizeInterpolator; },
-  registerScale: function() { return registerScale; },
+  registerScale: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.registerScale; },
   scale: function() { return scale; },
   scaleCopy: function() { return scaleCopy; },
   scaleFraction: function() { return scaleFraction; },
@@ -144995,12 +145887,12 @@ __webpack_require__.d(__webpack_exports__, {
   tickValues: function() { return tickValues; },
   validTicks: function() { return validTicks; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
 /* harmony import */var d3_scale__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! d3-scale */ "./node_modules/.pnpm/d3-scale@4.0.3/node_modules/d3-scale/dist/d3-scale.mjs");
 /* harmony import */var d3_interpolate__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! d3-interpolate */ "./node_modules/.pnpm/d3-interpolate@3.0.2/node_modules/d3-interpolate/dist/d3-interpolate.mjs");
 /* harmony import */var d3_scale_chromatic__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! d3-scale-chromatic */ "./node_modules/.pnpm/d3-scale-chromatic@3.1.1/node_modules/d3-scale-chromatic/dist/d3-scale-chromatic.mjs");
-/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.2/node_modules/vega-time/build/vega-time.js");
+/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.5/node_modules/vega-time/build/vega-time.js");
 
 
 
@@ -145009,6 +145901,13 @@ __webpack_require__.d(__webpack_exports__, {
 
 
 
+
+
+var name = "vega-scale";
+var version = "8.1.7";
+var pkg = {
+	name: name,
+	version: version};
 
 function bandSpace (count, paddingInner, paddingOuter) {
   const space = count - paddingInner + paddingOuter * 2;
@@ -145280,18 +146179,6 @@ function scaleBinOrdinal() {
 
 /** Private scale registry: should not be exported */
 const scales = new Map();
-const VEGA_SCALE = Symbol('vega_scale');
-function registerScale(scale) {
-  scale[VEGA_SCALE] = true;
-  return scale;
-}
-
-/**
- * Return true if object was created by a constructor from the vega-scale `scale` function.
- */
-function isRegisteredScale(scale) {
-  return scale && scale[VEGA_SCALE] === true;
-}
 
 /**
  * Augment scales with their type and needed inverse methods.
@@ -145303,7 +146190,7 @@ function create(type, constructor, metadata) {
       s.invertRange = s.invert ? invertRange(s) : s.invertExtent ? invertRangeExtent(s) : undefined;
     }
     s.type = type;
-    return registerScale(s);
+    return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.registerScale)(s);
   };
   ctr.metadata = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.toSet)((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.array)(metadata));
   return ctr;
@@ -145575,6 +146462,14 @@ function tickCount(scale, count, minStep) {
     }
   }
   if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(count)) {
+    if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(count)) {
+      if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isAccessor)(count)) (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid tick count specifier.');
+      return undefined;
+    }
+    const nullInterval = count.interval == null && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(count, 'interval');
+    if (!nullInterval && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(count.interval) || count.step != null && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isNumber)(count.step)) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Invalid tick count specifier.');
+    }
     step = count.step;
     count = count.interval;
   }
@@ -145789,12 +146684,14 @@ function domainCaption(locale, scale, opt) {
   }
 }
 
+(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.registerPackageInstance)(pkg.name, pkg.version);
+
 
 //# sourceMappingURL=vega-scale.js.map
 
 
 }),
-"./node_modules/.pnpm/vega-scenegraph@5.3.2/node_modules/vega-scenegraph/build/vega-scenegraph.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-scenegraph@5.3.5/node_modules/vega-scenegraph/build/vega-scenegraph.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -145832,6 +146729,7 @@ __webpack_require__.d(__webpack_exports__, {
   intersectPath: function() { return intersectPath; },
   intersectPoint: function() { return intersectPoint; },
   intersectRule: function() { return intersectRule; },
+  isClipFunction: function() { return isClipFunction; },
   lineHeight: function() { return lineHeight; },
   markup: function() { return markup; },
   multiLineOffset: function() { return multiLineOffset; },
@@ -145844,6 +146742,7 @@ __webpack_require__.d(__webpack_exports__, {
   pathSymbols: function() { return symbols; },
   pathTrail: function() { return vg_trail; },
   point: function() { return point; },
+  registerClip: function() { return registerClip; },
   renderModule: function() { return renderModule; },
   resetSVGDefIds: function() { return resetSVGDefIds; },
   sceneEqual: function() { return sceneEqual; },
@@ -145856,12 +146755,12 @@ __webpack_require__.d(__webpack_exports__, {
   setHybridRendererOptions: function() { return setHybridRendererOptions; },
   textMetrics: function() { return textMetrics; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_shape__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! d3-shape */ "./node_modules/.pnpm/d3-shape@3.2.1/node_modules/d3-shape/dist/d3-shape.mjs");
 /* harmony import */var d3_path__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! d3-path */ "./node_modules/.pnpm/d3-path@3.1.1/node_modules/d3-path/dist/d3-path.mjs");
-/* harmony import */var vega_canvas__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-canvas */ "./node_modules/.pnpm/vega-canvas@2.0.0/node_modules/vega-canvas/build/vega-canvas.browser.js");
-/* harmony import */var vega_loader__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-loader */ "./node_modules/.pnpm/vega-loader@5.1.4/node_modules/vega-loader/build/vega-loader.browser.js");
-/* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.4/node_modules/vega-scale/build/vega-scale.js");
+/* harmony import */var vega_canvas__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-canvas */ "./node_modules/.pnpm/vega-canvas@2.0.2/node_modules/vega-canvas/build/vega-canvas.browser.js");
+/* harmony import */var vega_loader__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-loader */ "./node_modules/.pnpm/vega-loader@5.1.7/node_modules/vega-loader/build/vega-loader.browser.js");
+/* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.7/node_modules/vega-scale/build/vega-scale.js");
 
 
 
@@ -145869,6 +146768,12 @@ __webpack_require__.d(__webpack_exports__, {
 
 
 
+
+var name = "vega-scenegraph";
+var version = "5.3.5";
+var pkg = {
+	name: name,
+	version: version};
 
 let gradient_id = 0;
 function resetSVGGradientId() {
@@ -145884,7 +146789,7 @@ function gradientRef(g, defs, base) {
     prefix = type === 'radial' ? patternPrefix : '';
 
   // check id, assign default values as needed
-  if (!id) {
+  if (!id || !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(id)) {
     id = g.id = 'gradient_' + gradient_id++;
     if (type === 'radial') {
       g.x1 = get(g.x1, 0.5);
@@ -146029,7 +146934,7 @@ const spacePattern = /^((\s+,?\s*)|(,\s*))/;
 const flagPattern = /^[01]/;
 function parse(path) {
   const commands = [];
-  const matches = path.match(commandPattern) || [];
+  const matches = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(path) && path.match(commandPattern) || [];
   matches.forEach(str => {
     let cmd = str[0];
     const type = cmd.toLowerCase();
@@ -146179,6 +147084,8 @@ function bezier(params) {
 }
 
 const temp = ['l', 0, 0, 0, 0, 0, 0, 0];
+const SMOOTH_CUBIC_KINDS = /[CcSs]/;
+const SMOOTH_QUADRATIC_KINDS = /[QqTt]/;
 function scale$1(current, sX, sY) {
   const c = temp[0] = current[0];
   if (c === 'a' || c === 'A') {
@@ -146214,14 +147121,28 @@ function pathRender (context, path, l, t, sX, sY) {
     // current control point y
     tempX,
     tempY,
-    tempControlX,
-    tempControlY,
     anchorX = 0,
     anchorY = 0;
   if (l == null) l = 0;
   if (t == null) t = 0;
   if (sX == null) sX = 1;
   if (sY == null) sY = sX;
+
+  /**
+   * The first control point of a smooth curve (S, s, T, t) is the reflection
+   * of the last control point, if the previous command was a curve of the
+   * same kind (matched by `kind`), and the current point otherwise.
+   * @param {RegExp} kind - regex matching the previous commands of the same curve type
+   */
+  function reflectControl(kind) {
+    if (previous && kind.test(previous[0])) {
+      controlX = 2 * x - controlX;
+      controlY = 2 * y - controlY;
+    } else {
+      controlX = x;
+      controlY = y;
+    }
+  }
   if (context.beginPath) context.beginPath();
   for (var i = 0, len = path.length; i < len; ++i) {
     current = path[i];
@@ -146311,8 +147232,7 @@ function pathRender (context, path, l, t, sX, sY) {
         tempX = x + current[3];
         tempY = y + current[4];
         // calculate reflection of previous control points
-        controlX = 2 * x - controlX;
-        controlY = 2 * y - controlY;
+        reflectControl(SMOOTH_CUBIC_KINDS);
         context.bezierCurveTo(controlX + l, controlY + t, x + current[1] + l, y + current[2] + t, tempX + l, tempY + t);
 
         // set control point to 2nd one of this command
@@ -146329,8 +147249,7 @@ function pathRender (context, path, l, t, sX, sY) {
         tempX = current[3];
         tempY = current[4];
         // calculate reflection of previous control points
-        controlX = 2 * x - controlX;
-        controlY = 2 * y - controlY;
+        reflectControl(SMOOTH_CUBIC_KINDS);
         context.bezierCurveTo(controlX + l, controlY + t, current[1] + l, current[2] + t, tempX + l, tempY + t);
         x = tempX;
         y = tempY;
@@ -146368,35 +147287,19 @@ function pathRender (context, path, l, t, sX, sY) {
         // transform to absolute x,y
         tempX = x + current[1];
         tempY = y + current[2];
-        if (previous[0].match(/[QqTt]/) === null) {
-          // If there is no previous command or if the previous command was not a Q, q, T or t,
-          // assume the control point is coincident with the current point
-          controlX = x;
-          controlY = y;
-        } else if (previous[0] === 't') {
-          // calculate reflection of previous control points for t
-          controlX = 2 * x - tempControlX;
-          controlY = 2 * y - tempControlY;
-        } else if (previous[0] === 'q') {
-          // calculate reflection of previous control points for q
-          controlX = 2 * x - controlX;
-          controlY = 2 * y - controlY;
-        }
-        tempControlX = controlX;
-        tempControlY = controlY;
+
+        // calculate reflection of previous control points
+        reflectControl(SMOOTH_QUADRATIC_KINDS);
         context.quadraticCurveTo(controlX + l, controlY + t, tempX + l, tempY + t);
         x = tempX;
         y = tempY;
-        controlX = x + current[1];
-        controlY = y + current[2];
         break;
       case 'T':
         tempX = current[1];
         tempY = current[2];
 
         // calculate reflection of previous control points
-        controlX = 2 * x - controlX;
-        controlY = 2 * y - controlY;
+        reflectControl(SMOOTH_QUADRATIC_KINDS);
         context.quadraticCurveTo(controlX + l, controlY + t, tempX + l, tempY + t);
         x = tempX;
         y = tempY;
@@ -146569,9 +147472,9 @@ const builtins = {
   }
 };
 function symbols(_) {
-  return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(builtins, _) ? builtins[_] : customSymbol(_);
+  return !_ || !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(_) ? builtins.circle : (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(builtins, _) ? builtins[_] : customSymbol(_);
 }
-var custom = {};
+var custom = Object.create(null);
 function customSymbol(path) {
   if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(custom, path)) {
     const parsed = parse(path);
@@ -146857,7 +147760,8 @@ function rectangle(context, item, x, y) {
   return rectShape.context(context)(item, x, y);
 }
 function shape$1(context, item) {
-  return (item.mark.shape || item.shape).context(context)(item);
+  const s = item.mark.shape || item.shape;
+  return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(s) && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(s.context) ? s.context(context)(item) : null;
 }
 function symbol$1(context, item) {
   return symbolShape.context(context)(item);
@@ -146866,18 +147770,33 @@ function trail$1(context, items) {
   return trailShape.context(context)(items);
 }
 
+const clipFunctions = new WeakSet();
+function registerClip(fn) {
+  if (typeof fn === 'function') clipFunctions.add(fn);
+  return fn;
+}
+function isClipFunction(fn) {
+  return typeof fn === 'function' && clipFunctions.has(fn);
+}
+
 var clip_id = 1;
+var clipIds = new WeakMap();
 function resetSVGClipId() {
   clip_id = 1;
+  clipIds = new WeakMap();
 }
 function clip$1 (renderer, item, size) {
   var clip = item.clip,
     defs = renderer._defs,
-    id = item.clip_id || (item.clip_id = 'clip' + clip_id++),
-    c = defs.clipping[id] || (defs.clipping[id] = {
-      id: id
-    });
-  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(clip)) {
+    id = clipIds.get(item);
+  if (!id) {
+    id = 'clip' + clip_id++;
+    clipIds.set(item, id);
+  }
+  var c = defs.clipping[id] || (defs.clipping[id] = {
+    id: id
+  });
+  if (isClipFunction(clip)) {
     c.path = clip(null);
   } else if (hasCornerRadius(size)) {
     c.path = rectangle(null, size, 0, 0);
@@ -147012,9 +147931,11 @@ Bounds.prototype = {
   }
 };
 
+const SCENEGRAPH_ITEM = Symbol.for('vega_scenegraph_item');
 function Item(mark) {
   this.mark = mark;
   this.bounds = this.bounds || new Bounds();
+  this[SCENEGRAPH_ITEM] = true;
 }
 
 function GroupItem(mark) {
@@ -147033,6 +147954,7 @@ class ResourceLoader {
   }
   sanitizeURL(uri) {
     const loader = this;
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(uri)) return Promise.resolve(null);
     increment(loader);
     return loader._loader.sanitize(uri, {
       context: 'href'
@@ -147047,6 +147969,14 @@ class ResourceLoader {
   loadImage(uri) {
     const loader = this,
       Image = (0,vega_canvas__WEBPACK_IMPORTED_MODULE_2__.image)();
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(uri)) {
+      return Promise.resolve({
+        complete: false,
+        width: 0,
+        height: 0,
+        src: ''
+      });
+    }
     increment(loader);
     return loader._loader.sanitize(uri, {
       context: 'image'
@@ -147691,7 +148621,7 @@ var area = markMultiItemPath('area', area$1, pickArea);
 function clip (context, scene) {
   var clip = scene.clip;
   context.save();
-  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(clip)) {
+  if (isClipFunction(clip)) {
     context.beginPath();
     clip(context);
     context.clip();
@@ -147879,6 +148809,16 @@ var metadata = {
   'version': '1.1'
 };
 
+let NodeCanvas;
+function isCanvas(img) {
+  if (typeof HTMLCanvasElement !== 'undefined' && img instanceof HTMLCanvasElement && img.toDataURL === HTMLCanvasElement.prototype.toDataURL) {
+    return true;
+  }
+  if (NodeCanvas === undefined && typeof document === 'undefined') {
+    NodeCanvas = (0,vega_canvas__WEBPACK_IMPORTED_MODULE_2__.canvas)(1, 1)?.constructor || null;
+  }
+  return !!(NodeCanvas && img instanceof NodeCanvas && img.toDataURL === NodeCanvas.prototype.toDataURL);
+}
 function getImage(item, renderer) {
   var image = item.image;
   if (!image || item.url && item.url !== image.url) {
@@ -147892,13 +148832,20 @@ function getImage(item, renderer) {
       item.image.url = item.url;
     });
   }
-  return image;
+  return (0,vega_canvas__WEBPACK_IMPORTED_MODULE_2__.resolveCanvas)(image) || image;
 }
+const dimension = value => (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isNumber)(value) ? value : 0;
 function imageWidth(item, image) {
-  return item.width != null ? item.width : !image || !image.width ? 0 : item.aspect !== false && item.height ? item.height * image.width / image.height : image.width;
+  if (item.width != null) return item.width;
+  const width = image ? dimension(image.width) : 0,
+    height = image ? dimension(image.height) : 0;
+  return !width ? 0 : item.aspect !== false && item.height && height ? item.height * width / height : width;
 }
 function imageHeight(item, image) {
-  return item.height != null ? item.height : !image || !image.height ? 0 : item.aspect !== false && item.width ? item.width * image.height / image.width : image.height;
+  if (item.height != null) return item.height;
+  const width = image ? dimension(image.width) : 0,
+    height = image ? dimension(image.height) : 0;
+  return !height ? 0 : item.aspect !== false && item.width && width ? item.width * height / width : height;
 }
 function imageXOffset(align, w) {
   return align === 'center' ? w / 2 : align === 'right' ? w : 0;
@@ -147912,7 +148859,7 @@ function attr$4(emit, item, renderer) {
     h = imageHeight(item, img),
     x = (item.x || 0) - imageXOffset(item.align, w),
     y = (item.y || 0) - imageYOffset(item.baseline, h),
-    i = !img.src && img.toDataURL ? img.toDataURL() : img.src || '';
+    i = !img.src && isCanvas(img) ? img.toDataURL() : (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(img.src) ? img.src : '';
   emit('href', i, metadata['xmlns:xlink'], 'xlink:href');
   emit('transform', translate(x, y));
   emit('width', w);
@@ -147920,7 +148867,7 @@ function attr$4(emit, item, renderer) {
   emit('preserveAspectRatio', item.aspect === false ? 'none' : 'xMidYMid');
 }
 function bound$5(bounds, item) {
-  const img = item.image,
+  const img = (0,vega_canvas__WEBPACK_IMPORTED_MODULE_2__.resolveCanvas)(item.image) || item.image,
     w = imageWidth(item, img),
     h = imageHeight(item, img),
     x = (item.x || 0) - imageXOffset(item.align, w),
@@ -147942,8 +148889,10 @@ function draw$3(context, scene, bounds) {
       ar0,
       ar1,
       t;
-    if (item.aspect !== false) {
-      ar0 = img.width / img.height;
+    const imgWidth = dimension(img.width),
+      imgHeight = dimension(img.height);
+    if (item.aspect !== false && imgWidth && imgHeight) {
+      ar0 = imgWidth / imgHeight;
       ar1 = item.width / item.height;
       if (ar0 === ar0 && ar1 === ar1 && ar0 !== ar1) {
         if (ar1 < ar0) {
@@ -147957,8 +148906,8 @@ function draw$3(context, scene, bounds) {
         }
       }
     }
-    const isValidImage = img.complete && (img.naturalWidth || img.width);
-    if (isValidImage || img.toDataURL) {
+    const isValidImage = img.complete === true && (dimension(img.naturalWidth) || imgWidth);
+    if (isValidImage || isCanvas(img)) {
       blend(context, item);
       context.globalAlpha = (opacity = item.opacity) != null ? opacity : 1;
       context.imageSmoothingEnabled = item.smooth !== false;
@@ -148175,15 +149124,40 @@ function lineHeight(item) {
 function lineArray(_) {
   return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(_) ? _.length > 1 ? _ : _[0] : _;
 }
+const regexpSource = Object.getOwnPropertyDescriptor(RegExp.prototype, 'source').get;
+
+// verify RegExp internal slot and clone to ignore own properties
+function toRegExp(v) {
+  if (!v || typeof v !== 'object' || v === RegExp.prototype) return null;
+  try {
+    regexpSource.call(v);
+    return new RegExp(v);
+  } catch {
+    return null;
+  }
+}
 function textLines(item) {
-  return lineArray(item.lineBreak && item.text && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(item.text) ? item.text.split(item.lineBreak) : item.text);
+  const text = item.text,
+    lb = item.lineBreak;
+  if (text && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(text) && lb) {
+    const sep = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(lb) ? lb : toRegExp(lb);
+    if (sep) return lineArray(text.split(sep));
+  }
+  return lineArray(text);
 }
 function multiLineOffset(item) {
   const tl = textLines(item);
   return ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(tl) ? tl.length - 1 : 0) * lineHeight(item);
 }
+function dateString(value) {
+  try {
+    return Date.prototype.toString.call(value).trim();
+  } catch {
+    return '';
+  }
+}
 function textValue(item, line) {
-  const text = line == null ? '' : (line + '').trim();
+  const text = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(line) ? line.trim() : (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isNumber)(line) || (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isBoolean)(line) ? (line + '').trim() : (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isDate)(line) ? dateString(line) : '';
   return item.limit > 0 && text.length ? truncate(item, text) : text;
 }
 function widthGetter(item) {
@@ -148204,7 +149178,7 @@ function truncate(item, text) {
   var limit = +item.limit,
     width = widthGetter(item);
   if (width(text) < limit) return text;
-  var ellipsis = item.ellipsis || '\u2026',
+  var ellipsis = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(item.ellipsis) && item.ellipsis || '\u2026',
     rtl = item.dir === 'rtl',
     lo = 0,
     hi = text.length,
@@ -148225,11 +149199,14 @@ function truncate(item, text) {
   }
 }
 function fontFamily(item, quote) {
-  var font = item.font;
-  return (quote && font ? String(font).replace(/"/g, '\'') : font) || 'sans-serif';
+  var font = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(item.font) ? item.font : null;
+  return (quote && font ? font.replace(/"/g, '\'') : font) || 'sans-serif';
 }
 function font(item, quote) {
-  return '' + (item.fontStyle ? item.fontStyle + ' ' : '') + (item.fontVariant ? item.fontVariant + ' ' : '') + (item.fontWeight ? item.fontWeight + ' ' : '') + fontSize(item) + 'px ' + fontFamily(item, quote);
+  const style = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(item.fontStyle) && item.fontStyle,
+    variant = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(item.fontVariant) && item.fontVariant,
+    weight = ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(item.fontWeight) || (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isNumber)(item.fontWeight)) && item.fontWeight;
+  return '' + (style ? style + ' ' : '') + (variant ? variant + ' ' : '') + (weight ? weight + ' ' : '') + fontSize(item) + 'px ' + fontFamily(item, quote);
 }
 function offset(item) {
   // perform our own font baseline calculation
@@ -148268,7 +149245,7 @@ function attr(emit, item) {
     y = p.y1,
     a = item.angle || 0,
     t;
-  emit('text-anchor', textAlign[item.align] || 'start');
+  emit('text-anchor', (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(textAlign, item.align) ? textAlign[item.align] : 'start');
   if (a) {
     t = translate(x, y) + ' ' + rotate(a);
     if (dx || dy) t += ' ' + translate(dx, dy);
@@ -148519,7 +149496,9 @@ class Scenegraph {
         name: 'root',
         role: 'frame'
       });
-      this.root.items = [new GroupItem(this.root)];
+      const item = {};
+      GroupItem.call(item, this.root);
+      this.root.items = [item];
     }
   }
   toJSON(indent) {
@@ -148533,27 +149512,29 @@ class Scenegraph {
     return mark;
   }
 }
-function createMark(def, group) {
-  const mark = {
-    bounds: new Bounds(),
-    clip: !!def.clip,
-    group: group,
-    interactive: def.interactive === false ? false : true,
-    items: [],
-    marktype: def.marktype,
-    name: def.name || undefined,
-    role: def.role || undefined,
-    zindex: def.zindex || 0
-  };
+class SceneMark {
+  constructor(def, group) {
+    this.bounds = new Bounds();
+    this.clip = !!def.clip;
+    this.group = group;
+    this.interactive = def.interactive === false ? false : true;
+    this.items = [];
+    this.marktype = def.marktype;
+    this.name = def.name || undefined;
+    this.role = def.role || undefined;
+    this.zindex = def.zindex || 0;
 
-  // add accessibility properties if defined
-  if (def.aria != null) {
-    mark.aria = def.aria;
+    // add accessibility properties if defined
+    if (def.aria != null) {
+      this.aria = def.aria;
+    }
+    if (def.description) {
+      this.description = def.description;
+    }
   }
-  if (def.description) {
-    mark.description = def.description;
-  }
-  return mark;
+}
+function createMark(def, group) {
+  return new SceneMark(def, group);
 }
 
 // create a new DOM element
@@ -148658,7 +149639,7 @@ class Handler {
    */
   constructor(customLoader, customTooltip) {
     this._active = null;
-    this._handlers = {};
+    this._handlers = Object.create(null);
     this._loader = customLoader || (0,vega_loader__WEBPACK_IMPORTED_MODULE_3__.loader)();
     this._tooltip = customTooltip || defaultTooltip;
   }
@@ -148781,12 +149762,15 @@ class Handler {
    * @param {string} href - The URL to navigate to.
    */
   handleHref(event, item, href) {
+    if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(href)) return;
     this._loader.sanitize(href, {
       context: 'href'
     }).then(opt => {
       const e = new MouseEvent(event.type, event),
         a = domCreate(null, 'a');
-      for (const name in opt) a.setAttribute(name, opt[name]);
+      for (const name in opt) {
+        if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(opt, name)) a.setAttribute(name, opt[name]);
+      }
       a.dispatchEvent(e);
     }).catch(() => {});
   }
@@ -149245,7 +150229,7 @@ function resize (canvas, width, height, origin, scaleFactor, opt) {
   canvas.width = width * ratio;
   canvas.height = height * ratio;
   for (const key in opt) {
-    context[key] = opt[key];
+    if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(opt, key)) context[key] = opt[key];
   }
   if (inDOM) {
     canvas.style.width = width + 'px';
@@ -149449,7 +150433,8 @@ const ARIA_HIDDEN = 'aria-hidden';
 const ARIA_LABEL = 'aria-label';
 const ARIA_ROLE = 'role';
 const ARIA_ROLEDESCRIPTION = 'aria-roledescription';
-const GRAPHICS_OBJECT = 'graphics-object';
+// WAI-ARIA Graphics 1.0 recommends group as a fallback for older clients.
+const GRAPHICS_OBJECT = 'graphics-object group';
 const GRAPHICS_SYMBOL = 'graphics-symbol';
 const bundle = (role, roledesc, label) => ({
   [ARIA_ROLE]: role,
@@ -149459,10 +150444,10 @@ const bundle = (role, roledesc, label) => ({
 
 // these roles are covered by related roles
 // we can ignore them, no need to generate attributes
-const AriaIgnore = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.toSet)(['axis-domain', 'axis-grid', 'axis-label', 'axis-tick', 'axis-title', 'legend-band', 'legend-entry', 'legend-gradient', 'legend-label', 'legend-title', 'legend-symbol', 'title']);
+const AriaIgnore = new Set(['axis-domain', 'axis-grid', 'axis-label', 'axis-tick', 'axis-title', 'legend-band', 'legend-entry', 'legend-gradient', 'legend-label', 'legend-title', 'legend-symbol', 'title']);
 
 // aria attribute generators for guide roles
-const AriaGuides = {
+const AriaGuides = Object.assign(Object.create(null), {
   'axis': {
     desc: 'axis',
     caption: axisCaption
@@ -149479,14 +150464,14 @@ const AriaGuides = {
     desc: 'subtitle',
     caption: item => `Subtitle text '${titleCaption(item)}'`
   }
-};
+});
 
 // aria properties generated for mark item encoding channels
-const AriaEncode = {
+const AriaEncode = Object.assign(Object.create(null), {
   ariaRole: ARIA_ROLE,
   ariaRoleDescription: ARIA_ROLEDESCRIPTION,
   description: ARIA_LABEL
-};
+});
 function ariaItemAttributes(emit, item) {
   const hide = item.aria === false;
   emit(ARIA_HIDDEN, hide || undefined);
@@ -149504,7 +150489,7 @@ function ariaItemAttributes(emit, item) {
 function ariaMarkAttributes(mark) {
   return mark.aria === false ? {
     [ARIA_HIDDEN]: true
-  } : AriaIgnore[mark.role] ? null : AriaGuides[mark.role] ? ariaGuide(mark, AriaGuides[mark.role]) : ariaMark(mark);
+  } : AriaIgnore.has(mark.role) ? null : AriaGuides[mark.role] ? ariaGuide(mark, AriaGuides[mark.role]) : ariaMark(mark);
 }
 function ariaMark(mark) {
   const type = mark.marktype;
@@ -149560,7 +150545,28 @@ function capitalize(s) {
   return s.length ? s[0].toUpperCase() + s.slice(1) : s;
 }
 
-const innerText = val => (val + '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+function isPrimitive(val) {
+  const t = typeof val;
+  return t === 'string' || t === 'number' || t === 'boolean';
+}
+function svgValue(val) {
+  if (isPrimitive(val)) return val + '';
+  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(val)) return val.every(isPrimitive) ? val.join(',') : null;
+  if (!val || typeof val !== 'object') return null;
+  for (const k of Reflect.ownKeys(val)) {
+    if (typeof k === 'symbol') return null;
+    const d = Object.getOwnPropertyDescriptor(val, k);
+    if (!('value' in d) || !isPrimitive(d.value)) return null;
+  }
+  if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(val.toString) || val.toString === Object.prototype.toString) return null;
+  try {
+    const str = val.toString();
+    return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(str) ? str : null;
+  } catch {
+    return null;
+  }
+}
+const innerText = val => val.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const attrText = val => innerText(val).replace(/"/g, '&quot;').replace(/\t/g, '&#x9;').replace(/\n/g, '&#xA;').replace(/\r/g, '&#xD;');
 function markup() {
   let buf = '',
@@ -149576,7 +150582,8 @@ function markup() {
       stack.push(tag);
     },
     attr = (name, value) => {
-      if (value != null) outer += ` ${name}="${attrText(value)}"`;
+      const str = svgValue(value);
+      if (str !== null) outer += ` ${name}="${attrText(str)}"`;
       return m;
     },
     m = {
@@ -149584,7 +150591,9 @@ function markup() {
         push(tag);
         outer = '<' + tag;
         for (const set of attrs) {
-          for (const key in set) attr(key, set[key]);
+          for (const key in set) {
+            if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(set, key)) attr(key, set[key]);
+          }
         }
         return m;
       },
@@ -149599,7 +150608,7 @@ function markup() {
         return m;
       },
       attr,
-      text: t => (inner += innerText(t), m),
+      text: t => (inner += innerText(svgValue(t) ?? ''), m),
       toString: () => buf
     };
   return m;
@@ -149624,7 +150633,7 @@ function _serialize(m, node) {
   return m.close();
 }
 
-const stylesAttr = {
+const stylesAttr = Object.assign(Object.create(null), {
   fill: 'fill',
   fillOpacity: 'fill-opacity',
   stroke: 'stroke',
@@ -149636,10 +150645,10 @@ const stylesAttr = {
   strokeDashOffset: 'stroke-dashoffset',
   strokeMiterLimit: 'stroke-miterlimit',
   opacity: 'opacity'
-};
-const stylesCss = {
+});
+const stylesCss = Object.assign(Object.create(null), {
   blend: 'mix-blend-mode'
-};
+});
 
 // ensure miter limit default is consistent with canvas (#2498);
 // both renderers use the SVG default limit of 4
@@ -149705,7 +150714,7 @@ class SVGRenderer extends Renderer {
    */
   background(bgcolor) {
     if (arguments.length && this._svg) {
-      this._svg.style.setProperty('background-color', bgcolor);
+      this._svg.style.setProperty('background-color', svgValue(bgcolor) ?? '');
     }
     return super.background(...arguments);
   }
@@ -149893,8 +150902,7 @@ class SVGRenderer extends Renderer {
     parent.setAttribute('class', cssClass(scene));
 
     // apply aria attributes to parent container element
-    const aria = ariaMarkAttributes(scene);
-    for (const key in aria) setAttribute(parent, key, aria[key]);
+    setAttributes(parent, ariaMarkAttributes(scene));
     if (!isGroup) {
       setAttribute(parent, 'pointer-events', events);
     }
@@ -149958,14 +150966,10 @@ class SVGRenderer extends Renderer {
       let value = prop === 'font' ? fontFamily(item) : item[prop];
       if (value === values[prop]) continue;
       const name = stylesAttr[prop];
-      if (value == null) {
-        el.removeAttribute(name);
-      } else {
-        if (isGradient(value)) {
-          value = gradientRef(value, this._defs.gradient, href());
-        }
-        el.setAttribute(name, value + '');
+      if (isGradient(value)) {
+        value = gradientRef(value, this._defs.gradient, href());
       }
+      setAttribute(el, name, value);
       values[prop] = value;
     }
     for (const prop in stylesCss) {
@@ -150003,8 +151007,8 @@ class SVGRenderer extends Renderer {
    */
   _clearDefs() {
     const def = this._defs;
-    def.gradient = {};
-    def.clipping = {};
+    def.gradient = Object.create(null);
+    def.clipping = Object.create(null);
   }
 }
 
@@ -150119,9 +151123,9 @@ function bind(item, el, sibling, tag, svg) {
     item._svg = node;
     if (item.mark) {
       node.__data__ = item;
-      node.__values__ = {
+      node.__values__ = Object.assign(Object.create(null), {
         fill: 'default'
-      };
+      });
 
       // if group, create background, content, and foreground elements
       if (tag === 'g') {
@@ -150134,9 +151138,9 @@ function bind(item, el, sibling, tag, svg) {
         const fg = domCreate(doc, 'path', svgns);
         node.appendChild(fg);
         fg.__data__ = item;
-        fg.__values__ = {
+        fg.__values__ = Object.assign(Object.create(null), {
           fill: 'default'
-        };
+        });
       }
     }
   }
@@ -150260,32 +151264,37 @@ function emit(name, value, ns) {
 }
 function setStyle(el, name, value) {
   if (value !== values[name]) {
-    if (value == null) {
+    const str = svgValue(value);
+    if (str === null) {
       el.style.removeProperty(name);
     } else {
-      el.style.setProperty(name, value + '');
+      el.style.setProperty(name, str);
     }
     values[name] = value;
   }
 }
 function setAttributes(el, attrs) {
   for (const key in attrs) {
-    setAttribute(el, key, attrs[key]);
+    if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.hasOwnProperty)(attrs, key)) {
+      setAttribute(el, key, attrs[key]);
+    }
   }
 }
 function setAttribute(el, name, value) {
-  if (value != null) {
+  const str = svgValue(value);
+  if (str !== null) {
     // if value is provided, update DOM attribute
-    el.setAttribute(name, value);
+    el.setAttribute(name, str);
   } else {
     // else remove DOM attribute
     el.removeAttribute(name);
   }
 }
 function setAttributeNS(el, name, value, ns) {
-  if (value != null) {
+  const str = svgValue(value);
+  if (str !== null) {
     // if value is provided, update DOM attribute
-    el.setAttributeNS(ns, name, value);
+    el.setAttributeNS(ns, name, str);
   } else {
     // else remove DOM attribute
     el.removeAttributeNS(ns, name);
@@ -150301,8 +151310,8 @@ class SVGStringRenderer extends Renderer {
     super(loader);
     this._text = null;
     this._defs = {
-      gradient: {},
-      clipping: {}
+      gradient: Object.create(null),
+      clipping: Object.create(null)
     };
   }
 
@@ -150322,12 +151331,12 @@ class SVGStringRenderer extends Renderer {
     const m = markup();
 
     // svg tag
-    m.open('svg', (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.extend)({}, metadata, {
+    m.open('svg', metadata, {
       class: 'marks',
       width: this._width * this._scale,
       height: this._height * this._scale,
       viewBox: `0 0 ${this._width} ${this._height}`
-    }));
+    });
 
     // background, if defined
     const bg = this._bgcolor;
@@ -150434,15 +151443,17 @@ class SVGStringRenderer extends Renderer {
   href(item) {
     const href = item.href;
     let attr;
-    if (href) {
-      if (attr = this._hrefs && this._hrefs[href]) {
+    if (href && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(href)) {
+      const hrefs = this._hrefs || (this._hrefs = Object.create(null));
+      if (attr = hrefs[href]) {
         return attr;
       } else {
         this.sanitizeURL(href).then(attr => {
+          if (!attr) return;
           // rewrite to use xlink namespace
           attr['xlink:href'] = attr.href;
           attr.href = null;
-          (this._hrefs || (this._hrefs = {}))[href] = attr;
+          hrefs[href] = attr;
         });
       }
     }
@@ -150596,8 +151607,8 @@ function style(s, item, scene, tag, defs) {
     }
   }
   for (const prop in stylesCss) {
-    const value = item[prop];
-    if (value != null) {
+    const value = svgValue(item[prop]);
+    if (value !== null) {
       styleList = styleList || [];
       styleList.push(`${stylesCss[prop]}: ${value};`);
     }
@@ -150846,7 +151857,7 @@ function intersectItem(item, box, test) {
 const clipBounds = new Bounds();
 function boundClip (mark) {
   const clip = mark.clip;
-  if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(clip)) {
+  if (isClipFunction(clip)) {
     clip(boundContext(clipBounds.clear()));
   } else if (clip) {
     clipBounds.set(0, 0, mark.group.width, mark.group.height);
@@ -150879,6 +151890,7 @@ function objectEqual(a, b) {
   return typeof a === typeof b;
 }
 
+(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.registerPackageInstance)(pkg.name, pkg.version);
 function resetSVGDefIds() {
   resetSVGClipId();
   resetSVGGradientId();
@@ -150900,7 +151912,7 @@ function e(e){const[n,r]=/schema\/([\w-]+)\/([\w\.\-]+)\.json$/g.exec(e).slice(1
 
 
 }),
-"./node_modules/.pnpm/vega-selections@6.1.6/node_modules/vega-selections/build/vega-selection.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-selections@6.1.9/node_modules/vega-selections/build/vega-selection.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -150913,13 +151925,13 @@ __webpack_require__.d(__webpack_exports__, {
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.4/node_modules/d3-array/src/bisector.js");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.4/node_modules/d3-array/src/union.js");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.4/node_modules/d3-array/src/intersection.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
-/* harmony import */var vega_expression__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-expression */ "./node_modules/.pnpm/vega-expression@6.2.3/node_modules/vega-expression/build/vega-expression.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_expression__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-expression */ "./node_modules/.pnpm/vega-expression@6.2.6/node_modules/vega-expression/build/vega-expression.js");
 
 
 
 
-// Registers vega-util field accessors to protect against XSS attacks
+// Mark accessors created here to reject caller-supplied f.getter values.
 const SELECTION_GETTER = Symbol('vega_selection_getter');
 function getter(f) {
   if (!f.getter || !f.getter[SELECTION_GETTER]) {
@@ -150935,7 +151947,8 @@ const VlPoint = 'vlPoint';
 const Or = 'or';
 const And = 'and';
 const SelectionId = '_vgsid_';
-const $selectionId = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.field)(SelectionId);
+// Reads the fixed internal _vgsid_ field directly.
+const $selectionId = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.accessor)(d => d[SelectionId], [SelectionId], SelectionId);
 
 const TYPE_ENUM = 'E',
   TYPE_RANGE_INC = 'R',
@@ -150949,6 +151962,11 @@ const TYPE_ENUM = 'E',
   TYPE_PRED_VALID = 'E-VALID',
   TYPE_PRED_ONE_OF = 'E-ONE',
   UNIT_INDEX = 'index:unit';
+const {
+  includes: includes$1,
+  indexOf,
+  map: map$2
+} = Array.prototype;
 
 // TODO: revisit date coercion?
 function testPoint(datum, entry) {
@@ -150963,11 +151981,11 @@ function testPoint(datum, entry) {
     dval = getter(f)(datum);
     if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isDate)(dval)) dval = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.toNumber)(dval);
     if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isDate)(values[i])) values[i] = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.toNumber)(values[i]);
-    if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(values[i]) && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isDate)(values[i][0])) values[i] = values[i].map(vega_util__WEBPACK_IMPORTED_MODULE_0__.toNumber);
+    if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(values[i]) && (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isDate)(values[i][0])) values[i] = map$2.call(values[i], vega_util__WEBPACK_IMPORTED_MODULE_0__.toNumber);
     if (f.type === TYPE_ENUM) {
       // Enumerated fields can either specify individual values (single/multi selections)
       // or an array of values (interval selections).
-      if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(values[i]) ? !values[i].includes(dval) : dval !== values[i]) {
+      if ((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(values[i]) ? !includes$1.call(values[i], dval) : dval !== values[i]) {
         return false;
       }
     } else {
@@ -150992,7 +152010,7 @@ function testPoint(datum, entry) {
       } else if (f.type === TYPE_PRED_VALID) {
         if (dval === null || isNaN(dval)) return false;
       } else if (f.type === TYPE_PRED_ONE_OF) {
-        if (values[i].indexOf(dval) === -1) return false;
+        if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(values[i]) || indexOf.call(values[i], dval) === -1) return false;
       }
     }
   }
@@ -151029,7 +152047,7 @@ function selectionTest(name, datum, op) {
     entry = entries[i];
     if (unitIdx && intersect) {
       // multi selections union within the same unit and intersect across units.
-      miss = miss || {};
+      miss = miss || Object.create(null);
       count = miss[unit = entry.unit] || 0;
 
       // if we've already matched this unit, skip.
@@ -151074,6 +152092,8 @@ function selectionIdTest(name, datum, op) {
   return true;
 }
 
+const map$1 = Array.prototype.map;
+
 /**
  * Maps an array of scene graph items to an array of selection tuples.
  * @param {array} array - Input scene graph items
@@ -151088,12 +152108,26 @@ function selectionTuples(array, base) {
   if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(base)) {
     (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Second argument to selectionTuples must be an object.');
   }
-  return array.map(x => (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.extend)(base.fields ? {
-    values: base.fields.map(f => getter(f)(x.datum))
+  if (base.fields && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(base.fields)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Selection base fields must be an array.');
+  }
+  return map$1.call(array, x => (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.extend)(base.fields ? {
+    values: map$1.call(base.fields, f => getter(f)(x.datum))
   } : {
     [SelectionId]: $selectionId(x.datum)
   }, base));
 }
+
+const {
+  filter,
+  includes,
+  map,
+  push,
+  slice
+} = Array.prototype;
+
+// Use null-prototype maps for dataset-keyed selection store lookups.
+const dict = () => Object.create(null);
 
 /**
  * Resolves selection for use as a scale domain or reads via the API.
@@ -151111,9 +152145,9 @@ function selectionTuples(array, base) {
 function selectionResolve(name, op, isMulti, vl5) {
   var data = this.context.data[name],
     entries = data ? data.values.value : [],
-    resolved = {},
-    multiRes = {},
-    types = {},
+    resolved = dict(),
+    multiRes = dict(),
+    types = dict(),
     entry,
     fields,
     values,
@@ -151139,9 +152173,9 @@ function selectionResolve(name, op, isMulti, vl5) {
       // Intentional selection stores
       for (j = 0, m = fields.length; j < m; ++j) {
         field = fields[j];
-        res = resolved[field.field] || (resolved[field.field] = {});
+        res = resolved[field.field] || (resolved[field.field] = dict());
         resUnit = res[unit] || (res[unit] = []);
-        types[field.field] = type = field.type.charAt(0);
+        types[field.field] = type = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(field.type) ? field.type.charAt(0) : '';
         union = ops[`${type}_union`];
         res[unit] = union(resUnit, (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.array)(values[j]));
       }
@@ -151154,13 +152188,13 @@ function selectionResolve(name, op, isMulti, vl5) {
       // a more human-friendly one.
       if (isMulti) {
         resUnit = multiRes[unit] || (multiRes[unit] = []);
-        resUnit.push((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.array)(values).reduce((obj, curr, j) => (obj[fields[j].field] = curr, obj), {}));
+        resUnit.push(Object.fromEntries(map.call((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.array)(values), (value, j) => [fields[j].field, value])));
       }
     } else {
       // Short circuit extensional selectionId stores which hold sorted IDs unique to each unit.
       field = SelectionId;
       value = $selectionId(entry);
-      res = resolved[field] || (resolved[field] = {});
+      res = resolved[field] || (resolved[field] = dict());
       resUnit = res[unit] || (res[unit] = []);
       resUnit.push(value);
       if (isMulti) {
@@ -151192,20 +152226,23 @@ function selectionResolve(name, op, isMulti, vl5) {
       }))
     };
   }
-  return resolved;
+  return {
+    ...resolved
+  };
 }
-var ops = {
+var ops = Object.assign(dict(), {
   [`${SelectionId}_union`]: d3_array__WEBPACK_IMPORTED_MODULE_3__["default"],
   [`${SelectionId}_intersect`]: d3_array__WEBPACK_IMPORTED_MODULE_4__["default"],
   E_union: function (base, value) {
-    if (!base.length) return value;
+    // copy before later entries append more values
+    if (!base.length) return slice.call(value);
     var i = 0,
       n = value.length;
-    for (; i < n; ++i) if (!base.includes(value[i])) base.push(value[i]);
+    for (; i < n; ++i) if (!includes.call(base, value[i])) push.call(base, value[i]);
     return base;
   },
   E_intersect: function (base, value) {
-    return !base.length ? value : base.filter(v => value.includes(v));
+    return !base.length ? slice.call(value) : filter.call(base, v => includes.call(value, v));
   },
   R_union: function (base, value) {
     var lo = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.toNumber)(value[0]),
@@ -151235,7 +152272,7 @@ var ops = {
     }
     return base;
   }
-};
+});
 
 const DataPrefix = ':',
   IndexPrefix = '@';
@@ -151259,7 +152296,7 @@ function selectionVisitor(name, args, scope, params) {
 
 
 }),
-"./node_modules/.pnpm/vega-statistics@2.0.1/node_modules/vega-statistics/build/vega-statistics.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-statistics@2.0.2/node_modules/vega-statistics/build/vega-statistics.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -152381,7 +153418,7 @@ function output(xv, yhat, ux, uy) {
       prev[1] += (yhat[i] - prev[1]) / ++cnt;
     } else {
       // add new output point
-      cnt = 0;
+      cnt = 1;
       prev[1] += uy;
       prev = [v, yhat[i]];
       out.push(prev);
@@ -152466,7 +153503,7 @@ function angleDelta(p, q, r, sx, sy) {
 
 
 }),
-"./node_modules/.pnpm/vega-themes@3.0.0_vega-lite@6.5.0_vega@6.4.3__vega@6.4.3/node_modules/vega-themes/build/index.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-themes@3.0.0_vega-lite@6.5.0_vega@6.4.6__vega@6.4.6/node_modules/vega-themes/build/index.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -153327,7 +154364,7 @@ const version = pkg.version;
 
 
 }),
-"./node_modules/.pnpm/vega-time@3.3.2/node_modules/vega-time/build/vega-time.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-time@3.3.5/node_modules/vega-time/build/vega-time.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -153363,7 +154400,7 @@ __webpack_require__.d(__webpack_exports__, {
   utcweek: function() { return utcweek; },
   week: function() { return week; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_time__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! d3-time */ "./node_modules/.pnpm/d3-time@3.1.1/node_modules/d3-time/dist/d3-time.mjs");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
 
@@ -153873,7 +154910,7 @@ __webpack_require__.d(__webpack_exports__, {
   tooltipIsInViewport: function() { return tooltipIsInViewport; },
   version: function() { return version; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
 
 
 var version$1 = "1.1.1";
@@ -154246,7 +155283,7 @@ function index (view, opt) {
 
 
 }),
-"./node_modules/.pnpm/vega-transforms@5.2.4/node_modules/vega-transforms/build/vega-transforms.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-transforms@5.2.7/node_modules/vega-transforms/build/vega-transforms.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -154291,11 +155328,11 @@ __webpack_require__.d(__webpack_exports__, {
   values: function() { return Values; },
   window: function() { return Window; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.5/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.1/node_modules/vega-statistics/build/vega-statistics.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.8/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.2/node_modules/vega-statistics/build/vega-statistics.js");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
-/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.2/node_modules/vega-time/build/vega-time.js");
+/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.5/node_modules/vega-time/build/vega-time.js");
 
 
 
@@ -155270,6 +156307,7 @@ CountPattern.Definition = {
   }, {
     'name': 'pattern',
     'type': 'string',
+    'altTypes': ['regexp'],
     'default': '[\\w"]+'
   }, {
     'name': 'stopwords',
@@ -155284,6 +156322,7 @@ CountPattern.Definition = {
   }]
 };
 function tokenize(text, tcase, match) {
+  if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(text)) return null;
   switch (tcase) {
     case 'upper':
       text = text.toUpperCase();
@@ -155461,11 +156500,17 @@ function parse(def, data) {
   for (const name in def) {
     // if data field, extract values
     if (name === FIELD) {
+      if (def.from != null && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(def.from)) {
+        (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Distribution from must be an array.');
+      }
       d.data((def.from || data()).map(def[name]));
     }
 
     // if distribution mixture, recurse to parse each definition
     else if (name === DISTRIBUTIONS) {
+      if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(def[name])) {
+        (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Mixture distributions must be an array.');
+      }
       d[name](def[name].map(_ => parse(_, data)));
     }
 
@@ -156398,6 +157443,20 @@ function getField(_) {
   const f = _.field;
   return t => t ? f(t) : NaN;
 }
+
+// Preserve __proto__ as data rather than changing the tuple's prototype.
+function setField(t, key, value) {
+  if (key === '__proto__') {
+    Object.defineProperty(t, key, {
+      value,
+      enumerable: true,
+      writable: true,
+      configurable: true
+    });
+  } else {
+    t[key] = value;
+  }
+}
 (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.inherits)(Impute, vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.Transform, {
   transform(_, pulse) {
     var out = pulse.fork(pulse.ALL),
@@ -156432,9 +157491,9 @@ function getField(_) {
         t = {
           _impute: true
         };
-        for (i = 0, n = gVals.length; i < n; ++i) t[gNames[i]] = gVals[i];
-        t[kName] = kVal;
-        t[fName] = Number.isNaN(value) ? value = impute(group, field) : value;
+        for (i = 0, n = gVals.length; i < n; ++i) setField(t, gNames[i], gVals[i]);
+        setField(t, kName, kVal);
+        setField(t, fName, Number.isNaN(value) ? value = impute(group, field) : value);
         curr.push((0,vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.ingest)(t));
       }
     }
@@ -156450,8 +157509,9 @@ function partition(data, groupby, key, keyvals) {
   var get = f => f(t),
     groups = [],
     domain = keyvals ? keyvals.slice() : [],
-    kMap = {},
-    gMap = {},
+    // Data keys must not resolve inherited properties.
+    kMap = Object.create(null),
+    gMap = Object.create(null),
     gVals,
     gKey,
     group,
@@ -156493,7 +157553,8 @@ JoinAggregate.Definition = {
   'params': [{
     'name': 'groupby',
     'type': 'field',
-    'array': true
+    'array': true,
+    'output': true
   }, {
     'name': 'fields',
     'type': 'field',
@@ -156722,10 +157783,17 @@ function Load(params) {
       return output(this, pulse, this._pending);
     }
     if (stop(_)) return pulse.StopPropagation;
+    if (_.format != null && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(_.format) && (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject)(_.format) || (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction)(_.format))) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Load format must be an object or string.');
+    }
     if (_.values) {
       // parse and ingest values, return output pulse
       return output(this, pulse, df.parse(_.values, _.format));
-    } else if (_.async) {
+    }
+    if (_.url != null && !(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(_.url)) {
+      (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Load url must be a string.');
+    }
+    if (_.async) {
       // return promise for non-blocking async loading
       const p = df.request(_.url, _.format).then(res => {
         this._pending = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.array)(res.data);
@@ -156744,6 +157812,9 @@ function stop(_) {
   return _.modified('async') && !(_.modified('values') || _.modified('url') || _.modified('format'));
 }
 function output(op, pulse, data) {
+  if (!(0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray)(data)) {
+    (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.error)('Loaded data must be an array.');
+  }
   data.forEach(vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.ingest);
   const out = pulse.fork(pulse.NO_FIELDS & pulse.NO_SOURCE);
   out.rem = op.value;
@@ -156785,7 +157856,8 @@ Lookup.Definition = {
   }, {
     'name': 'values',
     'type': 'field',
-    'array': true
+    'array': true,
+    'output': 'as'
   }, {
     'name': 'fields',
     'type': 'field',
@@ -156976,25 +158048,42 @@ function aggregateParams(_, pulse) {
     value = _.value,
     op = (_.op === 'count' ? '__count__' : _.op) || 'sum',
     fields = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.accessorFields)(key).concat((0,vega_util__WEBPACK_IMPORTED_MODULE_0__.accessorFields)(value)),
-    keys = pivotKeys(key, _.limit || 0, pulse);
+    names = pivotKeys(key, _.limit || 0, pulse).map(columnName);
 
   // if data stream content changes, pivot fields may change
   // flag parameter modification to ensure re-initialization
   if (pulse.changed()) _.set('__pivot__', null, null, true);
+
+  // All measures for a tuple use the same output column. Convert its key
+  // to a field name once, even for keys such as separately parsed dates.
+  let last, name;
+  function column(t) {
+    if (t !== last) {
+      last = t;
+      name = columnName(key(t));
+    }
+    return name;
+  }
   return {
     key: _.key,
     groupby: _.groupby,
-    ops: keys.map(() => op),
-    fields: keys.map(k => get(k, key, value, fields)),
-    as: keys.map(k => k + ''),
+    ops: names.map(() => op),
+    fields: names.map(k => get(k, column, value, fields)),
+    as: names,
     modified: _.modified.bind(_)
   };
 }
 
 // Generate aggregate field accessor.
 // Output NaN for non-existent values; aggregator will ignore!
-function get(k, key, value, fields) {
-  return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.accessor)(d => key(d) === k ? value(d) : NaN, fields, k + '');
+function get(name, column, value, fields) {
+  return (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.accessor)(d => column(d) === name ? value(d) : NaN, fields, name);
+}
+
+// Get the output column name for a pivot value.
+// Values with the same name belong to the same column.
+function columnName(key) {
+  return key + '';
 }
 
 // Collect (and optionally limit) all unique pivot values.
@@ -157002,9 +158091,10 @@ function pivotKeys(key, limit, pulse) {
   const map = {},
     list = [];
   pulse.visit(pulse.SOURCE, t => {
-    const k = key(t);
-    if (!map[k]) {
-      map[k] = 1;
+    const k = key(t),
+      name = columnName(k);
+    if (!map[name]) {
+      map[name] = 1;
       list.push(k);
     }
   });
@@ -157383,8 +158473,8 @@ function Sequence(params) {
 }
 Sequence.Definition = {
   'type': 'Sequence',
+  // adds tuples, but also passes source tuples through
   'metadata': {
-    'generates': true,
     'changes': true
   },
   'params': [{
@@ -157465,7 +158555,8 @@ TimeUnit.Definition = {
     'name': 'units',
     'type': 'enum',
     'values': vega_time__WEBPACK_IMPORTED_MODULE_3__.TIME_UNITS,
-    'array': true
+    'array': true,
+    'allowScalar': true
   }, {
     'name': 'step',
     'type': 'number',
@@ -157553,7 +158644,7 @@ TimeUnit.Definition = {
     // check / standardize time units
     const tunits = (0,vega_time__WEBPACK_IMPORTED_MODULE_3__.timeUnits)(units),
       prev = this.value || {},
-      floor = (utc ? vega_time__WEBPACK_IMPORTED_MODULE_3__.utcFloor : vega_time__WEBPACK_IMPORTED_MODULE_3__.timeFloor)(tunits, step);
+      floor = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.accessor)((utc ? vega_time__WEBPACK_IMPORTED_MODULE_3__.utcFloor : vega_time__WEBPACK_IMPORTED_MODULE_3__.timeFloor)(tunits, step));
     floor.unit = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.peek)(tunits);
     floor.units = tunits;
     floor.step = step;
@@ -157665,7 +158756,7 @@ const WindowOps = {
   cume_dist: function () {
     let cume;
     return {
-      init: () => cume = 0,
+      init: () => cume = -1,
       next: w => {
         const d = w.data,
           c = w.compare;
@@ -158058,19 +159149,26 @@ function adjustRange(w, bisect) {
 
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/accessor.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/accessor.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   accessorFields: function() { return accessorFields; },
   accessorName: function() { return accessorName; },
-  "default": function() { return accessor; }
+  "default": function() { return accessor; },
+  isAccessor: function() { return isAccessor; }
 });
+const ACCESSORS = new WeakSet();
 function accessor(fn, fields, name) {
-    return Object.assign(fn, {
+    const acc = Object.assign(fn, {
         fields: fields || [],
         fname: name
     });
+    ACCESSORS.add(acc);
+    return acc;
+}
+function isAccessor(fn) {
+    return typeof fn === 'function' && ACCESSORS.has(fn);
 }
 function accessorName(fn) {
     return fn == null ? null : fn.fname;
@@ -158081,7 +159179,7 @@ function accessorFields(fn) {
 //# sourceMappingURL=accessor.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/accessors.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/accessors.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158092,8 +159190,8 @@ __webpack_require__.d(__webpack_exports__, {
   truthy: function() { return truthy; },
   zero: function() { return zero; }
 });
-/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/accessor.js");
-/* harmony import */var _field_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./field.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/field.js");
+/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/accessor.js");
+/* harmony import */var _field_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./field.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/field.js");
 
 
 const id = (0,_field_js__WEBPACK_IMPORTED_MODULE_1__["default"])('id');
@@ -158105,13 +159203,13 @@ const falsy = (0,_accessor_js__WEBPACK_IMPORTED_MODULE_0__["default"])(() => fal
 //# sourceMappingURL=accessors.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/array.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/array.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return /* export default binding */ __WEBPACK_DEFAULT_EXPORT__; }
 });
-/* harmony import */var _isArray_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isArray.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isArray.js");
+/* harmony import */var _isArray_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isArray.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isArray.js");
 
 /* harmony default export */ function __WEBPACK_DEFAULT_EXPORT__(_) {
     return _ != null ? ((0,_isArray_js__WEBPACK_IMPORTED_MODULE_0__.isArray)(_) ? _ : [_]) : [];
@@ -158119,7 +159217,7 @@ __webpack_require__.d(__webpack_exports__, {
 //# sourceMappingURL=array.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/clampRange.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/clampRange.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158150,17 +159248,17 @@ function clampRange(range, min, max) {
 //# sourceMappingURL=clampRange.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/compare.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/compare.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   ascending: function() { return ascending; },
   "default": function() { return compare; }
 });
-/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/accessor.js");
-/* harmony import */var _array_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./array.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/array.js");
-/* harmony import */var _field_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./field.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/field.js");
-/* harmony import */var _isFunction_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./isFunction.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isFunction.js");
+/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/accessor.js");
+/* harmony import */var _array_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./array.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/array.js");
+/* harmony import */var _field_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./field.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/field.js");
+/* harmony import */var _isFunction_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./isFunction.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isFunction.js");
 
 
 
@@ -158211,13 +159309,13 @@ const compareN = (fields, orders, n) => {
 //# sourceMappingURL=compare.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/constant.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/constant.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return /* export default binding */ __WEBPACK_DEFAULT_EXPORT__; }
 });
-/* harmony import */var _isFunction_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isFunction.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isFunction.js");
+/* harmony import */var _isFunction_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isFunction.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isFunction.js");
 
 /* harmony default export */ function __WEBPACK_DEFAULT_EXPORT__(_) {
     return (0,_isFunction_js__WEBPACK_IMPORTED_MODULE_0__["default"])(_) ? _ : () => _;
@@ -158225,7 +159323,7 @@ __webpack_require__.d(__webpack_exports__, {
 //# sourceMappingURL=constant.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/debounce.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/debounce.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158242,7 +159340,7 @@ function debounce(delay, handler) {
 //# sourceMappingURL=debounce.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/error.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/error.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158254,7 +159352,7 @@ function error(message) {
 //# sourceMappingURL=error.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/extend.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/extend.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158263,7 +159361,9 @@ __webpack_require__.d(__webpack_exports__, {
 function extend(_, ...args) {
     for (const arg of args) {
         for (const k in arg) {
-            _[k] = arg[k];
+            if (k !== '__proto__') {
+                _[k] = arg[k];
+            }
         }
     }
     return _;
@@ -158271,7 +159371,7 @@ function extend(_, ...args) {
 //# sourceMappingURL=extend.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/extent.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/extent.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158329,7 +159429,7 @@ function extent(array, f) {
 //# sourceMappingURL=extent.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/extentIndex.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/extentIndex.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158407,17 +159507,17 @@ function extentIndex(array, f) {
 //# sourceMappingURL=extentIndex.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/fastmap.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/fastmap.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return fastmap; }
 });
-/* harmony import */var _hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./hasOwnProperty.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/hasOwnProperty.js");
+/* harmony import */var _hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./hasOwnProperty.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/hasOwnProperty.js");
 
 const NULL = {};
 function fastmap(input) {
-    let obj = {}, test;
+    let obj = Object.create(null), test;
     function has(key) {
         return (0,_hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_0__["default"])(obj, key) && obj[key] !== NULL;
     }
@@ -158448,7 +159548,7 @@ function fastmap(input) {
         },
         clear() {
             map.size = map.empty = 0;
-            map.object = obj = {};
+            map.object = obj = Object.create(null);
         },
         /** See the FastMap interface for the expected return type, which depends on whether a function is provided */
         test(fn) {
@@ -158461,7 +159561,7 @@ function fastmap(input) {
             }
         },
         clean() {
-            const next = {};
+            const next = Object.create(null);
             let size = 0;
             for (const key in obj) {
                 const value = obj[key];
@@ -158484,18 +159584,21 @@ function fastmap(input) {
 //# sourceMappingURL=fastmap.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/field.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/field.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return field; }
 });
-/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/accessor.js");
-/* harmony import */var _getter_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./getter.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/getter.js");
-/* harmony import */var _splitAccessPath_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./splitAccessPath.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/splitAccessPath.js");
+/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/accessor.js");
+/* harmony import */var _getter_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./getter.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/getter.js");
+/* harmony import */var _splitAccessPath_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./splitAccessPath.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/splitAccessPath.js");
 
 
 
+/**
+ * Creates a field accessor using guarded property-path reads by default.
+ */
 function field(field, name, opt) {
     const path = (0,_splitAccessPath_js__WEBPACK_IMPORTED_MODULE_2__["default"])(field);
     const fieldName = path.length === 1 ? path[0] : field;
@@ -158504,13 +159607,13 @@ function field(field, name, opt) {
 //# sourceMappingURL=field.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/flush.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/flush.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return /* export default binding */ __WEBPACK_DEFAULT_EXPORT__; }
 });
-/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/peek.js");
+/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/peek.js");
 
 /**
  * Selects one of three values (left, right, or center) based on whether
@@ -158539,31 +159642,159 @@ __webpack_require__.d(__webpack_exports__, {
 //# sourceMappingURL=flush.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/getter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/getter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
-  "default": function() { return getter; }
+  "default": function() { return getter; },
+  isBlockedValue: function() { return isBlockedValue; }
 });
+/* harmony import */var _internals_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./internals.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/internals.js");
+const objToString = Object.prototype.toString;
+function isObjectLike(value) {
+    return typeof value === 'object' && value !== null;
+}
+function getProtoGetter(obj, prop) {
+    let proto = Object.getPrototypeOf(obj);
+    while (proto != null && proto !== Object.prototype) {
+        const desc = Object.getOwnPropertyDescriptor(proto, prop);
+        if (desc && typeof desc.get === 'function')
+            return desc.get.call(obj);
+        proto = Object.getPrototypeOf(proto);
+    }
+    return undefined;
+}
+function isInstanceOfDocNode(value, doc) {
+    if (!isObjectLike(doc))
+        return false;
+    const win = doc.defaultView;
+    if (isObjectLike(win)) {
+        const RealmNode = win.Node;
+        if (typeof RealmNode === 'function' && value instanceof RealmNode)
+            return true;
+    }
+    const protoWin = getProtoGetter(doc, 'defaultView');
+    if (isObjectLike(protoWin)) {
+        const RealmNode = protoWin.Node;
+        if (typeof RealmNode === 'function' && value instanceof RealmNode)
+            return true;
+    }
+    return false;
+}
+function isDomNode(value) {
+    const proto = Object.getPrototypeOf(value);
+    if (proto === null || proto === Object.prototype)
+        return false;
+    const host = globalThis.Node;
+    if (typeof host === 'function' && value instanceof host)
+        return true;
+    const nodeType = value.nodeType;
+    if (typeof nodeType === 'number') {
+        // Documents (nodeType 9) have ownerDocument === null.
+        const doc = nodeType === 9 ? value : value.ownerDocument;
+        if (isInstanceOfDocNode(value, doc))
+            return true;
+    }
+    // Child elements can shadow Node.prototype getters on <form> and Document.
+    const protoNodeType = getProtoGetter(value, 'nodeType');
+    if (typeof protoNodeType === 'number') {
+        const protoDoc = protoNodeType === 9 ? value : getProtoGetter(value, 'ownerDocument');
+        if (isInstanceOfDocNode(value, protoDoc))
+            return true;
+    }
+    return false;
+}
+const DisallowedFunctions = new Set();
+for (const name of ['eval', 'setTimeout', 'setInterval', 'setImmediate']) {
+    const fn = globalThis[name];
+    if (typeof fn === 'function')
+        DisallowedFunctions.add(fn);
+}
+function isFunctionConstructor(fn) {
+    let proto = fn.prototype;
+    while (proto != null) {
+        if (typeof proto === 'function')
+            return true;
+        if (typeof proto !== 'object')
+            return false;
+        proto = Object.getPrototypeOf(proto);
+    }
+    return false;
+}
+function isStorage(value) {
+    const proto = Object.getPrototypeOf(value);
+    if (proto === null || proto === Object.prototype)
+        return false;
+    const host = globalThis.Storage;
+    if (typeof host === 'function' && value instanceof host)
+        return true;
+    return typeof proto.getItem === 'function'
+        && objToString.call(value) === '[object Storage]';
+}
+
+const BLOCKED_INTERNALS = (0,_internals_js__WEBPACK_IMPORTED_MODULE_0__.blockedInternals)();
+function isBlockedHostObject(value) {
+    // Non-Window globals from other realms (VM, workers) are out of scope.
+    // Shadowed nodeType resolves to an element or collection, not undefined.
+    // Vega runtime objects (context, dataflow, view) register as blocked
+    // internals; the WeakSet check keeps guarded member reads cheap.
+    return value === globalThis
+        || BLOCKED_INTERNALS.has(value)
+        || (value.window === value && objToString.call(value) === '[object Window]')
+        || (value.nodeType !== undefined && isDomNode(value))
+        || (value.getItem !== undefined && isStorage(value));
+}
+function isBlockedPathValue(value) {
+    if (typeof value === 'function')
+        return true;
+    if (!isObjectLike(value))
+        return false;
+    return isBlockedHostObject(value);
+}
+/**
+ * Returns `true` for DOM nodes, windows, Storage, the current global object,
+ * function constructors (in any realm), and `eval`/timer globals. Unlike
+ * {@link getter}, ordinary functions return `false`. Inspection errors
+ * propagate.
+ */
+function isBlockedValue(value) {
+    if (typeof value === 'object') {
+        return value !== null && isBlockedHostObject(value);
+    }
+    if (typeof value === 'function') {
+        return DisallowedFunctions.has(value) || isFunctionConstructor(value);
+    }
+    return false;
+}
+/**
+ * Creates a getter for a property path.
+ * Rejects DOM nodes, windows, Storage, the current global object, and functions
+ * before property reads and in the result. Property-read errors propagate.
+ */
 function getter(path) {
     return path.length === 1 ? get1(path[0]) : getN(path);
 }
 const get1 = (field) => function (obj) {
-    return obj[field];
+    if (isBlockedPathValue(obj))
+        return undefined;
+    const value = obj[field];
+    return isBlockedPathValue(value) ? undefined : value;
 };
 const getN = (path) => {
-    const len = path.length;
+    const n = path.length;
     return function (obj) {
-        for (let i = 0; i < len; ++i) {
+        for (let i = 0; i < n; ++i) {
+            if (isBlockedPathValue(obj))
+                return undefined;
             obj = obj[path[i]];
         }
-        return obj;
+        return isBlockedPathValue(obj) ? undefined : obj;
     };
 };
 //# sourceMappingURL=getter.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/hasOwnProperty.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/hasOwnProperty.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158575,129 +159806,146 @@ function hasOwnProperty(object, property) {
 //# sourceMappingURL=hasOwnProperty.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
-  Debug: function() { return /* reexport safe */ _logger_js__WEBPACK_IMPORTED_MODULE_3__.Debug; },
-  DisallowedObjectProperties: function() { return /* reexport safe */ _interpreter_js__WEBPACK_IMPORTED_MODULE_2__.DisallowedObjectProperties; },
-  Error: function() { return /* reexport safe */ _logger_js__WEBPACK_IMPORTED_MODULE_3__.Error; },
-  Info: function() { return /* reexport safe */ _logger_js__WEBPACK_IMPORTED_MODULE_3__.Info; },
-  None: function() { return /* reexport safe */ _logger_js__WEBPACK_IMPORTED_MODULE_3__.None; },
-  Warn: function() { return /* reexport safe */ _logger_js__WEBPACK_IMPORTED_MODULE_3__.Warn; },
+  Debug: function() { return /* reexport safe */ _logger_js__WEBPACK_IMPORTED_MODULE_5__.Debug; },
+  DisallowedObjectProperties: function() { return /* reexport safe */ _interpreter_js__WEBPACK_IMPORTED_MODULE_3__.DisallowedObjectProperties; },
+  Error: function() { return /* reexport safe */ _logger_js__WEBPACK_IMPORTED_MODULE_5__.Error; },
+  ExpressionScopeNames: function() { return /* reexport safe */ _interpreter_js__WEBPACK_IMPORTED_MODULE_3__.ExpressionScopeNames; },
+  Info: function() { return /* reexport safe */ _logger_js__WEBPACK_IMPORTED_MODULE_5__.Info; },
+  None: function() { return /* reexport safe */ _logger_js__WEBPACK_IMPORTED_MODULE_5__.None; },
+  Warn: function() { return /* reexport safe */ _logger_js__WEBPACK_IMPORTED_MODULE_5__.Warn; },
   accessor: function() { return /* reexport safe */ _accessor_js__WEBPACK_IMPORTED_MODULE_0__["default"]; },
   accessorFields: function() { return /* reexport safe */ _accessor_js__WEBPACK_IMPORTED_MODULE_0__.accessorFields; },
   accessorName: function() { return /* reexport safe */ _accessor_js__WEBPACK_IMPORTED_MODULE_0__.accessorName; },
-  array: function() { return /* reexport safe */ _array_js__WEBPACK_IMPORTED_MODULE_7__["default"]; },
-  ascending: function() { return /* reexport safe */ _compare_js__WEBPACK_IMPORTED_MODULE_9__.ascending; },
-  clampRange: function() { return /* reexport safe */ _clampRange_js__WEBPACK_IMPORTED_MODULE_8__["default"]; },
-  compare: function() { return /* reexport safe */ _compare_js__WEBPACK_IMPORTED_MODULE_9__["default"]; },
-  constant: function() { return /* reexport safe */ _constant_js__WEBPACK_IMPORTED_MODULE_10__["default"]; },
-  debounce: function() { return /* reexport safe */ _debounce_js__WEBPACK_IMPORTED_MODULE_11__["default"]; },
-  error: function() { return /* reexport safe */ _error_js__WEBPACK_IMPORTED_MODULE_12__["default"]; },
-  extend: function() { return /* reexport safe */ _extend_js__WEBPACK_IMPORTED_MODULE_13__["default"]; },
-  extent: function() { return /* reexport safe */ _extent_js__WEBPACK_IMPORTED_MODULE_14__["default"]; },
-  extentIndex: function() { return /* reexport safe */ _extentIndex_js__WEBPACK_IMPORTED_MODULE_15__["default"]; },
-  falsy: function() { return /* reexport safe */ _accessors_js__WEBPACK_IMPORTED_MODULE_1__.falsy; },
-  fastmap: function() { return /* reexport safe */ _fastmap_js__WEBPACK_IMPORTED_MODULE_16__["default"]; },
-  field: function() { return /* reexport safe */ _field_js__WEBPACK_IMPORTED_MODULE_17__["default"]; },
-  flush: function() { return /* reexport safe */ _flush_js__WEBPACK_IMPORTED_MODULE_18__["default"]; },
-  hasOwnProperty: function() { return /* reexport safe */ _hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_19__["default"]; },
-  id: function() { return /* reexport safe */ _accessors_js__WEBPACK_IMPORTED_MODULE_1__.id; },
-  identity: function() { return /* reexport safe */ _accessors_js__WEBPACK_IMPORTED_MODULE_1__.identity; },
-  inherits: function() { return /* reexport safe */ _inherits_js__WEBPACK_IMPORTED_MODULE_20__["default"]; },
-  inrange: function() { return /* reexport safe */ _inrange_js__WEBPACK_IMPORTED_MODULE_21__["default"]; },
-  isArray: function() { return /* reexport safe */ _isArray_js__WEBPACK_IMPORTED_MODULE_22__.isArray; },
-  isBoolean: function() { return /* reexport safe */ _isBoolean_js__WEBPACK_IMPORTED_MODULE_23__["default"]; },
-  isDate: function() { return /* reexport safe */ _isDate_js__WEBPACK_IMPORTED_MODULE_24__["default"]; },
-  isFunction: function() { return /* reexport safe */ _isFunction_js__WEBPACK_IMPORTED_MODULE_25__["default"]; },
-  isIterable: function() { return /* reexport safe */ _isIterable_js__WEBPACK_IMPORTED_MODULE_26__["default"]; },
-  isNumber: function() { return /* reexport safe */ _isNumber_js__WEBPACK_IMPORTED_MODULE_27__["default"]; },
-  isObject: function() { return /* reexport safe */ _isObject_js__WEBPACK_IMPORTED_MODULE_28__["default"]; },
-  isRegExp: function() { return /* reexport safe */ _isRegExp_js__WEBPACK_IMPORTED_MODULE_29__["default"]; },
-  isString: function() { return /* reexport safe */ _isString_js__WEBPACK_IMPORTED_MODULE_30__["default"]; },
-  key: function() { return /* reexport safe */ _key_js__WEBPACK_IMPORTED_MODULE_31__["default"]; },
-  lerp: function() { return /* reexport safe */ _lerp_js__WEBPACK_IMPORTED_MODULE_32__["default"]; },
-  logger: function() { return /* reexport safe */ _logger_js__WEBPACK_IMPORTED_MODULE_3__["default"]; },
-  lruCache: function() { return /* reexport safe */ _lruCache_js__WEBPACK_IMPORTED_MODULE_33__["default"]; },
-  merge: function() { return /* reexport safe */ _merge_js__WEBPACK_IMPORTED_MODULE_34__["default"]; },
-  mergeConfig: function() { return /* reexport safe */ _mergeConfig_js__WEBPACK_IMPORTED_MODULE_4__.mergeConfig; },
-  one: function() { return /* reexport safe */ _accessors_js__WEBPACK_IMPORTED_MODULE_1__.one; },
-  pad: function() { return /* reexport safe */ _pad_js__WEBPACK_IMPORTED_MODULE_35__["default"]; },
-  panLinear: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_5__.panLinear; },
-  panLog: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_5__.panLog; },
-  panPow: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_5__.panPow; },
-  panSymlog: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_5__.panSymlog; },
-  peek: function() { return /* reexport safe */ _peek_js__WEBPACK_IMPORTED_MODULE_36__["default"]; },
-  quarter: function() { return /* reexport safe */ _quarter_js__WEBPACK_IMPORTED_MODULE_6__.quarter; },
-  repeat: function() { return /* reexport safe */ _repeat_js__WEBPACK_IMPORTED_MODULE_37__["default"]; },
-  span: function() { return /* reexport safe */ _span_js__WEBPACK_IMPORTED_MODULE_38__["default"]; },
-  splitAccessPath: function() { return /* reexport safe */ _splitAccessPath_js__WEBPACK_IMPORTED_MODULE_39__["default"]; },
-  stringValue: function() { return /* reexport safe */ _stringValue_js__WEBPACK_IMPORTED_MODULE_40__["default"]; },
-  toBoolean: function() { return /* reexport safe */ _toBoolean_js__WEBPACK_IMPORTED_MODULE_41__["default"]; },
-  toDate: function() { return /* reexport safe */ _toDate_js__WEBPACK_IMPORTED_MODULE_42__["default"]; },
-  toNumber: function() { return /* reexport safe */ _toNumber_js__WEBPACK_IMPORTED_MODULE_43__["default"]; },
-  toSet: function() { return /* reexport safe */ _toSet_js__WEBPACK_IMPORTED_MODULE_45__["default"]; },
-  toString: function() { return /* reexport safe */ _toString_js__WEBPACK_IMPORTED_MODULE_44__["default"]; },
-  truncate: function() { return /* reexport safe */ _truncate_js__WEBPACK_IMPORTED_MODULE_46__["default"]; },
-  truthy: function() { return /* reexport safe */ _accessors_js__WEBPACK_IMPORTED_MODULE_1__.truthy; },
-  utcquarter: function() { return /* reexport safe */ _quarter_js__WEBPACK_IMPORTED_MODULE_6__.utcquarter; },
-  visitArray: function() { return /* reexport safe */ _visitArray_js__WEBPACK_IMPORTED_MODULE_47__["default"]; },
-  writeConfig: function() { return /* reexport safe */ _mergeConfig_js__WEBPACK_IMPORTED_MODULE_4__.writeConfig; },
-  zero: function() { return /* reexport safe */ _accessors_js__WEBPACK_IMPORTED_MODULE_1__.zero; },
-  zoomLinear: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_5__.zoomLinear; },
-  zoomLog: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_5__.zoomLog; },
-  zoomPow: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_5__.zoomPow; },
-  zoomSymlog: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_5__.zoomSymlog; }
+  array: function() { return /* reexport safe */ _array_js__WEBPACK_IMPORTED_MODULE_9__["default"]; },
+  ascending: function() { return /* reexport safe */ _compare_js__WEBPACK_IMPORTED_MODULE_12__.ascending; },
+  clampRange: function() { return /* reexport safe */ _clampRange_js__WEBPACK_IMPORTED_MODULE_11__["default"]; },
+  compare: function() { return /* reexport safe */ _compare_js__WEBPACK_IMPORTED_MODULE_12__["default"]; },
+  constant: function() { return /* reexport safe */ _constant_js__WEBPACK_IMPORTED_MODULE_13__["default"]; },
+  debounce: function() { return /* reexport safe */ _debounce_js__WEBPACK_IMPORTED_MODULE_14__["default"]; },
+  error: function() { return /* reexport safe */ _error_js__WEBPACK_IMPORTED_MODULE_15__["default"]; },
+  extend: function() { return /* reexport safe */ _extend_js__WEBPACK_IMPORTED_MODULE_16__["default"]; },
+  extent: function() { return /* reexport safe */ _extent_js__WEBPACK_IMPORTED_MODULE_17__["default"]; },
+  extentIndex: function() { return /* reexport safe */ _extentIndex_js__WEBPACK_IMPORTED_MODULE_18__["default"]; },
+  falsy: function() { return /* reexport safe */ _accessors_js__WEBPACK_IMPORTED_MODULE_2__.falsy; },
+  fastmap: function() { return /* reexport safe */ _fastmap_js__WEBPACK_IMPORTED_MODULE_19__["default"]; },
+  field: function() { return /* reexport safe */ _field_js__WEBPACK_IMPORTED_MODULE_20__["default"]; },
+  flush: function() { return /* reexport safe */ _flush_js__WEBPACK_IMPORTED_MODULE_21__["default"]; },
+  hasOwnProperty: function() { return /* reexport safe */ _hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_22__["default"]; },
+  id: function() { return /* reexport safe */ _accessors_js__WEBPACK_IMPORTED_MODULE_2__.id; },
+  identity: function() { return /* reexport safe */ _accessors_js__WEBPACK_IMPORTED_MODULE_2__.identity; },
+  inherits: function() { return /* reexport safe */ _inherits_js__WEBPACK_IMPORTED_MODULE_24__["default"]; },
+  inrange: function() { return /* reexport safe */ _inrange_js__WEBPACK_IMPORTED_MODULE_25__["default"]; },
+  isAccessor: function() { return /* reexport safe */ _accessor_js__WEBPACK_IMPORTED_MODULE_0__.isAccessor; },
+  isArray: function() { return /* reexport safe */ _isArray_js__WEBPACK_IMPORTED_MODULE_26__.isArray; },
+  isBlockedInternal: function() { return /* reexport safe */ _internals_js__WEBPACK_IMPORTED_MODULE_23__.isBlockedInternal; },
+  isBlockedValue: function() { return /* reexport safe */ _getter_js__WEBPACK_IMPORTED_MODULE_4__.isBlockedValue; },
+  isBoolean: function() { return /* reexport safe */ _isBoolean_js__WEBPACK_IMPORTED_MODULE_27__["default"]; },
+  isDate: function() { return /* reexport safe */ _isDate_js__WEBPACK_IMPORTED_MODULE_28__["default"]; },
+  isFunction: function() { return /* reexport safe */ _isFunction_js__WEBPACK_IMPORTED_MODULE_29__["default"]; },
+  isIterable: function() { return /* reexport safe */ _isIterable_js__WEBPACK_IMPORTED_MODULE_30__["default"]; },
+  isNumber: function() { return /* reexport safe */ _isNumber_js__WEBPACK_IMPORTED_MODULE_31__["default"]; },
+  isObject: function() { return /* reexport safe */ _isObject_js__WEBPACK_IMPORTED_MODULE_32__["default"]; },
+  isRegExp: function() { return /* reexport safe */ _isRegExp_js__WEBPACK_IMPORTED_MODULE_33__["default"]; },
+  isRegisteredScale: function() { return /* reexport safe */ _registerScale_js__WEBPACK_IMPORTED_MODULE_1__.isRegisteredScale; },
+  isReservedItemProperty: function() { return /* reexport safe */ _interpreter_js__WEBPACK_IMPORTED_MODULE_3__.isReservedItemProperty; },
+  isString: function() { return /* reexport safe */ _isString_js__WEBPACK_IMPORTED_MODULE_34__["default"]; },
+  key: function() { return /* reexport safe */ _key_js__WEBPACK_IMPORTED_MODULE_35__["default"]; },
+  lerp: function() { return /* reexport safe */ _lerp_js__WEBPACK_IMPORTED_MODULE_36__["default"]; },
+  logger: function() { return /* reexport safe */ _logger_js__WEBPACK_IMPORTED_MODULE_5__["default"]; },
+  lruCache: function() { return /* reexport safe */ _lruCache_js__WEBPACK_IMPORTED_MODULE_37__["default"]; },
+  merge: function() { return /* reexport safe */ _merge_js__WEBPACK_IMPORTED_MODULE_38__["default"]; },
+  mergeConfig: function() { return /* reexport safe */ _mergeConfig_js__WEBPACK_IMPORTED_MODULE_6__.mergeConfig; },
+  one: function() { return /* reexport safe */ _accessors_js__WEBPACK_IMPORTED_MODULE_2__.one; },
+  pad: function() { return /* reexport safe */ _pad_js__WEBPACK_IMPORTED_MODULE_39__["default"]; },
+  panLinear: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_7__.panLinear; },
+  panLog: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_7__.panLog; },
+  panPow: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_7__.panPow; },
+  panSymlog: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_7__.panSymlog; },
+  peek: function() { return /* reexport safe */ _peek_js__WEBPACK_IMPORTED_MODULE_40__["default"]; },
+  quarter: function() { return /* reexport safe */ _quarter_js__WEBPACK_IMPORTED_MODULE_8__.quarter; },
+  registerBlockedInternal: function() { return /* reexport safe */ _internals_js__WEBPACK_IMPORTED_MODULE_23__.registerBlockedInternal; },
+  registerPackageInstance: function() { return /* reexport safe */ _registerPackageInstance_js__WEBPACK_IMPORTED_MODULE_10__["default"]; },
+  registerScale: function() { return /* reexport safe */ _registerScale_js__WEBPACK_IMPORTED_MODULE_1__.registerScale; },
+  repeat: function() { return /* reexport safe */ _repeat_js__WEBPACK_IMPORTED_MODULE_41__["default"]; },
+  span: function() { return /* reexport safe */ _span_js__WEBPACK_IMPORTED_MODULE_42__["default"]; },
+  splitAccessPath: function() { return /* reexport safe */ _splitAccessPath_js__WEBPACK_IMPORTED_MODULE_43__["default"]; },
+  stringValue: function() { return /* reexport safe */ _stringValue_js__WEBPACK_IMPORTED_MODULE_44__["default"]; },
+  toBoolean: function() { return /* reexport safe */ _toBoolean_js__WEBPACK_IMPORTED_MODULE_45__["default"]; },
+  toDate: function() { return /* reexport safe */ _toDate_js__WEBPACK_IMPORTED_MODULE_46__["default"]; },
+  toNumber: function() { return /* reexport safe */ _toNumber_js__WEBPACK_IMPORTED_MODULE_47__["default"]; },
+  toSet: function() { return /* reexport safe */ _toSet_js__WEBPACK_IMPORTED_MODULE_49__["default"]; },
+  toString: function() { return /* reexport safe */ _toString_js__WEBPACK_IMPORTED_MODULE_48__["default"]; },
+  truncate: function() { return /* reexport safe */ _truncate_js__WEBPACK_IMPORTED_MODULE_50__["default"]; },
+  truthy: function() { return /* reexport safe */ _accessors_js__WEBPACK_IMPORTED_MODULE_2__.truthy; },
+  utcquarter: function() { return /* reexport safe */ _quarter_js__WEBPACK_IMPORTED_MODULE_8__.utcquarter; },
+  visitArray: function() { return /* reexport safe */ _visitArray_js__WEBPACK_IMPORTED_MODULE_51__["default"]; },
+  writeConfig: function() { return /* reexport safe */ _mergeConfig_js__WEBPACK_IMPORTED_MODULE_6__.writeConfig; },
+  zero: function() { return /* reexport safe */ _accessors_js__WEBPACK_IMPORTED_MODULE_2__.zero; },
+  zoomLinear: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_7__.zoomLinear; },
+  zoomLog: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_7__.zoomLog; },
+  zoomPow: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_7__.zoomPow; },
+  zoomSymlog: function() { return /* reexport safe */ _transform_js__WEBPACK_IMPORTED_MODULE_7__.zoomSymlog; }
 });
-/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/accessor.js");
-/* harmony import */var _accessors_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./accessors.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/accessors.js");
-/* harmony import */var _interpreter_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./interpreter.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/interpreter.js");
-/* harmony import */var _logger_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./logger.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/logger.js");
-/* harmony import */var _mergeConfig_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./mergeConfig.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/mergeConfig.js");
-/* harmony import */var _transform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./transform.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/transform.js");
-/* harmony import */var _quarter_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./quarter.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/quarter.js");
-/* harmony import */var _array_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./array.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/array.js");
-/* harmony import */var _clampRange_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./clampRange.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/clampRange.js");
-/* harmony import */var _compare_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./compare.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/compare.js");
-/* harmony import */var _constant_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./constant.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/constant.js");
-/* harmony import */var _debounce_js__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./debounce.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/debounce.js");
-/* harmony import */var _error_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./error.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/error.js");
-/* harmony import */var _extend_js__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./extend.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/extend.js");
-/* harmony import */var _extent_js__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./extent.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/extent.js");
-/* harmony import */var _extentIndex_js__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ./extentIndex.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/extentIndex.js");
-/* harmony import */var _fastmap_js__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ./fastmap.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/fastmap.js");
-/* harmony import */var _field_js__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ./field.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/field.js");
-/* harmony import */var _flush_js__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ./flush.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/flush.js");
-/* harmony import */var _hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ./hasOwnProperty.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/hasOwnProperty.js");
-/* harmony import */var _inherits_js__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ./inherits.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/inherits.js");
-/* harmony import */var _inrange_js__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ./inrange.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/inrange.js");
-/* harmony import */var _isArray_js__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ./isArray.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isArray.js");
-/* harmony import */var _isBoolean_js__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ./isBoolean.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isBoolean.js");
-/* harmony import */var _isDate_js__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! ./isDate.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isDate.js");
-/* harmony import */var _isFunction_js__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(/*! ./isFunction.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isFunction.js");
-/* harmony import */var _isIterable_js__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__(/*! ./isIterable.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isIterable.js");
-/* harmony import */var _isNumber_js__WEBPACK_IMPORTED_MODULE_27__ = __webpack_require__(/*! ./isNumber.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isNumber.js");
-/* harmony import */var _isObject_js__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__(/*! ./isObject.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isObject.js");
-/* harmony import */var _isRegExp_js__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__(/*! ./isRegExp.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isRegExp.js");
-/* harmony import */var _isString_js__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__(/*! ./isString.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isString.js");
-/* harmony import */var _key_js__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__(/*! ./key.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/key.js");
-/* harmony import */var _lerp_js__WEBPACK_IMPORTED_MODULE_32__ = __webpack_require__(/*! ./lerp.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/lerp.js");
-/* harmony import */var _lruCache_js__WEBPACK_IMPORTED_MODULE_33__ = __webpack_require__(/*! ./lruCache.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/lruCache.js");
-/* harmony import */var _merge_js__WEBPACK_IMPORTED_MODULE_34__ = __webpack_require__(/*! ./merge.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/merge.js");
-/* harmony import */var _pad_js__WEBPACK_IMPORTED_MODULE_35__ = __webpack_require__(/*! ./pad.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/pad.js");
-/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_36__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/peek.js");
-/* harmony import */var _repeat_js__WEBPACK_IMPORTED_MODULE_37__ = __webpack_require__(/*! ./repeat.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/repeat.js");
-/* harmony import */var _span_js__WEBPACK_IMPORTED_MODULE_38__ = __webpack_require__(/*! ./span.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/span.js");
-/* harmony import */var _splitAccessPath_js__WEBPACK_IMPORTED_MODULE_39__ = __webpack_require__(/*! ./splitAccessPath.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/splitAccessPath.js");
-/* harmony import */var _stringValue_js__WEBPACK_IMPORTED_MODULE_40__ = __webpack_require__(/*! ./stringValue.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/stringValue.js");
-/* harmony import */var _toBoolean_js__WEBPACK_IMPORTED_MODULE_41__ = __webpack_require__(/*! ./toBoolean.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toBoolean.js");
-/* harmony import */var _toDate_js__WEBPACK_IMPORTED_MODULE_42__ = __webpack_require__(/*! ./toDate.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toDate.js");
-/* harmony import */var _toNumber_js__WEBPACK_IMPORTED_MODULE_43__ = __webpack_require__(/*! ./toNumber.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toNumber.js");
-/* harmony import */var _toString_js__WEBPACK_IMPORTED_MODULE_44__ = __webpack_require__(/*! ./toString.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toString.js");
-/* harmony import */var _toSet_js__WEBPACK_IMPORTED_MODULE_45__ = __webpack_require__(/*! ./toSet.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toSet.js");
-/* harmony import */var _truncate_js__WEBPACK_IMPORTED_MODULE_46__ = __webpack_require__(/*! ./truncate.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/truncate.js");
-/* harmony import */var _visitArray_js__WEBPACK_IMPORTED_MODULE_47__ = __webpack_require__(/*! ./visitArray.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/visitArray.js");
+/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/accessor.js");
+/* harmony import */var _registerScale_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./registerScale.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/registerScale.js");
+/* harmony import */var _accessors_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./accessors.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/accessors.js");
+/* harmony import */var _interpreter_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./interpreter.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/interpreter.js");
+/* harmony import */var _getter_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./getter.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/getter.js");
+/* harmony import */var _logger_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./logger.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/logger.js");
+/* harmony import */var _mergeConfig_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./mergeConfig.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/mergeConfig.js");
+/* harmony import */var _transform_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./transform.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/transform.js");
+/* harmony import */var _quarter_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./quarter.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/quarter.js");
+/* harmony import */var _array_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./array.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/array.js");
+/* harmony import */var _registerPackageInstance_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./registerPackageInstance.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/registerPackageInstance.js");
+/* harmony import */var _clampRange_js__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./clampRange.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/clampRange.js");
+/* harmony import */var _compare_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./compare.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/compare.js");
+/* harmony import */var _constant_js__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./constant.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/constant.js");
+/* harmony import */var _debounce_js__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./debounce.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/debounce.js");
+/* harmony import */var _error_js__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ./error.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/error.js");
+/* harmony import */var _extend_js__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ./extend.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/extend.js");
+/* harmony import */var _extent_js__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ./extent.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/extent.js");
+/* harmony import */var _extentIndex_js__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ./extentIndex.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/extentIndex.js");
+/* harmony import */var _fastmap_js__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ./fastmap.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/fastmap.js");
+/* harmony import */var _field_js__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ./field.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/field.js");
+/* harmony import */var _flush_js__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ./flush.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/flush.js");
+/* harmony import */var _hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ./hasOwnProperty.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/hasOwnProperty.js");
+/* harmony import */var _internals_js__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ./internals.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/internals.js");
+/* harmony import */var _inherits_js__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! ./inherits.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/inherits.js");
+/* harmony import */var _inrange_js__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(/*! ./inrange.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/inrange.js");
+/* harmony import */var _isArray_js__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__(/*! ./isArray.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isArray.js");
+/* harmony import */var _isBoolean_js__WEBPACK_IMPORTED_MODULE_27__ = __webpack_require__(/*! ./isBoolean.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isBoolean.js");
+/* harmony import */var _isDate_js__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__(/*! ./isDate.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isDate.js");
+/* harmony import */var _isFunction_js__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__(/*! ./isFunction.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isFunction.js");
+/* harmony import */var _isIterable_js__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__(/*! ./isIterable.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isIterable.js");
+/* harmony import */var _isNumber_js__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__(/*! ./isNumber.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isNumber.js");
+/* harmony import */var _isObject_js__WEBPACK_IMPORTED_MODULE_32__ = __webpack_require__(/*! ./isObject.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isObject.js");
+/* harmony import */var _isRegExp_js__WEBPACK_IMPORTED_MODULE_33__ = __webpack_require__(/*! ./isRegExp.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isRegExp.js");
+/* harmony import */var _isString_js__WEBPACK_IMPORTED_MODULE_34__ = __webpack_require__(/*! ./isString.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isString.js");
+/* harmony import */var _key_js__WEBPACK_IMPORTED_MODULE_35__ = __webpack_require__(/*! ./key.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/key.js");
+/* harmony import */var _lerp_js__WEBPACK_IMPORTED_MODULE_36__ = __webpack_require__(/*! ./lerp.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/lerp.js");
+/* harmony import */var _lruCache_js__WEBPACK_IMPORTED_MODULE_37__ = __webpack_require__(/*! ./lruCache.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/lruCache.js");
+/* harmony import */var _merge_js__WEBPACK_IMPORTED_MODULE_38__ = __webpack_require__(/*! ./merge.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/merge.js");
+/* harmony import */var _pad_js__WEBPACK_IMPORTED_MODULE_39__ = __webpack_require__(/*! ./pad.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/pad.js");
+/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_40__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/peek.js");
+/* harmony import */var _repeat_js__WEBPACK_IMPORTED_MODULE_41__ = __webpack_require__(/*! ./repeat.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/repeat.js");
+/* harmony import */var _span_js__WEBPACK_IMPORTED_MODULE_42__ = __webpack_require__(/*! ./span.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/span.js");
+/* harmony import */var _splitAccessPath_js__WEBPACK_IMPORTED_MODULE_43__ = __webpack_require__(/*! ./splitAccessPath.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/splitAccessPath.js");
+/* harmony import */var _stringValue_js__WEBPACK_IMPORTED_MODULE_44__ = __webpack_require__(/*! ./stringValue.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/stringValue.js");
+/* harmony import */var _toBoolean_js__WEBPACK_IMPORTED_MODULE_45__ = __webpack_require__(/*! ./toBoolean.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/toBoolean.js");
+/* harmony import */var _toDate_js__WEBPACK_IMPORTED_MODULE_46__ = __webpack_require__(/*! ./toDate.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/toDate.js");
+/* harmony import */var _toNumber_js__WEBPACK_IMPORTED_MODULE_47__ = __webpack_require__(/*! ./toNumber.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/toNumber.js");
+/* harmony import */var _toString_js__WEBPACK_IMPORTED_MODULE_48__ = __webpack_require__(/*! ./toString.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/toString.js");
+/* harmony import */var _toSet_js__WEBPACK_IMPORTED_MODULE_49__ = __webpack_require__(/*! ./toSet.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/toSet.js");
+/* harmony import */var _truncate_js__WEBPACK_IMPORTED_MODULE_50__ = __webpack_require__(/*! ./truncate.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/truncate.js");
+/* harmony import */var _visitArray_js__WEBPACK_IMPORTED_MODULE_51__ = __webpack_require__(/*! ./visitArray.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/visitArray.js");
+
+
+
+
 
 
 
@@ -158749,13 +159997,13 @@ __webpack_require__.d(__webpack_exports__, {
 //# sourceMappingURL=index.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/inherits.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/inherits.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return /* export default binding */ __WEBPACK_DEFAULT_EXPORT__; }
 });
-/* harmony import */var _extend_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./extend.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/extend.js");
+/* harmony import */var _extend_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./extend.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/extend.js");
 
 /* harmony default export */ function __WEBPACK_DEFAULT_EXPORT__(child, parent, members) {
     const proto = (child.prototype = Object.create(parent.prototype));
@@ -158770,7 +160018,7 @@ __webpack_require__.d(__webpack_exports__, {
 //# sourceMappingURL=inherits.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/inrange.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/inrange.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158796,26 +160044,90 @@ function inrange(value, range, left, right) {
 //# sourceMappingURL=inrange.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/interpreter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/internals.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
-  DisallowedObjectProperties: function() { return DisallowedObjectProperties; }
+  blockedInternals: function() { return blockedInternals; },
+  isBlockedInternal: function() { return isBlockedInternal; },
+  registerBlockedInternal: function() { return registerBlockedInternal; }
+});
+const KEY = Symbol.for('vega.blockedInternals');
+let registry = null;
+function getRegistry() {
+    if (registry)
+        return registry;
+    const slot = Object.getOwnPropertyDescriptor(globalThis, KEY);
+    const set = slot && slot.value instanceof WeakSet ? slot.value : new WeakSet();
+    if (Object.isExtensible(globalThis)) {
+        Object.defineProperty(globalThis, KEY, { value: set, configurable: true, writable: true });
+    }
+    return registry = set;
+}
+/**
+ * Register a Vega-internal object (runtime context, dataflow, view) that
+ * expressions must not read. The registry is shared across independently
+ * loaded package copies. A guard in any copy recognizes internals from all
+ * of them.
+ */
+function registerBlockedInternal(value) {
+    getRegistry().add(value);
+    return value;
+}
+/** Returns `true` for objects registered through {@link registerBlockedInternal}. */
+function isBlockedInternal(value) {
+    return typeof value === 'object' && value !== null && getRegistry().has(value);
+}
+/**
+ * The shared blocked-internal registry, resolved once per module copy for
+ * callers that check membership on a hot path.
+ */
+function blockedInternals() {
+    return getRegistry();
+}
+//# sourceMappingURL=internals.js.map
+
+}),
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/interpreter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+__webpack_require__.d(__webpack_exports__, {
+  DisallowedObjectProperties: function() { return DisallowedObjectProperties; },
+  ExpressionScopeNames: function() { return ExpressionScopeNames; },
+  isReservedItemProperty: function() { return isReservedItemProperty; }
 });
 /** Utilities common to vega-interpreter and vega-expression for evaluating expresions */
 /**
  * Properties JSON authors may not set. Most are function-valued members of
- * Object.prototype; `__proto__` and `then` are listed explicitly because they
- * are not, but the language still treats them specially.
+ * Object.prototype; `__proto__`, `then` and `toJSON` are listed explicitly
+ * because they are not, but the language still treats them specially.
  */
 const DisallowedObjectProperties = new Set([...Object.getOwnPropertyNames(Object.prototype)
         .filter(name => typeof Object.prototype[name] === 'function'),
     '__proto__',
-    'then']);
+    'then',
+    'toJSON']);
+/**
+ * Expression scope identifiers allowed in Vega specifications, shared across
+ * codegen (vega-functions) and compiled-function shadowing (vega-runtime).
+ */
+const ExpressionScopeNames = Object.freeze(['datum', 'event', 'item']);
+/**
+ * Properties of scenegraph items that Vega manages itself. The same holds
+ * for names that start with an underscore.
+ */
+const ReservedItemProperties = new Set([
+    'mark', 'bounds', 'items', 'datum', 'context',
+    'pathCache', 'dirty', 'exit', 'clip_id'
+]);
+/** Checks if a specification may not set this property of a scenegraph item. */
+function isReservedItemProperty(name) {
+    return name[0] === '_' || ReservedItemProperties.has(name);
+}
 //# sourceMappingURL=interpreter.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isArray.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isArray.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158828,7 +160140,7 @@ const isArray = Array.isArray;
 //# sourceMappingURL=isArray.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isBoolean.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isBoolean.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158843,7 +160155,7 @@ function isBoolean(value) {
 //# sourceMappingURL=isBoolean.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isDate.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isDate.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158858,7 +160170,7 @@ function isDate(value) {
 //# sourceMappingURL=isDate.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isFunction.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isFunction.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158873,13 +160185,13 @@ function isFunction(value) {
 //# sourceMappingURL=isFunction.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isIterable.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isIterable.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return isIterable; }
 });
-/* harmony import */var _isFunction_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isFunction.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isFunction.js");
+/* harmony import */var _isFunction_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isFunction.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isFunction.js");
 
 /**
  * Test if the value exposes the iterator protocol via `Symbol.iterator`.
@@ -158890,7 +160202,7 @@ function isIterable(value) {
 //# sourceMappingURL=isIterable.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isNumber.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isNumber.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158905,7 +160217,7 @@ function isNumber(value) {
 //# sourceMappingURL=isNumber.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isObject.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isObject.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158917,7 +160229,7 @@ function isObject(_) {
 //# sourceMappingURL=isObject.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isRegExp.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isRegExp.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158932,7 +160244,7 @@ function isRegExp(value) {
 //# sourceMappingURL=isRegExp.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isString.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isString.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -158944,16 +160256,16 @@ function isString(_) {
 //# sourceMappingURL=isString.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/key.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/key.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return key; }
 });
-/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/accessor.js");
-/* harmony import */var _array_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./array.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/array.js");
-/* harmony import */var _getter_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./getter.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/getter.js");
-/* harmony import */var _splitAccessPath_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./splitAccessPath.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/splitAccessPath.js");
+/* harmony import */var _accessor_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./accessor.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/accessor.js");
+/* harmony import */var _array_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./array.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/array.js");
+/* harmony import */var _getter_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./getter.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/getter.js");
+/* harmony import */var _splitAccessPath_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./splitAccessPath.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/splitAccessPath.js");
 
 
 
@@ -158987,13 +160299,13 @@ function key(fields, flat, opt) {
 //# sourceMappingURL=key.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/lerp.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/lerp.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return /* export default binding */ __WEBPACK_DEFAULT_EXPORT__; }
 });
-/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/peek.js");
+/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/peek.js");
 
 /* harmony default export */ function __WEBPACK_DEFAULT_EXPORT__(array, frac) {
     const lo = array[0], hi = (0,_peek_js__WEBPACK_IMPORTED_MODULE_0__["default"])(array), f = +frac;
@@ -159004,7 +160316,7 @@ __webpack_require__.d(__webpack_exports__, {
 //# sourceMappingURL=lerp.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/logger.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/logger.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159061,13 +160373,13 @@ const Debug = 4;
 //# sourceMappingURL=logger.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/lruCache.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/lruCache.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return /* export default binding */ __WEBPACK_DEFAULT_EXPORT__; }
 });
-/* harmony import */var _hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./hasOwnProperty.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/hasOwnProperty.js");
+/* harmony import */var _hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./hasOwnProperty.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/hasOwnProperty.js");
 
 const DEFAULT_MAX_SIZE = 10000;
 /**
@@ -159104,7 +160416,7 @@ const DEFAULT_MAX_SIZE = 10000;
 //# sourceMappingURL=lruCache.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/merge.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/merge.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159144,21 +160456,26 @@ function merge(compare, array0, array1, output) {
 //# sourceMappingURL=merge.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/mergeConfig.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/mergeConfig.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   mergeConfig: function() { return mergeConfig; },
   writeConfig: function() { return writeConfig; }
 });
-/* harmony import */var _isArray_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isArray.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isArray.js");
-/* harmony import */var _isObject_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./isObject.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isObject.js");
+/* harmony import */var _hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./hasOwnProperty.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/hasOwnProperty.js");
+/* harmony import */var _isArray_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./isArray.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isArray.js");
+/* harmony import */var _isString_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./isString.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isString.js");
+
 
 
 const isLegalKey = (key) => key !== '__proto__' && key !== 'constructor' && key !== 'prototype';
+const isConfigObject = (v) => typeof v === 'object' && v !== null && !(0,_isArray_js__WEBPACK_IMPORTED_MODULE_1__.isArray)(v);
 function mergeConfig(...configs) {
     return configs.reduce((out, source) => {
         for (const key in source) {
+            if (!(0,_hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_0__["default"])(source, key))
+                continue;
             if (key === 'signals') {
                 // for signals, we merge the signals arrays
                 // source signals take precedence over
@@ -159181,19 +160498,22 @@ function mergeConfig(...configs) {
 }
 /** Writes config value to output with optional recursion, rejecting illegal keys that could be used to modify the prototype chain */
 function writeConfig(output, key, value, recurse) {
-    if (!isLegalKey(key))
+    if (!(0,_isString_js__WEBPACK_IMPORTED_MODULE_2__["default"])(key) || !isLegalKey(key))
         return;
     const out = output;
     let k, o;
-    if ((0,_isObject_js__WEBPACK_IMPORTED_MODULE_1__["default"])(value) && !(0,_isArray_js__WEBPACK_IMPORTED_MODULE_0__.isArray)(value)) {
-        const valueObj = value;
-        o = ((0,_isObject_js__WEBPACK_IMPORTED_MODULE_1__["default"])(out[key]) ? out[key] : (out[key] = {}));
-        for (k in valueObj) {
-            if (recurse && (recurse === true || recurse[k])) {
-                writeConfig(o, k, valueObj[k]);
+    if (isConfigObject(value)) {
+        o = (0,_hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_0__["default"])(out, key) && isConfigObject(out[key])
+            ? out[key]
+            : (out[key] = {});
+        for (k in value) {
+            if (!(0,_hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_0__["default"])(value, k))
+                continue;
+            if (recurse === true || (isConfigObject(recurse) && (0,_hasOwnProperty_js__WEBPACK_IMPORTED_MODULE_0__["default"])(recurse, k) && recurse[k])) {
+                writeConfig(o, k, value[k]);
             }
             else if (isLegalKey(k)) {
-                o[k] = valueObj[k];
+                o[k] = value[k];
             }
         }
     }
@@ -159207,7 +160527,7 @@ function mergeNamed(a, b) {
         return b;
     if (b == null)
         return a;
-    const map = {};
+    const map = Object.create(null);
     const out = [];
     function add(item) {
         if (!map[item.name]) {
@@ -159222,13 +160542,13 @@ function mergeNamed(a, b) {
 //# sourceMappingURL=mergeConfig.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/pad.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/pad.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return pad; }
 });
-/* harmony import */var _repeat_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./repeat.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/repeat.js");
+/* harmony import */var _repeat_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./repeat.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/repeat.js");
 
 /**
  * Pads a string to a specified length with a padding character.
@@ -159243,7 +160563,7 @@ function pad(str, length, padchar, align) {
 //# sourceMappingURL=pad.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/peek.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/peek.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159255,7 +160575,7 @@ function peek(array) {
 //# sourceMappingURL=peek.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/quarter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/quarter.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159271,7 +160591,78 @@ function utcquarter(date) {
 //# sourceMappingURL=quarter.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/repeat.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/registerPackageInstance.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+__webpack_require__.d(__webpack_exports__, {
+  "default": function() { return registerPackageInstance; }
+});
+/* harmony import */var _logger_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./logger.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/logger.js");
+
+function createRegistry() {
+    // Keep the first version until a warning is queued, then store null.
+    const versions = new Map();
+    const pending = [];
+    function report() {
+        const packages = pending.splice(0).join(', ');
+        (0,_logger_js__WEBPACK_IMPORTED_MODULE_0__["default"])(_logger_js__WEBPACK_IMPORTED_MODULE_0__.Warn).warn(`Multiple copies loaded: ${packages}. If charts and extensions share Vega objects, configure them to use one copy of each package.`);
+    }
+    return (name, version) => {
+        const first = versions.get(name);
+        if (first === undefined) {
+            versions.set(name, version);
+            return;
+        }
+        if (first === null)
+            return;
+        versions.set(name, null);
+        const observed = first === version ? version : `${first}, ${version}`;
+        pending.push(`${name} (${observed})`);
+        if (pending.length === 1) {
+            Promise.resolve().then(report);
+        }
+    };
+}
+/**
+ * Call once from the package entry point when consumers rely on shared
+ * registries or constructors. Vega warns if another copy loads, even at the same version.
+ */
+function registerPackageInstance(name, version) {
+    const key = Symbol.for('vega.packageInstances');
+    const slot = Object.getOwnPropertyDescriptor(globalThis, key);
+    if (slot) {
+        if (typeof slot.value === 'function')
+            slot.value(name, version);
+        return;
+    }
+    if (!Object.isExtensible(globalThis))
+        return;
+    const register = createRegistry();
+    Object.defineProperty(globalThis, key, { value: register, configurable: true, writable: true });
+    register(name, version);
+}
+//# sourceMappingURL=registerPackageInstance.js.map
+
+}),
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/registerScale.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+__webpack_require__.d(__webpack_exports__, {
+  isRegisteredScale: function() { return isRegisteredScale; },
+  registerScale: function() { return registerScale; }
+});
+const SCALES = new WeakSet();
+function registerScale(scale) {
+    SCALES.add(scale);
+    return scale;
+}
+function isRegisteredScale(scale) {
+    return typeof scale === 'function' && SCALES.has(scale);
+}
+//# sourceMappingURL=registerScale.js.map
+
+}),
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/repeat.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159289,13 +160680,13 @@ function repeat(str, reps) {
 //# sourceMappingURL=repeat.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/span.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/span.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return /* export default binding */ __WEBPACK_DEFAULT_EXPORT__; }
 });
-/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/peek.js");
+/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/peek.js");
 
 /**
  * Return the numerical span of an array: the difference between
@@ -159307,13 +160698,13 @@ __webpack_require__.d(__webpack_exports__, {
 //# sourceMappingURL=span.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/splitAccessPath.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/splitAccessPath.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return splitAccessPath; }
 });
-/* harmony import */var _error_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./error.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/error.js");
+/* harmony import */var _error_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./error.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/error.js");
 
 /**
  * Splits an access path string into its component parts.
@@ -159388,15 +160779,15 @@ function splitAccessPath(p) {
 //# sourceMappingURL=splitAccessPath.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/stringValue.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/stringValue.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return stringValue; }
 });
-/* harmony import */var _isArray_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isArray.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isArray.js");
-/* harmony import */var _isObject_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./isObject.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isObject.js");
-/* harmony import */var _isString_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./isString.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isString.js");
+/* harmony import */var _isArray_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isArray.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isArray.js");
+/* harmony import */var _isObject_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./isObject.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isObject.js");
+/* harmony import */var _isString_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./isString.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isString.js");
 
 
 
@@ -159417,7 +160808,7 @@ function stringValue(x) {
 //# sourceMappingURL=stringValue.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toBoolean.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/toBoolean.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159433,14 +160824,14 @@ function toBoolean(_) {
 //# sourceMappingURL=toBoolean.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toDate.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/toDate.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   "default": function() { return toDate; }
 });
-/* harmony import */var _isDate_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isDate.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isDate.js");
-/* harmony import */var _isNumber_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./isNumber.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/isNumber.js");
+/* harmony import */var _isDate_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./isDate.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isDate.js");
+/* harmony import */var _isNumber_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./isNumber.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/isNumber.js");
 
 
 const defaultParser = (_) => 
@@ -159457,7 +160848,7 @@ function toDate(_, parser) {
 //# sourceMappingURL=toDate.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toNumber.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/toNumber.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159472,7 +160863,7 @@ function toNumber(_) {
 //# sourceMappingURL=toNumber.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toSet.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/toSet.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159487,7 +160878,7 @@ function toSet(_) {
 //# sourceMappingURL=toSet.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toString.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/toString.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159502,7 +160893,7 @@ function toString(_) {
 //# sourceMappingURL=toString.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/transform.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/transform.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159515,9 +160906,9 @@ __webpack_require__.d(__webpack_exports__, {
   zoomPow: function() { return zoomPow; },
   zoomSymlog: function() { return zoomSymlog; }
 });
-/* harmony import */var _error_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./error.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/error.js");
-/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/peek.js");
-/* harmony import */var _toNumber_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./toNumber.js */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/toNumber.js");
+/* harmony import */var _error_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./error.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/error.js");
+/* harmony import */var _peek_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./peek.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/peek.js");
+/* harmony import */var _toNumber_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./toNumber.js */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/toNumber.js");
 
 
 
@@ -159580,7 +160971,7 @@ function zoomSymlog(domain, anchor, scale, constant) {
 //# sourceMappingURL=transform.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/truncate.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/truncate.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159599,7 +160990,7 @@ function truncate(str, length, align, ellipsis) {
 //# sourceMappingURL=truncate.js.map
 
 }),
-"./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/visitArray.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/visitArray.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159627,7 +161018,7 @@ function visitArray(array, filter, visitor) {
 //# sourceMappingURL=visitArray.js.map
 
 }),
-"./node_modules/.pnpm/vega-view-transforms@5.2.3/node_modules/vega-view-transforms/build/vega-view-transforms.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-view-transforms@5.2.6/node_modules/vega-view-transforms/build/vega-view-transforms.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -159638,9 +161029,9 @@ __webpack_require__.d(__webpack_exports__, {
   render: function() { return Render; },
   viewlayout: function() { return ViewLayout; }
 });
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.5/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.2/node_modules/vega-scenegraph/build/vega-scenegraph.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.8/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.5/node_modules/vega-scenegraph/build/vega-scenegraph.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
 
 
 
@@ -159993,7 +161384,9 @@ function axisIndices(datum) {
   // ticks index
   datum.labels ? index++ : -1,
   // labels index
-  index + +datum.domain // title index
+  datum.domain ? index++ : -1,
+  // domain index
+  index // title index
   ];
 }
 function axisLayout(view, axis, width, height) {
@@ -160007,7 +161400,7 @@ function axisLayout(view, axis, width, height) {
     position = item.position,
     minExtent = item.minExtent,
     maxExtent = item.maxExtent,
-    title = datum.title && item.items[indices[2]].items[0],
+    title = datum.title && item.items[indices[3]].items[0],
     titlePadding = item.titlePadding,
     bounds = item.bounds,
     dl = title && (0,vega_scenegraph__WEBPACK_IMPORTED_MODULE_1__.multiLineOffset)(title),
@@ -160017,6 +161410,8 @@ function axisLayout(view, axis, width, height) {
     s;
   tempBounds.clear().union(bounds);
   bounds.clear();
+  // Account for the pixel offset of the domain stroke at the plot edge.
+  if ((i = indices[2]) > -1) bounds.union(item.items[i].bounds).translate(delta, delta);
   if ((i = indices[0]) > -1) bounds.union(item.items[i].bounds);
   if ((i = indices[1]) > -1) bounds.union(item.items[i].bounds);
 
@@ -160965,20 +162360,20 @@ function viewSizeLayout(view, group, viewBounds, _) {
 
 
 }),
-"./node_modules/.pnpm/vega-view@6.2.2/node_modules/vega-view/build/vega-view.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-view@6.2.5/node_modules/vega-view/build/vega-view.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   View: function() { return View; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.5/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.2/node_modules/vega-scenegraph/build/vega-scenegraph.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.8/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.5/node_modules/vega-scenegraph/build/vega-scenegraph.js");
 /* harmony import */var d3_array__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! d3-array */ "./node_modules/.pnpm/d3-array@3.2.5/node_modules/d3-array/dist/d3-array.mjs");
-/* harmony import */var vega_functions__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-functions */ "./node_modules/.pnpm/vega-functions@6.2.3/node_modules/vega-functions/build/vega-functions.js");
-/* harmony import */var vega_runtime__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-runtime */ "./node_modules/.pnpm/vega-runtime@7.1.4/node_modules/vega-runtime/build/vega-runtime.js");
+/* harmony import */var vega_functions__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-functions */ "./node_modules/.pnpm/vega-functions@6.2.6/node_modules/vega-functions/build/vega-functions.js");
+/* harmony import */var vega_runtime__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-runtime */ "./node_modules/.pnpm/vega-runtime@7.1.7/node_modules/vega-runtime/build/vega-runtime.js");
 /* harmony import */var d3_timer__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! d3-timer */ "./node_modules/.pnpm/d3-timer@3.0.2/node_modules/d3-timer/dist/d3-timer.mjs");
-/* harmony import */var vega_format__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! vega-format */ "./node_modules/.pnpm/vega-format@2.1.4/node_modules/vega-format/build/vega-format.js");
+/* harmony import */var vega_format__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! vega-format */ "./node_modules/.pnpm/vega-format@2.1.7/node_modules/vega-format/build/vega-format.js");
 
 
 
@@ -161113,7 +162508,6 @@ function resizeRenderer(view) {
  * Adds a new property ('vega') to an event that provides a number
  * of methods for querying information about the current interaction.
  * The vega object provides the following methods:
- *   view - Returns the backing View instance.
  *   item - Returns the currently active scenegraph item (if any).
  *   group - Returns the currently active scenegraph group (if any).
  *     This method accepts a single string-typed argument indicating the name
@@ -161147,12 +162541,17 @@ function eventExtend (view, event, item) {
     p[0] -= translate[0];
     p[1] -= translate[1];
   }
-  event.dataflow = view;
   event.item = item;
-  event.vega = extension(view, item, p);
+  // Non-writable and frozen so the extension helpers cannot be replaced or
+  // altered. Configurable so repeated extensions of the same event can
+  // redefine it.
+  Object.defineProperty(event, 'vega', {
+    value: Object.freeze(extension(item, p)),
+    configurable: true
+  });
   return event;
 }
-function extension(view, item, point) {
+function extension(item, point) {
   const itemGroup = item ? item.mark.marktype === 'group' ? item : item.mark.group : null;
   function group(name) {
     var g = itemGroup,
@@ -161177,7 +162576,6 @@ function extension(view, item, point) {
     return p;
   }
   return {
-    view: (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.constant)(view),
     item: (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.constant)(item || {}),
     group: group,
     xy: xy,
@@ -161275,7 +162673,7 @@ function permit(view, key, type) {
  */
 function events(source, type, filter) {
   var view = this,
-    s = new vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.EventStream(filter),
+    s = (0,vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.createEventStream)(view, filter),
     send = function (e, item) {
       view.runAsync(null, () => {
         if (source === VIEW && prevent(view, type)) {
@@ -161331,9 +162729,9 @@ function markTarget(event) {
   // grab upstream collector feeding the mark operator
   return event.item.mark.source;
 }
-function invoke(name) {
+function invoke(view, name) {
   return function (_, event) {
-    return event.vega.view().changeset().encode(event.item, name);
+    return view.changeset().encode(event.item, name);
   };
 }
 function hover (hoverSet, leaveSet) {
@@ -161341,10 +162739,10 @@ function hover (hoverSet, leaveSet) {
   leaveSet = [leaveSet || 'update', hoverSet[0]];
 
   // invoke hover set upon pointerover
-  this.on(this.events('view', 'pointerover', itemFilter), markTarget, invoke(hoverSet));
+  this.on(this.events('view', 'pointerover', itemFilter), markTarget, invoke(this, hoverSet));
 
   // invoke leave set upon pointerout
-  this.on(this.events('view', 'pointerout', itemFilter), markTarget, invoke(leaveSet));
+  this.on(this.events('view', 'pointerout', itemFilter), markTarget, invoke(this, leaveSet));
   return this;
 }
 
@@ -161406,7 +162804,9 @@ function element (tag, attr, text) {
 const BindClass = 'vega-bind',
   NameClass = 'vega-bind-name',
   RadioClass = 'vega-bind-radio';
-const EventHandlerAttr = /^on/i;
+const IgnoredBindKeys = new Set(['signal', 'element', 'input', 'name', 'debounce']);
+const AllowedInputTypes = new Set(['text', 'search', 'url', 'tel', 'email', 'number', 'date', 'datetime-local', 'month', 'week', 'time', 'color']);
+const AllowedInputAttrs = new Set(['autocomplete', 'disabled', 'max', 'maxlength', 'min', 'minlength', 'pattern', 'placeholder', 'readonly', 'required', 'size', 'step']);
 
 /**
  * Bind a signal to an external HTML input element. The resulting two-way
@@ -161518,12 +162918,21 @@ function generate(bind, el, param, view) {
  * The input type is controlled via user-provided parameters.
  */
 function form(bind, el, param, value, view) {
-  const node = element('input');
-  for (const key in param) {
-    if (EventHandlerAttr.test(key)) {
+  const node = element('input'),
+    rawType = param.input,
+    lowerType = (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.isString)(rawType) ? rawType.toLowerCase() : '',
+    validType = AllowedInputTypes.has(lowerType);
+  if (rawType != null && !validType) {
+    view.warn(`Ignoring unsupported signal binding input type "${rawType}" for signal "${param.signal}".`);
+  }
+  node.setAttribute('type', validType ? lowerType : 'text');
+  for (const key of Object.keys(param)) {
+    if (IgnoredBindKeys.has(key)) continue;
+    const attr = key.toLowerCase();
+    if (AllowedInputAttrs.has(attr)) {
+      node.setAttribute(attr, param[key]);
+    } else {
       view.warn(`Ignoring unsupported signal binding property "${key}" for signal "${param.signal}".`);
-    } else if (key !== 'signal' && key !== 'element') {
-      node.setAttribute(key === 'input' ? 'type' : key, param[key]);
     }
   }
   node.setAttribute('name', param.signal);
@@ -162034,6 +163443,7 @@ function View(spec, options) {
   const view = this;
   options = options || {};
   vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.Dataflow.call(view);
+  (0,vega_util__WEBPACK_IMPORTED_MODULE_0__.registerBlockedInternal)(view);
   if (options.loader) view.loader(options.loader);
   if (options.logger) view.logger(options.logger);
   if (options.logLevel != null) view.logLevel(options.logLevel);
@@ -162340,14 +163750,14 @@ function removeOperatorListener(view, op, handler) {
 
 
 }),
-"./node_modules/.pnpm/vega-voronoi@5.1.4/node_modules/vega-voronoi/build/vega-voronoi.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-voronoi@5.1.7/node_modules/vega-voronoi/build/vega-voronoi.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   voronoi: function() { return Voronoi; }
 });
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.5/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.8/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
 /* harmony import */var d3_delaunay__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! d3-delaunay */ "./node_modules/.pnpm/d3-delaunay@6.0.6/node_modules/d3-delaunay/dist/d3-delaunay.mjs");
 
 
@@ -162431,17 +163841,17 @@ function isPoint(p) {
 
 
 }),
-"./node_modules/.pnpm/vega-wordcloud@5.1.4/node_modules/vega-wordcloud/build/vega-wordcloud.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega-wordcloud@5.1.7/node_modules/vega-wordcloud/build/vega-wordcloud.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
   wordcloud: function() { return Wordcloud; }
 });
-/* harmony import */var vega_canvas__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-canvas */ "./node_modules/.pnpm/vega-canvas@2.0.0/node_modules/vega-canvas/build/vega-canvas.browser.js");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.5/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
-/* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.4/node_modules/vega-scale/build/vega-scale.js");
-/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.1/node_modules/vega-statistics/build/vega-statistics.js");
+/* harmony import */var vega_canvas__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-canvas */ "./node_modules/.pnpm/vega-canvas@2.0.2/node_modules/vega-canvas/build/vega-canvas.browser.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.8/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.7/node_modules/vega-scale/build/vega-scale.js");
+/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.2/node_modules/vega-statistics/build/vega-statistics.js");
 
 
 
@@ -162892,6 +164302,7 @@ Wordcloud.Definition = {
   }, {
     'name': 'fontWeight',
     'type': 'string',
+    'altTypes': ['number'],
     'expr': true,
     'default': 'normal'
   }, {
@@ -162984,7 +164395,7 @@ Wordcloud.Definition = {
 
 
 }),
-"./node_modules/.pnpm/vega@6.4.3/node_modules/vega/build/vega.module.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+"./node_modules/.pnpm/vega@6.4.6/node_modules/vega/build/vega.module.js": (function (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -162999,6 +164410,7 @@ __webpack_require__.d(__webpack_exports__, {
   DisallowedObjectProperties: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.DisallowedObjectProperties; },
   Error: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.Error; },
   EventStream: function() { return /* reexport safe */ vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.EventStream; },
+  ExpressionScopeNames: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.ExpressionScopeNames; },
   Gradient: function() { return /* reexport safe */ vega_scenegraph__WEBPACK_IMPORTED_MODULE_16__.Gradient; },
   GroupItem: function() { return /* reexport safe */ vega_scenegraph__WEBPACK_IMPORTED_MODULE_16__.GroupItem; },
   HOURS: function() { return /* reexport safe */ vega_time__WEBPACK_IMPORTED_MODULE_14__.HOURS; },
@@ -163097,14 +164509,20 @@ __webpack_require__.d(__webpack_exports__, {
   intersectPath: function() { return /* reexport safe */ vega_scenegraph__WEBPACK_IMPORTED_MODULE_16__.intersectPath; },
   intersectPoint: function() { return /* reexport safe */ vega_scenegraph__WEBPACK_IMPORTED_MODULE_16__.intersectPoint; },
   intersectRule: function() { return /* reexport safe */ vega_scenegraph__WEBPACK_IMPORTED_MODULE_16__.intersectRule; },
+  isAccessor: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.isAccessor; },
   isArray: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.isArray; },
+  isBlockedInternal: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.isBlockedInternal; },
+  isBlockedValue: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.isBlockedValue; },
   isBoolean: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.isBoolean; },
+  isClipFunction: function() { return /* reexport safe */ vega_scenegraph__WEBPACK_IMPORTED_MODULE_16__.isClipFunction; },
   isDate: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.isDate; },
   isFunction: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.isFunction; },
   isIterable: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.isIterable; },
   isNumber: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.isNumber; },
   isObject: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.isObject; },
   isRegExp: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.isRegExp; },
+  isRegisteredScale: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.isRegisteredScale; },
+  isReservedItemProperty: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.isReservedItemProperty; },
   isString: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.isString; },
   isTuple: function() { return /* reexport safe */ vega_dataflow__WEBPACK_IMPORTED_MODULE_1__.isTuple; },
   isoweek: function() { return /* reexport safe */ vega_time__WEBPACK_IMPORTED_MODULE_14__.isoweek; },
@@ -163155,6 +164573,10 @@ __webpack_require__.d(__webpack_exports__, {
   randomNormal: function() { return /* reexport safe */ vega_statistics__WEBPACK_IMPORTED_MODULE_13__.randomNormal; },
   randomUniform: function() { return /* reexport safe */ vega_statistics__WEBPACK_IMPORTED_MODULE_13__.randomUniform; },
   read: function() { return /* reexport safe */ vega_loader__WEBPACK_IMPORTED_MODULE_15__.read; },
+  registerBlockedInternal: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.registerBlockedInternal; },
+  registerClip: function() { return /* reexport safe */ vega_scenegraph__WEBPACK_IMPORTED_MODULE_16__.registerClip; },
+  registerPackageInstance: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.registerPackageInstance; },
+  registerScale: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.registerScale; },
   regressionConstant: function() { return /* reexport safe */ vega_statistics__WEBPACK_IMPORTED_MODULE_13__.regressionConstant; },
   regressionExp: function() { return /* reexport safe */ vega_statistics__WEBPACK_IMPORTED_MODULE_13__.regressionExp; },
   regressionLinear: function() { return /* reexport safe */ vega_statistics__WEBPACK_IMPORTED_MODULE_13__.regressionLinear; },
@@ -163225,31 +164647,31 @@ __webpack_require__.d(__webpack_exports__, {
   zoomPow: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.zoomPow; },
   zoomSymlog: function() { return /* reexport safe */ vega_util__WEBPACK_IMPORTED_MODULE_0__.zoomSymlog; }
 });
-/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.4/node_modules/vega-util/build/index.js");
-/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.5/node_modules/vega-dataflow/build/vega-dataflow.js");
-/* harmony import */var vega_transforms__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-transforms */ "./node_modules/.pnpm/vega-transforms@5.2.4/node_modules/vega-transforms/build/vega-transforms.js");
-/* harmony import */var vega_view_transforms__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-view-transforms */ "./node_modules/.pnpm/vega-view-transforms@5.2.3/node_modules/vega-view-transforms/build/vega-view-transforms.js");
-/* harmony import */var vega_encode__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-encode */ "./node_modules/.pnpm/vega-encode@5.2.3/node_modules/vega-encode/build/vega-encode.js");
-/* harmony import */var vega_geo__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! vega-geo */ "./node_modules/.pnpm/vega-geo@5.1.4/node_modules/vega-geo/build/vega-geo.js");
-/* harmony import */var vega_force__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! vega-force */ "./node_modules/.pnpm/vega-force@5.1.4/node_modules/vega-force/build/vega-force.js");
-/* harmony import */var vega_hierarchy__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! vega-hierarchy */ "./node_modules/.pnpm/vega-hierarchy@5.1.4/node_modules/vega-hierarchy/build/vega-hierarchy.js");
-/* harmony import */var vega_label__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! vega-label */ "./node_modules/.pnpm/vega-label@2.1.5/node_modules/vega-label/build/vega-label.js");
-/* harmony import */var vega_regression__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! vega-regression */ "./node_modules/.pnpm/vega-regression@2.1.5/node_modules/vega-regression/build/vega-regression.js");
-/* harmony import */var vega_voronoi__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! vega-voronoi */ "./node_modules/.pnpm/vega-voronoi@5.1.4/node_modules/vega-voronoi/build/vega-voronoi.js");
-/* harmony import */var vega_wordcloud__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! vega-wordcloud */ "./node_modules/.pnpm/vega-wordcloud@5.1.4/node_modules/vega-wordcloud/build/vega-wordcloud.js");
-/* harmony import */var vega_crossfilter__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! vega-crossfilter */ "./node_modules/.pnpm/vega-crossfilter@5.1.5/node_modules/vega-crossfilter/build/vega-crossfilter.js");
-/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.1/node_modules/vega-statistics/build/vega-statistics.js");
-/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.2/node_modules/vega-time/build/vega-time.js");
-/* harmony import */var vega_loader__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! vega-loader */ "./node_modules/.pnpm/vega-loader@5.1.4/node_modules/vega-loader/build/vega-loader.browser.js");
-/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.2/node_modules/vega-scenegraph/build/vega-scenegraph.js");
-/* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.4/node_modules/vega-scale/build/vega-scale.js");
-/* harmony import */var vega_projection__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! vega-projection */ "./node_modules/.pnpm/vega-projection@2.1.4/node_modules/vega-projection/build/vega-projection.js");
-/* harmony import */var vega_view__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! vega-view */ "./node_modules/.pnpm/vega-view@6.2.2/node_modules/vega-view/build/vega-view.js");
-/* harmony import */var vega_format__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! vega-format */ "./node_modules/.pnpm/vega-format@2.1.4/node_modules/vega-format/build/vega-format.js");
-/* harmony import */var vega_functions__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! vega-functions */ "./node_modules/.pnpm/vega-functions@6.2.3/node_modules/vega-functions/build/vega-functions.js");
-/* harmony import */var vega_parser__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! vega-parser */ "./node_modules/.pnpm/vega-parser@7.1.4/node_modules/vega-parser/build/vega-parser.js");
-/* harmony import */var vega_runtime__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! vega-runtime */ "./node_modules/.pnpm/vega-runtime@7.1.4/node_modules/vega-runtime/build/vega-runtime.js");
-/* harmony import */var vega_expression__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! vega-expression */ "./node_modules/.pnpm/vega-expression@6.2.3/node_modules/vega-expression/build/vega-expression.js");
+/* harmony import */var vega_util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! vega-util */ "./node_modules/.pnpm/vega-util@2.1.7/node_modules/vega-util/build/index.js");
+/* harmony import */var vega_dataflow__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! vega-dataflow */ "./node_modules/.pnpm/vega-dataflow@6.1.8/node_modules/vega-dataflow/build/vega-dataflow.js");
+/* harmony import */var vega_transforms__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! vega-transforms */ "./node_modules/.pnpm/vega-transforms@5.2.7/node_modules/vega-transforms/build/vega-transforms.js");
+/* harmony import */var vega_view_transforms__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-view-transforms */ "./node_modules/.pnpm/vega-view-transforms@5.2.6/node_modules/vega-view-transforms/build/vega-view-transforms.js");
+/* harmony import */var vega_encode__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! vega-encode */ "./node_modules/.pnpm/vega-encode@5.2.6/node_modules/vega-encode/build/vega-encode.js");
+/* harmony import */var vega_geo__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! vega-geo */ "./node_modules/.pnpm/vega-geo@5.1.7/node_modules/vega-geo/build/vega-geo.js");
+/* harmony import */var vega_force__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! vega-force */ "./node_modules/.pnpm/vega-force@5.1.7/node_modules/vega-force/build/vega-force.js");
+/* harmony import */var vega_hierarchy__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! vega-hierarchy */ "./node_modules/.pnpm/vega-hierarchy@5.1.7/node_modules/vega-hierarchy/build/vega-hierarchy.js");
+/* harmony import */var vega_label__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! vega-label */ "./node_modules/.pnpm/vega-label@2.1.8/node_modules/vega-label/build/vega-label.js");
+/* harmony import */var vega_regression__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! vega-regression */ "./node_modules/.pnpm/vega-regression@2.1.8/node_modules/vega-regression/build/vega-regression.js");
+/* harmony import */var vega_voronoi__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! vega-voronoi */ "./node_modules/.pnpm/vega-voronoi@5.1.7/node_modules/vega-voronoi/build/vega-voronoi.js");
+/* harmony import */var vega_wordcloud__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! vega-wordcloud */ "./node_modules/.pnpm/vega-wordcloud@5.1.7/node_modules/vega-wordcloud/build/vega-wordcloud.js");
+/* harmony import */var vega_crossfilter__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! vega-crossfilter */ "./node_modules/.pnpm/vega-crossfilter@5.1.8/node_modules/vega-crossfilter/build/vega-crossfilter.js");
+/* harmony import */var vega_statistics__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! vega-statistics */ "./node_modules/.pnpm/vega-statistics@2.0.2/node_modules/vega-statistics/build/vega-statistics.js");
+/* harmony import */var vega_time__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! vega-time */ "./node_modules/.pnpm/vega-time@3.3.5/node_modules/vega-time/build/vega-time.js");
+/* harmony import */var vega_loader__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! vega-loader */ "./node_modules/.pnpm/vega-loader@5.1.7/node_modules/vega-loader/build/vega-loader.browser.js");
+/* harmony import */var vega_scenegraph__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! vega-scenegraph */ "./node_modules/.pnpm/vega-scenegraph@5.3.5/node_modules/vega-scenegraph/build/vega-scenegraph.js");
+/* harmony import */var vega_scale__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! vega-scale */ "./node_modules/.pnpm/vega-scale@8.1.7/node_modules/vega-scale/build/vega-scale.js");
+/* harmony import */var vega_projection__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! vega-projection */ "./node_modules/.pnpm/vega-projection@2.1.7/node_modules/vega-projection/build/vega-projection.js");
+/* harmony import */var vega_view__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! vega-view */ "./node_modules/.pnpm/vega-view@6.2.5/node_modules/vega-view/build/vega-view.js");
+/* harmony import */var vega_format__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! vega-format */ "./node_modules/.pnpm/vega-format@2.1.7/node_modules/vega-format/build/vega-format.js");
+/* harmony import */var vega_functions__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! vega-functions */ "./node_modules/.pnpm/vega-functions@6.2.6/node_modules/vega-functions/build/vega-functions.js");
+/* harmony import */var vega_parser__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! vega-parser */ "./node_modules/.pnpm/vega-parser@7.1.7/node_modules/vega-parser/build/vega-parser.js");
+/* harmony import */var vega_runtime__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! vega-runtime */ "./node_modules/.pnpm/vega-runtime@7.1.7/node_modules/vega-runtime/build/vega-runtime.js");
+/* harmony import */var vega_expression__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! vega-expression */ "./node_modules/.pnpm/vega-expression@6.2.6/node_modules/vega-expression/build/vega-expression.js");
 /* harmony import */var vega_event_selector__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(/*! vega-event-selector */ "./node_modules/.pnpm/vega-event-selector@4.0.0/node_modules/vega-event-selector/build/vega-event-selector.js");
 
 
@@ -163280,7 +164702,7 @@ __webpack_require__.d(__webpack_exports__, {
 
 
 
-var version$1 = "6.4.3";
+var version$1 = "6.4.6";
 
 // -- Transforms -----
 
@@ -163436,7 +164858,7 @@ __webpack_require__.d(__webpack_exports__, {
 /* harmony import */var lz_string__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lz-string */ "./node_modules/.pnpm/lz-string@1.5.0/node_modules/lz-string/libs/lz-string.js");
 /* harmony import */var lz_string__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(lz_string__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */var jsonm__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! jsonm */ "./node_modules/.pnpm/jsonm@1.0.10/node_modules/jsonm/build/node/index.js");
-/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.3__vega@6.4.3/node_modules/vega-embed/build/embed.js");
+/* harmony import */var vega_embed__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! vega-embed */ "./node_modules/.pnpm/vega-embed@7.5.0_vega-lite@6.5.0_vega@6.4.6__vega@6.4.6/node_modules/vega-embed/build/embed.js");
 /* harmony import */var qrcode__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! qrcode */ "./node_modules/.pnpm/qrcode@1.5.4/node_modules/qrcode/lib/browser.js");
 /* harmony import */var bootstrap__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! bootstrap */ "./node_modules/.pnpm/bootstrap@4.6.2_jquery@3.8.0_popper.js@1.16.1/node_modules/bootstrap/dist/js/bootstrap.js");
 /* harmony import */var bootstrap__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(bootstrap__WEBPACK_IMPORTED_MODULE_5__);
