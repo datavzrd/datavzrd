@@ -3,6 +3,10 @@ on:
   push:
     branches: [main]
 
+concurrency:
+  group: gh-pages
+  cancel-in-progress: true
+
 jobs:
   generate_example_report:
     name: Generate example report
