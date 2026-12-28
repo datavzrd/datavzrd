@@ -4073,18 +4073,18 @@ checksum = "9ea3136b675547379c4bd395ca6b938e5ad3c3d20fad76e7fe85f9e0d011419c"
 
 [[package]]
 name = "typed-builder"
-version = "0.24.0"
+version = "0.24.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "141038ce12f2a949c5272e841828f21de9033ad0016b72c8543c0e0e066a67b8"
+checksum = "5e6619d85bf6e929bd602f18127b6101df6f9aa6d03104d4d2a74da6ebfd649c"
 dependencies = [
  "typed-builder-macro",
 ]
 
 [[package]]
 name = "typed-builder-macro"
-version = "0.24.0"
+version = "0.24.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2eab989f9f1753d8988eb697cff80ab58dae2d28a0dfd27cfc9b5fbad8023b01"
+checksum = "b6bcdf80cc87e234c4bfd68f577af7c0fa6950ce70545e58c9a9dee6d694a203"
 dependencies = [
  "proc-macro2 1.0.107",
  "quote 1.0.47",
